@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useMuseum } from '../context/MuseumContext';
-import { ARTIFACTS, HALLS } from '../data/repository';
+import { useMuseum } from '../context/MuseumContext';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import type { ArtifactRecord, HallSlug } from '../types/museum';
 import {
   ArtifactDetailModal,
@@ -9,6 +10,8 @@ import {
 
 export function GalleryPage() {
   const { language, t } = useMuseum();
+  const { content } = useMuseumContent();
+  const { halls: HALLS, artifacts: ARTIFACTS } = content;
   const [filterHall, setFilterHall] = useState<HallSlug | 'all'>('all');
   const [selectedArtifact, setSelectedArtifact] = useState<ArtifactRecord | null>(null);
   const isAr = language === 'ar';

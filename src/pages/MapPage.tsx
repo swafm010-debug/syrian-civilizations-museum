@@ -7,7 +7,8 @@ import {
   MapPin,
 } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { HALLS, getHallBySlug } from '../data/repository';
+import { useMuseum } from '../context/MuseumContext';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import type { HallSlug } from '../types/museum';
 import { SyriaGeoMap } from '../components/SyriaSchematicMap';
 import {
@@ -19,6 +20,8 @@ import {
 
 export function MapPage() {
   const { language, t, navigate, visitedHalls } = useMuseum();
+  const { getHallBySlug, content } = useMuseumContent();
+  const HALLS = content.halls;
   const [activePeriod, setActivePeriod] = useState<SyriaPeriodFilter>('all');
   const [selectedSiteId, setSelectedSiteId] = useState<string>('palmyra');
   const [selectionSource, setSelectionSource] = useState<

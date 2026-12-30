@@ -1,7 +1,8 @@
 import { ArrowLeft, ArrowRight, Compass, Layers, MapPin, Shield } from 'lucide-react';
 import { useState } from 'react';
 import { useMuseum } from '../context/MuseumContext';
-import { ARTIFACTS, HALLS } from '../data/repository';
+import { useMuseum } from '../context/MuseumContext';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import type { ArtifactRecord } from '../types/museum';
 import { SafeImage } from '../components/SafeImage';
 import { RevealOnScroll } from '../components/RevealOnScroll';
@@ -12,6 +13,8 @@ import {
 
 export function HomePage() {
   const { language, t, navigate, visitedHalls } = useMuseum();
+  const { content } = useMuseumContent();
+  const { halls: HALLS, artifacts: ARTIFACTS } = content;
   const [selectedArtifact, setSelectedArtifact] = useState<ArtifactRecord | null>(null);
   const isAr = language === 'ar';
   const ForwardArrow = isAr ? ArrowLeft : ArrowRight;

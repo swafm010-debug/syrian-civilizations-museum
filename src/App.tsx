@@ -1,5 +1,9 @@
 import { Suspense, lazy } from 'react';
 import { MuseumProvider, useMuseum } from './context/MuseumContext';
+import {
+  MuseumContentProvider,
+  useMuseumContent,
+} from './context/MuseumContentContext';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 
@@ -45,6 +49,47 @@ function RouteLoadingFallback() {
   );
 }
 
+function ContentGate({ children }: { children: React.ReactNode }) {
+  const { status } = useMuseumContent();
+
+  if (status === 'loading') {
+    return (
+      <div className="min-h-[70vh] flex items-center justify-center bg-[#151515] px-5">
+        <div className="flex flex-col items-center gap-3 text-center">
+          <div className="w-6 h-6 border-2 border-[#C5A46D]/30 border-t-[#C5A46D] rounded-full animate-spin" />
+          <p className="text-xs text-[#D8C8A8]/80">
+            جاري تحميل محتوى المتحف... / Loading museum content...
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  if (status === 'error') {
+    return (
+      <div className="min-h-[70vh] flex items-center justify-center bg-[#151515] px-5">
+        <div className="max-w-md text-center space-y-4">
+          <p className="text-lg font-semibold text-[#F5F1E8]">
+            تعذر تحميل محتوى المتحف
+          </p>
+          <p className="text-sm text-[#D8C8A8]/85">
+            Museum content could not be loaded. Check your connection and try again.
+          </p>
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="px-6 py-3 bg-[#C5A46D] text-[#151515] font-semibold text-sm hover:bg-[#d4b886] transition-colors cursor-pointer"
+          >
+            إعادة المحاولة / Retry
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return <>{children}</>;
+}
+
 function MuseumRouter() {
   const { route } = useMuseum();
 
@@ -74,12 +119,16 @@ function MuseumRouter() {
 
 export default function App() {
   return (
-    <MuseumProvider>
-      <Layout>
-        <Suspense fallback={<RouteLoadingFallback />}>
-          <MuseumRouter />
-        </Suspense>
-      </Layout>
-    </MuseumProvider>
+    <MuseumContentProvider>
+      <MuseumProvider>
+        <Layout>
+          <ContentGate>
+            <Suspense fallback={<RouteLoadingFallback />}>
+              <MuseumRouter />
+            </Suspense>
+          </ContentGate>
+        </Layout>
+      </MuseumProvider>
+    </MuseumContentProvider>
   );
 }

@@ -1,11 +1,14 @@
 import { ArrowLeft, ArrowRight, CheckCircle2, RotateCcw } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { HALLS } from '../data/repository';
+import { useMuseum } from '../context/MuseumContext';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import { SafeImage } from '../components/SafeImage';
 import { RevealOnScroll } from '../components/RevealOnScroll';
 
 export function LobbyPage() {
   const { language, t, navigate, visitedHalls, progressPercent, resetProgress } = useMuseum();
+  const { content } = useMuseumContent();
+  const HALLS = content.halls;
   const isAr = language === 'ar';
   const ForwardArrow = isAr ? ArrowLeft : ArrowRight;
 

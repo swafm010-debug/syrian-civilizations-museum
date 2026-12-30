@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { BookOpen, ExternalLink } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { REFERENCES, getHallBySlug } from '../data/repository';
+import { useMuseum } from '../context/MuseumContext';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import type { ReferenceRecord } from '../types/museum';
 
 type CategoryFilter = 'all' | ReferenceRecord['category'];
@@ -16,6 +17,8 @@ const CATEGORY_LABELS: Record<CategoryFilter, { ar: string; en: string }> = {
 
 export function LibraryPage() {
   const { language, t, navigate } = useMuseum();
+  const { getHallBySlug, content } = useMuseumContent();
+  const REFERENCES = content.references;
   const [category, setCategory] = useState<CategoryFilter>('all');
   const isAr = language === 'ar';
 

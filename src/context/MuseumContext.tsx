@@ -8,8 +8,9 @@ import React, {
   useState,
 } from 'react';
 import type { HallSlug, Language, LocalizedText, RouteState } from '../types/museum';
-import { HALLS } from '../data/repository';
+import { useMuseumContent } from './MuseumContentContext';
 import { HALL_SOUNDTRACKS, type HallSoundtrackMeta } from '../data/hallAudio';
+import { recordHallVisit } from '../lib/museumWrites';
 
 const STORAGE_KEY_VISITED = 'scvm_visited_halls_v1';
 const STORAGE_KEY_LANG = 'scvm_language_v1';
@@ -17,7 +18,7 @@ const STORAGE_KEY_MUSIC_VOL = 'scvm_music_volume_v1';
 const STORAGE_KEY_MUSIC_MUTED = 'scvm_music_muted_v1';
 const DEFAULT_MUSIC_VOLUME = 0.25;
 
-const VALID_HALL_SLUGS = new Set<string>(HALLS.map((h) => h.id));
+const VALID_HALL_SLUGS = new Set<string>(FALLBACK_HALL_IDS);
 
 function parseHashToRoute(hash: string): RouteState {
   const withoutHash = hash.replace(/^#\/?/, '').split('?')[0].trim();
@@ -39,6 +40,16 @@ function parseHashToRoute(hash: string): RouteState {
   }
   return { page: 'home' };
 }
+
+const FALLBACK_HALL_IDS = [
+  'ebla',
+  'ugarit',
+  'mari',
+  'palmyra',
+  'roman-byzantine',
+  'islamic',
+  'heritage',
+];
 
 export function routeToHash(route: RouteState): string {
   switch (route.page) {
@@ -154,6 +165,8 @@ export function MuseumProvider({ children }: { children: React.ReactNode }) {
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const activeHallSlugRef = useRef<HallSlug | null>(null);
+  const { content } = useMuseumContent();
+  const halls = content.halls;
 
   const activeHallSlug: HallSlug | null = route.page === 'hall' ? route.slug : null;
   const activeHallMusic = useMemo<HallSoundtrackMeta | null>(
@@ -341,6 +354,7 @@ export function MuseumProvider({ children }: { children: React.ReactNode }) {
       }
       return updated;
     });
+    void recordHallVisit(slug);
   }, []);
 
   const resetProgress = useCallback(() => {
@@ -353,9 +367,9 @@ export function MuseumProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const progressPercent = useMemo(() => {
-    if (HALLS.length === 0) return 0;
-    return Math.round((visitedHalls.length / HALLS.length) * 100);
-  }, [visitedHalls.length]);
+    if (halls.length === 0) return 0;
+    return Math.round((visitedHalls.length / halls.length) * 100);
+  }, [visitedHalls.length, halls.length]);
 
   const value = useMemo<MuseumContextValue>(
     () => ({
