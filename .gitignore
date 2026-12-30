@@ -12,3 +12,4 @@ coverage/
 *.zip
 *.bak
 _tmp_*
+.env
