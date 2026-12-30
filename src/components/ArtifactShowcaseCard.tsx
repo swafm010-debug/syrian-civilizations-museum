@@ -2,7 +2,7 @@ import { ExternalLink, X } from 'lucide-react';
 import { useEffect } from 'react';
 import { useMuseum } from '../context/MuseumContext';
 import type { ArtifactRecord } from '../types/museum';
-import { getHallBySlug, getReferencesByIds } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import { SafeImage } from './SafeImage';
 import { ArtifactIllustrationSvg } from './ArtifactIllustrationSvg';
 
@@ -45,6 +45,7 @@ function getPhotoModalHeading(
 
 export function ArtifactShowcaseCard({ artifact, onSelect }: ArtifactShowcaseCardProps) {
   const { language, t } = useMuseum();
+  const { getHallBySlug } = useMuseumContent();
   const isAr = language === 'ar';
   const hall = getHallBySlug(artifact.hallId);
 
@@ -154,6 +155,7 @@ interface ArtifactDetailModalProps {
 
 export function ArtifactDetailModal({ artifact, onClose }: ArtifactDetailModalProps) {
   const { language, t, navigate } = useMuseum();
+  const { getHallBySlug, getReferencesByIds } = useMuseumContent();
   const isAr = language === 'ar';
 
   useEffect(() => {

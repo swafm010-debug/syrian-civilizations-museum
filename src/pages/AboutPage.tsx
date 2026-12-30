@@ -1,9 +1,10 @@
 import { CheckCircle2, Clock } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { TEAM_ROLES } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
 
 export function AboutPage() {
   const { language, t, navigate } = useMuseum();
+  const { content } = useMuseumContent();
   const isAr = language === 'ar';
 
   const phases = [
@@ -137,7 +138,7 @@ export function AboutPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {TEAM_ROLES.map((item) => (
+          {content.teamRoles.map((item) => (
             <article
               key={item.id}
               className="bg-[#1b1a18] border border-[#C5A46D]/18 p-6 space-y-3"

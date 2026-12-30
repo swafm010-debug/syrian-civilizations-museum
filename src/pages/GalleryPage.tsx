@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react';
 import { useMuseum } from '../context/MuseumContext';
-import { useMuseum } from '../context/MuseumContext';
 import { useMuseumContent } from '../context/MuseumContentContext';
 import type { ArtifactRecord, HallSlug } from '../types/museum';
 import {

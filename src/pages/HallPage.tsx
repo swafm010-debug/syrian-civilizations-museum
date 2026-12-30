@@ -2,10 +2,8 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, ArrowRight, CalendarClock, ExternalLink, MapPin } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
 import {
-  getAdjacentHalls,
-  getArtifactsByHall,
-  getHallBySlug,
-} from '../data/repository';
+  useMuseumContent,
+} from '../context/MuseumContentContext';
 import type { ArtifactRecord, HallSlug } from '../types/museum';
 import { SafeImage } from '../components/SafeImage';
 import { ModelViewerPlaceholder } from '../components/ModelViewerPlaceholder';
@@ -24,6 +22,7 @@ interface HallPageProps {
 
 export function HallPage({ slug }: HallPageProps) {
   const { language, t, navigate, markHallVisited } = useMuseum();
+  const { getAdjacentHalls, getArtifactsByHall, getHallBySlug } = useMuseumContent();
   const [selectedArtifact, setSelectedArtifact] = useState<ArtifactRecord | null>(null);
   const isAr = language === 'ar';
   const BackArrow = isAr ? ArrowRight : ArrowLeft;

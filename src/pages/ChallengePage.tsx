@@ -1,9 +1,11 @@
 import { Compass, Layers, Shield } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { HALLS } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
 
 export function ChallengePage() {
   const { language, visitedHalls, progressPercent, navigate } = useMuseum();
+  const { content } = useMuseumContent();
+  const HALLS = content.halls;
   const isAr = language === 'ar';
 
   const plannedModules = [

@@ -1,6 +1,5 @@
 import { ArrowLeft, ArrowRight, CheckCircle2, RotateCcw } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { useMuseum } from '../context/MuseumContext';
 import { useMuseumContent } from '../context/MuseumContentContext';
 import { SafeImage } from '../components/SafeImage';
 import { RevealOnScroll } from '../components/RevealOnScroll';

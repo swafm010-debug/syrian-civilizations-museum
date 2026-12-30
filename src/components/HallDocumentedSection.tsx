@@ -8,7 +8,8 @@ import {
   RotateCcw,
 } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { getReferencesByIds } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
+import { recordQuizAttempt } from '../lib/museumWrites';
 import type { CertaintyLevel, HallData } from '../types/museum';
 import { RevealOnScroll } from './RevealOnScroll';
 import { UgariticAlphabetExplorer } from './UgariticAlphabetExplorer';
@@ -49,6 +50,7 @@ const CERTAINTY_META: Record<
 
 export function HallDocumentedSection({ hall }: HallDocumentedSectionProps) {
   const { language, t } = useMuseum();
+  const { getReferencesByIds } = useMuseumContent();
   const isAr = language === 'ar';
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, number>>({});
 
@@ -58,7 +60,24 @@ export function HallDocumentedSection({ hall }: HallDocumentedSectionProps) {
   const hallReferences = getReferencesByIds(content.referenceIds);
 
   const handleSelectOption = (questionId: string, optionIndex: number) => {
-    setSelectedAnswers((prev) => ({ ...prev, [questionId]: optionIndex }));
+    setSelectedAnswers((prev) => {
+      const next = { ...prev, [questionId]: optionIndex };
+      if (
+        Object.keys(next).length === content.discoverQuestions.length &&
+        Object.keys(prev).length < content.discoverQuestions.length
+      ) {
+        const score = content.discoverQuestions.reduce(
+          (acc, q) => acc + (next[q.id] === q.correctIndex ? 1 : 0),
+          0
+        );
+        void recordQuizAttempt({
+          hallId: hall.id,
+          score,
+          total: content.discoverQuestions.length,
+        });
+      }
+      return next;
+    });
   };
 
   const handleResetQuiz = () => {

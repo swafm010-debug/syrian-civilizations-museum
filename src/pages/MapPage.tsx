@@ -7,7 +7,6 @@ import {
   MapPin,
 } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { useMuseum } from '../context/MuseumContext';
 import { useMuseumContent } from '../context/MuseumContentContext';
 import type { HallSlug } from '../types/museum';
 import { SyriaGeoMap } from '../components/SyriaSchematicMap';

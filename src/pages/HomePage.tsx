@@ -1,7 +1,6 @@
 import { ArrowLeft, ArrowRight, Compass, Layers, MapPin, Shield } from 'lucide-react';
 import { useState } from 'react';
 import { useMuseum } from '../context/MuseumContext';
-import { useMuseum } from '../context/MuseumContext';
 import { useMuseumContent } from '../context/MuseumContentContext';
 import type { ArtifactRecord } from '../types/museum';
 import { SafeImage } from '../components/SafeImage';
@@ -123,7 +122,7 @@ export function HomePage() {
           <div>
             <p className="text-xs text-[#9E9689]">{isAr ? 'بيئة التشغيل' : 'Architecture'}</p>
             <p className="text-lg font-semibold text-[#F5F1E8] mt-1">
-              {isAr ? 'محلية دون مفاتيح API' : 'Offline & Zero API Keys'}
+              {isAr ? 'محتوى حي من قاعدة البيانات' : 'Live Database Content'}
             </p>
           </div>
           <div>

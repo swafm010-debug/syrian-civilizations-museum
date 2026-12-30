@@ -1,11 +1,13 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { HALLS } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import { SafeImage } from '../components/SafeImage';
 
 export function TimelinePage() {
   const { language, t, navigate } = useMuseum();
+  const { content } = useMuseumContent();
+  const HALLS = content.halls;
   const [activeIndex, setActiveIndex] = useState(0);
   const isAr = language === 'ar';
   const ForwardArrow = isAr ? ArrowLeft : ArrowRight;

@@ -2,10 +2,11 @@ import { useState } from 'react';
 import { BookOpen, Info } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
 import alphabetData from '../data/ugariticAlphabet.json';
-import { getReferencesByIds } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
 
 export function UgariticAlphabetExplorer() {
   const { language, t } = useMuseum();
+  const { getReferencesByIds } = useMuseumContent();
   const isAr = language === 'ar';
   const [selectedOrder, setSelectedOrder] = useState<number>(1);
   const [activeExampleId, setActiveExampleId] = useState<string>(alphabetData.examples[0].id);

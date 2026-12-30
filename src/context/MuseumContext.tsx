@@ -18,6 +18,16 @@ const STORAGE_KEY_MUSIC_VOL = 'scvm_music_volume_v1';
 const STORAGE_KEY_MUSIC_MUTED = 'scvm_music_muted_v1';
 const DEFAULT_MUSIC_VOLUME = 0.25;
 
+const FALLBACK_HALL_IDS = [
+  'ebla',
+  'ugarit',
+  'mari',
+  'palmyra',
+  'roman-byzantine',
+  'islamic',
+  'heritage',
+];
+
 const VALID_HALL_SLUGS = new Set<string>(FALLBACK_HALL_IDS);
 
 function parseHashToRoute(hash: string): RouteState {
@@ -40,16 +50,6 @@ function parseHashToRoute(hash: string): RouteState {
   }
   return { page: 'home' };
 }
-
-const FALLBACK_HALL_IDS = [
-  'ebla',
-  'ugarit',
-  'mari',
-  'palmyra',
-  'roman-byzantine',
-  'islamic',
-  'heritage',
-];
 
 export function routeToHash(route: RouteState): string {
   switch (route.page) {

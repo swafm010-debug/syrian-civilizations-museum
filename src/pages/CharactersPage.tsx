@@ -1,9 +1,10 @@
 import { useMuseum } from '../context/MuseumContext';
-import { FIGURES } from '../data/repository';
+import { useMuseumContent } from '../context/MuseumContentContext';
 import { VirtualGuideSlot } from '../components/VirtualGuideSlot';
 
 export function CharactersPage() {
   const { language, navigate } = useMuseum();
+  const { content } = useMuseumContent();
   const isAr = language === 'ar';
 
   return (
@@ -27,7 +28,7 @@ export function CharactersPage() {
       </header>
 
       <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {FIGURES.map((figure) => (
+        {content.figures.map((figure) => (
           <VirtualGuideSlot key={figure.id} figure={figure} />
         ))}
       </section>

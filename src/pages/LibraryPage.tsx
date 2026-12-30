@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import { BookOpen, ExternalLink } from 'lucide-react';
 import { useMuseum } from '../context/MuseumContext';
-import { useMuseum } from '../context/MuseumContext';
 import { useMuseumContent } from '../context/MuseumContentContext';
 import type { ReferenceRecord } from '../types/museum';
 
