@@ -1,0 +1,62 @@
+[
+  {
+    "id": "role-lead",
+    "role": {
+      "ar": "إدارة المشروع والرؤية المتحفية",
+      "en": "Project Direction & Curatorial Vision"
+    },
+    "responsibility": {
+      "ar": "تنسيق مراحل التنفيذ وضبط الهوية البصرية ومتابعة متطلبات مسابقة الأسبوع البرمجي العربي.",
+      "en": "Coordinating implementation phases, museum identity, and Arab Code Week competition goals."
+    },
+    "memberPlaceholder": {
+      "ar": "يُدرج اسم الطالب/الطالبة بعد الاعتماد",
+      "en": "Student name to be listed upon confirmation"
+    }
+  },
+  {
+    "id": "role-dev",
+    "role": {
+      "ar": "تطوير الواجهات وتجربة المستخدم",
+      "en": "Frontend Engineering & UX/UI"
+    },
+    "responsibility": {
+      "ar": "بناء الصفحات والقاعات السبع ونظام اللغتين والتجاوب وتجهيز مكونات المرحلة القادمة.",
+      "en": "Building the pages, seven halls, bilingual navigation, responsiveness, and modular placeholders."
+    },
+    "memberPlaceholder": {
+      "ar": "يُدرج اسم الطالب/الطالبة بعد الاعتماد",
+      "en": "Student name to be listed upon confirmation"
+    }
+  },
+  {
+    "id": "role-research",
+    "role": {
+      "ar": "البحث التاريخي والتوثيق المرجعي",
+      "en": "Historical Research & Documentation"
+    },
+    "responsibility": {
+      "ar": "مراجعة التواريخ الدقيقة والقطع الأثرية والمصادر العلمية قبل إدراجها في ملفات JSON.",
+      "en": "Verifying exact historical dates, artifacts, and academic citations prior to JSON publication."
+    },
+    "memberPlaceholder": {
+      "ar": "يُدرج اسم الطالب/الطالبة بعد الاعتماد",
+      "en": "Student name to be listed upon confirmation"
+    }
+  },
+  {
+    "id": "role-media",
+    "role": {
+      "ar": "الوسائط والنماذج ثلاثية الأبعاد (المراحل القادمة)",
+      "en": "Media & 3D Assets (Upcoming Phases)"
+    },
+    "responsibility": {
+      "ar": "إعداد التسجيلات الصوتية والمرئية المحلية وملفات GLB المخصصة للقاعات الحضارية.",
+      "en": "Preparing local audio/video guides and GLB 3D models for future integration inside each hall."
+    },
+    "memberPlaceholder": {
+      "ar": "يُدرج اسم الطالب/الطالبة بعد الاعتماد",
+      "en": "Student name to be listed upon confirmation"
+    }
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "sourceTablet": "RS 12.063 · KTU 5.6",
+    "direction": "ltr",
+    "totalLetters": 30,
+    "wordDivider": {
+      "glyph": "𐎟",
+      "codePoint": "U+1039F",
+      "unicodeName": "UGARITIC WORD DIVIDER"
+    },
+    "referenceIds": ["ref-ugarit-unicode", "ref-ugarit-ktu", "ref-ugarit-dictionary"]
+  },
+  "letters": [
+    { "order": 1, "row": 1, "glyph": "𐎀", "codePoint": "U+10380", "unicodeName": "UGARITIC LETTER ALPA", "transliteration": "ʾa", "note": { "ar": "همزة متلوة بحركة فتح (تُستخدم للتمييز الصرفي بين ثلاث صيغ للهمزة في نهاية الأبجدية وبدايتها).", "en": "Glottal stop with /a/ vowel quality (one of three aleph signs distinguishing vowel onset)." } },
+    { "order": 2, "row": 1, "glyph": "𐎁", "codePoint": "U+10381", "unicodeName": "UGARITIC LETTER BETA", "transliteration": "b", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (b).", "en": "Consonantal sign conventionally transliterated as (b)." } },
+    { "order": 3, "row": 1, "glyph": "𐎂", "codePoint": "U+10382", "unicodeName": "UGARITIC LETTER GAMLA", "transliteration": "g", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (g).", "en": "Consonantal sign conventionally transliterated as (g)." } },
+    { "order": 4, "row": 1, "glyph": "𐎃", "codePoint": "U+10383", "unicodeName": "UGARITIC LETTER KHA", "transliteration": "ḫ", "note": { "ar": "رمز صامت حلقي/طبقي مهموس يُنقل علمياً بـ (ḫ)، ويقابل صوتياً الخاء في اللغات السامية المقارنة.", "en": "Consonantal sign transliterated as (ḫ), corresponding in comparative Semitics to a voiceless velar/uvular fricative." } },
+    { "order": 5, "row": 1, "glyph": "𐎄", "codePoint": "U+10384", "unicodeName": "UGARITIC LETTER DELTA", "transliteration": "d", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (d).", "en": "Consonantal sign conventionally transliterated as (d)." } },
+    { "order": 6, "row": 1, "glyph": "𐎅", "codePoint": "U+10385", "unicodeName": "UGARITIC LETTER HO", "transliteration": "h", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (h).", "en": "Consonantal sign conventionally transliterated as (h)." } },
+    { "order": 7, "row": 1, "glyph": "𐎆", "codePoint": "U+10386", "unicodeName": "UGARITIC LETTER WO", "transliteration": "w", "note": { "ar": "رمز صامت/شبه صائت يُنقل علمياً بالحرف (w).", "en": "Consonantal/glide sign transliterated as (w)." } },
+    { "order": 8, "row": 1, "glyph": "𐎇", "codePoint": "U+10387", "unicodeName": "UGARITIC LETTER ZETA", "transliteration": "z", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (z).", "en": "Consonantal sign conventionally transliterated as (z)." } },
+    { "order": 9, "row": 1, "glyph": "𐎈", "codePoint": "U+10388", "unicodeName": "UGARITIC LETTER HOTA", "transliteration": "ḥ", "note": { "ar": "رمز صامت يُنقل علمياً بـ (ḥ)، ويُميَّز عن (h) و(ḫ) في النقوش الأوغاريتية.", "en": "Consonantal sign transliterated as (ḥ), distinguished from (h) and (ḫ) in Ugaritic orthography." } },
+    { "order": 10, "row": 1, "glyph": "𐎉", "codePoint": "U+10389", "unicodeName": "UGARITIC LETTER TET", "transliteration": "ṭ", "note": { "ar": "رمز صامت مفخم يُنقل علمياً بـ (ṭ).", "en": "Emphatic consonantal sign transliterated as (ṭ)." } },
+
+    { "order": 11, "row": 2, "glyph": "𐎊", "codePoint": "U+1038A", "unicodeName": "UGARITIC LETTER YOD", "transliteration": "y", "note": { "ar": "رمز صامت/شبه صائت يُنقل علمياً بالحرف (y).", "en": "Consonantal/glide sign transliterated as (y)." } },
+    { "order": 12, "row": 2, "glyph": "𐎋", "codePoint": "U+1038B", "unicodeName": "UGARITIC LETTER KAF", "transliteration": "k", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (k).", "en": "Consonantal sign conventionally transliterated as (k)." } },
+    { "order": 13, "row": 2, "glyph": "𐎌", "codePoint": "U+1038C", "unicodeName": "UGARITIC LETTER SHIN", "transliteration": "š", "note": { "ar": "رمز صامت احتكاكي يُنقل علمياً بـ (š).", "en": "Sibilant consonantal sign transliterated as (š)." } },
+    { "order": 14, "row": 2, "glyph": "𐎍", "codePoint": "U+1038D", "unicodeName": "UGARITIC LETTER LAMDA", "transliteration": "l", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (l).", "en": "Consonantal sign conventionally transliterated as (l)." } },
+    { "order": 15, "row": 2, "glyph": "𐎎", "codePoint": "U+1038E", "unicodeName": "UGARITIC LETTER MEM", "transliteration": "m", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (m).", "en": "Consonantal sign conventionally transliterated as (m)." } },
+    { "order": 16, "row": 2, "glyph": "𐎏", "codePoint": "U+1038F", "unicodeName": "UGARITIC LETTER DHAL", "transliteration": "ḏ", "note": { "ar": "رمز صامت يُنقل علمياً بـ (ḏ) وفق التقاليد الأكاديمية للأوغاريتية.", "en": "Consonantal sign transliterated as (ḏ) in standard Ugaritic scholarship." } },
+    { "order": 17, "row": 2, "glyph": "𐎐", "codePoint": "U+10390", "unicodeName": "UGARITIC LETTER NUN", "transliteration": "n", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (n).", "en": "Consonantal sign conventionally transliterated as (n)." } },
+    { "order": 18, "row": 2, "glyph": "𐎑", "codePoint": "U+10391", "unicodeName": "UGARITIC LETTER ZU", "transliteration": "ẓ", "note": { "ar": "رمز صامت مفخم يُنقل علمياً بـ (ẓ).", "en": "Emphatic consonantal sign transliterated as (ẓ)." } },
+    { "order": 19, "row": 2, "glyph": "𐎒", "codePoint": "U+10392", "unicodeName": "UGARITIC LETTER SAMKA", "transliteration": "s", "note": { "ar": "رمز صامت صفيري يُنقل علمياً بالحرف (s).", "en": "Sibilant consonantal sign transliterated as (s)." } },
+    { "order": 20, "row": 2, "glyph": "𐎓", "codePoint": "U+10393", "unicodeName": "UGARITIC LETTER AIN", "transliteration": "ʿ", "note": { "ar": "رمز صامت حلقي يُنقل علمياً بـ (ʿ).", "en": "Pharyngeal consonantal sign transliterated as (ʿ)." } },
+
+    { "order": 21, "row": 3, "glyph": "𐎔", "codePoint": "U+10394", "unicodeName": "UGARITIC LETTER PU", "transliteration": "p", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (p).", "en": "Consonantal sign conventionally transliterated as (p)." } },
+    { "order": 22, "row": 3, "glyph": "𐎕", "codePoint": "U+10395", "unicodeName": "UGARITIC LETTER SADE", "transliteration": "ṣ", "note": { "ar": "رمز صامت مفخم يُنقل علمياً بـ (ṣ).", "en": "Emphatic sibilant sign transliterated as (ṣ)." } },
+    { "order": 23, "row": 3, "glyph": "𐎖", "codePoint": "U+10396", "unicodeName": "UGARITIC LETTER QOPA", "transliteration": "q", "note": { "ar": "رمز صامت لهوي يُنقل علمياً بالحرف (q).", "en": "Uvular consonantal sign transliterated as (q)." } },
+    { "order": 24, "row": 3, "glyph": "𐎗", "codePoint": "U+10397", "unicodeName": "UGARITIC LETTER RASHA", "transliteration": "r", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (r).", "en": "Consonantal sign conventionally transliterated as (r)." } },
+    { "order": 25, "row": 3, "glyph": "𐎘", "codePoint": "U+10398", "unicodeName": "UGARITIC LETTER THANNA", "transliteration": "ṯ", "note": { "ar": "رمز صامت احتكاكي يُنقل علمياً بـ (ṯ).", "en": "Interdental consonantal sign transliterated as (ṯ)." } },
+    { "order": 26, "row": 3, "glyph": "𐎙", "codePoint": "U+10399", "unicodeName": "UGARITIC LETTER GHAIN", "transliteration": "ġ", "note": { "ar": "رمز صامت يُنقل علمياً بـ (ġ).", "en": "Consonantal sign transliterated as (ġ)." } },
+    { "order": 27, "row": 3, "glyph": "𐎚", "codePoint": "U+1039A", "unicodeName": "UGARITIC LETTER TO", "transliteration": "t", "note": { "ar": "رمز صامت يُنقل علمياً بالحرف (t).", "en": "Consonantal sign conventionally transliterated as (t)." } },
+    { "order": 28, "row": 3, "glyph": "𐎛", "codePoint": "U+1039B", "unicodeName": "UGARITIC LETTER I", "transliteration": "ʾi", "note": { "ar": "الرمز الإضافي الأول في نهاية القائمة الأبجدية؛ همزة مع حركة الكسر (تساعد في كتابة الألفاظ الأجنبية كالحورية).", "en": "First appended sign at the end of the abecedary; glottal stop with /i/ vowel quality (useful for foreign terms such as Hurrian)." } },
+    { "order": 29, "row": 3, "glyph": "𐎜", "codePoint": "U+1039C", "unicodeName": "UGARITIC LETTER U", "transliteration": "ʾu", "note": { "ar": "الرمز الإضافي الثاني في نهاية القائمة الأبجدية؛ همزة مع حركة الضم.", "en": "Second appended sign at the end of the abecedary; glottal stop with /u/ vowel quality." } },
+    { "order": 30, "row": 3, "glyph": "𐎝", "codePoint": "U+1039D", "unicodeName": "UGARITIC LETTER SSU", "transliteration": "s̀", "note": { "ar": "الرمز الثلاثون والأخير في ترتيب RS 12.063؛ يُنقل عادةً بـ (s̀) ويُستخدم غالباً في أسماء وكلمات غير سامية.", "en": "Thirtieth and final sign in RS 12.063; conventionally transliterated as (s̀), mainly attested in non-Semitic words and names." } }
+  ],
+  "examples": [
+    {
+      "id": "ex-mlk",
+      "glyphs": "𐎎𐎍𐎋",
+      "transliteration": "mlk",
+      "letters": ["𐎎", "𐎍", "𐎋"],
+      "meaning": {
+        "ar": "ملك / حاكم",
+        "en": "king / ruler"
+      },
+      "context": {
+        "ar": "جذر سامي شمالي غربي واسع الورود في النصوص الإدارية والملكية الأوغاريتية.",
+        "en": "Common Northwest Semitic root attested across Ugaritic royal and administrative records."
+      }
+    },
+    {
+      "id": "ex-bcl",
+      "glyphs": "𐎁𐎓𐎍",
+      "transliteration": "bʿl",
+      "letters": ["𐎁", "𐎓", "𐎍"],
+      "meaning": {
+        "ar": "سيد / ربّ / الإله بعل",
+        "en": "lord / master / the deity Baal"
+      },
+      "context": {
+        "ar": "مفردة محورية في «دورة بعل» وفي التسميات الدينية والطقوسية في أوغاريت.",
+        "en": "Central term in the Baal Cycle as well as ritual and cultic texts from Ugarit."
+      }
+    },
+    {
+      "id": "ex-bt",
+      "glyphs": "𐎁𐎚",
+      "transliteration": "bt",
+      "letters": ["𐎁", "𐎚"],
+      "meaning": {
+        "ar": "بيت / معبد / أسرة",
+        "en": "house / temple / household"
+      },
+      "context": {
+        "ar": "تظهر في العبارات المركّبة الدالة على القصور أو المعابد والبيوت الحضرية.",
+        "en": "Appears in construct expressions referring to palaces, sanctuaries, and domestic households."
+      }
+    },
+    {
+      "id": "ex-il",
+      "glyphs": "𐎛𐎍",
+      "transliteration": "ʾil",
+      "letters": ["𐎛", "𐎍"],
+      "meaning": {
+        "ar": "إله / كبير الآلهة «إيل»",
+        "en": "god / the head deity El"
+      },
+      "context": {
+        "ar": "يُلاحظ استخدام رمز الهمزة المكسورة (𐎛) في بداية اللفظ، كما في تركيب «𐎁𐎚𐎟𐎛𐎍» (بيت إيل).",
+        "en": "Demonstrates the /i/-colored aleph sign (𐎛), as in the phrase 𐎁𐎚𐎟𐎛𐎍 (bt · ʾil, 'house of El')."
+      }
+    }
+  ]
+}

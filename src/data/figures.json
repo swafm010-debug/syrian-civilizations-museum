@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig-ebla",
+    "hallId": "ebla",
+    "roleTitle": {
+      "ar": "مساعد الأرشيف والكتابة (شخصية مخطط لها)",
+      "en": "Archive & Script Guide (planned character)"
+    },
+    "eraContext": {
+      "ar": "مملكة إيبلا",
+      "en": "Kingdom of Ebla"
+    },
+    "narrativeFocus": {
+      "ar": "شرح كيفية تنظيم الألواح الطينية وحفظ الوثائق الإدارية داخل القصر الملكي بأسلوب تعليمي موثق.",
+      "en": "Explaining how clay tablets and administrative archives were organized inside the royal palace."
+    },
+    "implementationStage": {
+      "ar": "مؤجلة إلى المرحلة اللاحقة",
+      "en": "Deferred to a later phase"
+    }
+  },
+  {
+    "id": "fig-ugarit",
+    "hallId": "ugarit",
+    "roleTitle": {
+      "ar": "دليل المرفأ والأبجدية (شخصية مخطط لها)",
+      "en": "Port & Alphabet Guide (planned character)"
+    },
+    "eraContext": {
+      "ar": "مملكة أوغاريت",
+      "en": "Kingdom of Ugarit"
+    },
+    "narrativeFocus": {
+      "ar": "تقديم قصة التبادل البحري في المتوسط وتطور الكتابة الأبجدية المسمارية اعتماداً على النصوص المعتمدة.",
+      "en": "Presenting maritime trade narratives and early alphabetic writing grounded in verified sources."
+    },
+    "implementationStage": {
+      "ar": "مؤجلة إلى المرحلة اللاحقة",
+      "en": "Deferred to a later phase"
+    }
+  },
+  {
+    "id": "fig-palmyra",
+    "hallId": "palmyra",
+    "roleTitle": {
+      "ar": "دليل القوافل والعمارة (شخصية مخطط لها)",
+      "en": "Caravan & Architecture Guide (planned character)"
+    },
+    "eraContext": {
+      "ar": "تدمر والمدن السورية القديمة",
+      "en": "Palmyra & Ancient Syrian Cities"
+    },
+    "narrativeFocus": {
+      "ar": "استعراض دور الواحات والطرق التجارية وفنون النحت المعماري بلغة مبسطة وموثقة.",
+      "en": "Highlighting oasis caravan routes and monumental stone architecture in accessible documented prose."
+    },
+    "implementationStage": {
+      "ar": "مؤجلة إلى المرحلة اللاحقة",
+      "en": "Deferred to a later phase"
+    }
+  },
+  {
+    "id": "fig-islamic",
+    "hallId": "islamic",
+    "roleTitle": {
+      "ar": "دليل العمارة والحرف (شخصية مخطط لها)",
+      "en": "Architecture & Craft Guide (planned character)"
+    },
+    "eraContext": {
+      "ar": "العصور الإسلامية والتراث السوري",
+      "en": "Islamic Era & Living Heritage"
+    },
+    "narrativeFocus": {
+      "ar": "التعريف بأسرار الهندسة الحجرية والزخارف والموروث الثقافي السوري عبر العصور.",
+      "en": "Introducing stone geometry, ornament, and enduring Syrian cultural traditions."
+    },
+    "implementationStage": {
+      "ar": "مؤجلة إلى المرحلة اللاحقة",
+      "en": "Deferred to a later phase"
+    }
+  }
+]

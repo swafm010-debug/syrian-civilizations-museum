@@ -1,0 +1,296 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #151515;
+  --color-charcoal: #1c1c1c;
+  --color-surface: #252525;
+  --color-surface-elevated: #2c2c2c;
+  --color-gold: #c5a46d;
+  --color-gold-soft: #d4b886;
+  --color-stone-beige: #d8c8a8;
+  --color-warm-white: #f5f1e8;
+  --color-muted-stone: #9e9689;
+  --font-arabic: "Cairo", "Tajawal", system-ui, sans-serif;
+  --font-arabic-body: "Tajawal", "Cairo", system-ui, sans-serif;
+  --font-display-en: "Cormorant Garamond", Georgia, serif;
+}
+
+@layer base {
+  html {
+    background-color: #151515;
+    color: #f5f1e8;
+    scroll-behavior: smooth;
+    font-family: "Tajawal", "Cairo", system-ui, sans-serif;
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] h4 {
+    font-family: "Cairo", "Tajawal", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  html[dir="ltr"] {
+    font-family: "Tajawal", "Cairo", system-ui, sans-serif;
+  }
+
+  html[dir="ltr"] h1,
+  html[dir="ltr"] h2,
+  html[dir="ltr"] h3,
+  html[dir="ltr"] h4,
+  .font-en-serif {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #151515;
+    color: #f5f1e8;
+    min-height: 100vh;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #c5a46d;
+    outline-offset: 2px;
+  }
+}
+
+.gold-hairline {
+  border-color: rgba(197, 164, 109, 0.22);
+}
+
+.gold-radial-glow {
+  background: radial-gradient(
+    ellipse 60% 45% at 50% 0%,
+    rgba(197, 164, 109, 0.14) 0%,
+    rgba(197, 164, 109, 0.03) 50%,
+    rgba(21, 21, 21, 0) 100%
+  );
+}
+
+.museum-card-shadow {
+  box-shadow: 0 18px 42px -18px rgba(0, 0, 0, 0.65);
+}
+
+.editorial-ease {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes museumFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-museum-enter {
+  animation: museumFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-museum-enter-delayed {
+  animation: museumFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-museum-enter,
+  .animate-museum-enter-delayed {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #151515;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 164, 109, 0.32);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 164, 109, 0.52);
+}
+
+/* Museum Leaflet Geographic Map Theme */
+.museum-leaflet-map .leaflet-container {
+  background-color: #16181c;
+  direction: ltr;
+  font-family: "Tajawal", "Cairo", system-ui, sans-serif;
+}
+
+.museum-leaflet-map .leaflet-tile-pane {
+  filter: invert(91%) hue-rotate(180deg) brightness(0.9) contrast(0.94) sepia(0.2) saturate(0.88);
+}
+
+.museum-leaflet-map .leaflet-control-zoom {
+  border: 1px solid rgba(197, 164, 109, 0.35) !important;
+  border-radius: 2px !important;
+  overflow: hidden;
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.85) !important;
+}
+
+.museum-leaflet-map .leaflet-control-zoom a {
+  background-color: rgba(21, 21, 21, 0.94) !important;
+  color: #f5f1e8 !important;
+  border-bottom: 1px solid rgba(197, 164, 109, 0.25) !important;
+  width: 34px !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  font-size: 16px !important;
+}
+
+.museum-leaflet-map .leaflet-control-zoom a:hover {
+  background-color: #c5a46d !important;
+  color: #151515 !important;
+}
+
+.museum-leaflet-map .leaflet-control-zoom a:last-child {
+  border-bottom: none !important;
+}
+
+.museum-leaflet-map .leaflet-control-attribution {
+  background-color: rgba(21, 21, 21, 0.88) !important;
+  color: #d8c8a8 !important;
+  font-size: 10px !important;
+  padding: 2px 6px !important;
+  border-top: 1px solid rgba(197, 164, 109, 0.2);
+}
+
+.museum-leaflet-map .leaflet-control-attribution a {
+  color: #c5a46d !important;
+}
+
+.museum-leaflet-map .leaflet-popup-content-wrapper {
+  background-color: #1b1b1a !important;
+  color: #f5f1e8 !important;
+  border: 1px solid rgba(197, 164, 109, 0.48);
+  border-radius: 2px !important;
+  padding: 0 !important;
+  box-shadow: 0 20px 44px -12px rgba(0, 0, 0, 0.85) !important;
+}
+
+.museum-leaflet-map .leaflet-popup-content {
+  margin: 0 !important;
+  width: auto !important;
+}
+
+.museum-leaflet-map .leaflet-popup-tip {
+  background-color: #1b1b1a !important;
+  border: 1px solid rgba(197, 164, 109, 0.48);
+}
+
+.museum-leaflet-map .leaflet-popup-close-button {
+  color: #d8c8a8 !important;
+  top: 6px !important;
+  right: 8px !important;
+  width: 24px !important;
+  height: 24px !important;
+  font-size: 18px !important;
+  z-index: 20;
+  background: rgba(21, 21, 21, 0.78) !important;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.museum-leaflet-map .leaflet-popup-close-button:hover {
+  color: #c5a46d !important;
+}
+
+.syria-leaflet-divicon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.syria-marker-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.syria-marker-halo {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(197, 164, 109, 0.85);
+  background: rgba(197, 164, 109, 0.18);
+  animation: museumMarkerPulse 2.2s ease-out infinite;
+}
+
+@keyframes museumMarkerPulse {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(1.25);
+    opacity: 0.2;
+  }
+  100% {
+    transform: scale(0.85);
+    opacity: 0.9;
+  }
+}
+
+.syria-marker-dot {
+  position: relative;
+  width: 15px;
+  height: 15px;
+  border-radius: 9999px;
+  background-color: #151515;
+  border: 2.5px solid #c5a46d;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.syria-marker-wrap.is-selected .syria-marker-dot {
+  width: 18px;
+  height: 18px;
+  background-color: #c5a46d;
+  border-color: #f5f1e8;
+}
+
+.syria-marker-wrap:hover .syria-marker-dot {
+  transform: scale(1.18);
+}
+
+.syria-marker-tooltip.leaflet-tooltip {
+  background-color: rgba(21, 21, 21, 0.95);
+  border: 1px solid rgba(197, 164, 109, 0.45);
+  border-radius: 2px;
+  color: #f5f1e8;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65);
+}
+
+.syria-marker-tooltip.leaflet-tooltip-top::before {
+  border-top-color: rgba(197, 164, 109, 0.45);
+}
+

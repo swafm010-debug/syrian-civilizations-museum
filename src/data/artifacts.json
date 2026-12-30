@@ -1,0 +1,2873 @@
+[
+  {
+    "id": "art-ebla-01",
+    "accessionCode": "TM.75.G.02420",
+    "hallId": "ebla",
+    "title": {
+      "ar": "لوح معاهدة إيبلا وأبارسال (CDLI P241971)",
+      "en": "Treaty Tablet Between Ebla and Abarsal (CDLI P241971)"
+    },
+    "category": {
+      "ar": "معاهدة دبلوماسية دولية",
+      "en": "International Diplomatic Treaty"
+    },
+    "materialNote": {
+      "ar": "طين (محفوظ بفعل الحريق والردم الذي طمر الأرشيف)",
+      "en": "Clay (preserved by the fire and collapse debris that sealed the archive)"
+    },
+    "functionNote": {
+      "ar": "تنظيم العلاقات السياسية والقانونية والتجارية بين ملك إيبلا وأبارسال (تُصنف في CDLI بوصفها معاهدة دولية تميل شروطها لغير صالح أبارسال)، وتشمل تنظيم طرق القوافل والنقل النهري والعقوبات عند الإخلال بالبنود.",
+      "en": "Regulated political, legal, and commercial relations between the king of Ebla and Abarsal (classified on CDLI as an international treaty to Abarsal’s disadvantage), covering caravan routes, river transport, and sanctions for violations."
+    },
+    "dimensionsNote": {
+      "ar": "22.1 × 23.9 × 5.0 سم (221.0 × 239.0 × 50.0 مم — موثق مباشرةً من CDLI).",
+      "en": "22.1 × 23.9 × 5.0 cm (221.0 × 239.0 × 50.0 mm — directly verified from CDLI)."
+    },
+    "findspotNote": {
+      "ar": "غرفة الأرشيف الكبرى L 2769 في القصر الملكي G، تل مرديخ (إيبلا)، اكتُشف عام 1975م.",
+      "en": "Great Archive room L 2769 in Royal Palace G, Tell Mardikh (Ebla), excavated in 1975."
+    },
+    "dateNote": {
+      "ar": "نحو 2350–2250 ق.م (تقديري — وفق تأريخ CDLI لفترة إيبلا).",
+      "en": "c. 2350–2250 BCE (approximate — per CDLI Ebla period dating)."
+    },
+    "provenanceNote": {
+      "ar": "رقم التنقيب TM.75.G.02420 (يُختصر شائعاً إلى TM.75.G.2420)، نُشر في ARET 13, 05 (معرّف CDLI: P241971)، اللغة: الإبلائية؛ محفوظ وفق CDLI في المتحف الوطني السوري بإدلب (رمز المجموعة NMSI —، ورقم الجرد التفصيلي غير مدرج في CDLI).",
+      "en": "Excavation number TM.75.G.02420 (commonly shortened to TM.75.G.2420), published as ARET 13, 05 (CDLI ID: P241971), language: Eblaite; held per CDLI at the National Museum of Syria, Idlib (collection code NMSI —; specific accession number unlisted)."
+    },
+    "description": {
+      "ar": "يُعد هذا اللوح من أقدم المعاهدات الدبلوماسية الدولية الموثقة في التاريخ الإنساني، ويبرهن على تطور القانون التجاري والدبلوماسية المكتوبة في شمال سورية خلال العصر البرونزي المبكر. لا يزال الموقع الجغرافي الدقيق لمدينة «أبارسال» محل نقاش بين الباحثين.",
+      "en": "Widely regarded as one of the earliest surviving international diplomatic treaties in human history, demonstrating sophisticated commercial law and written diplomacy in northern Syria during the Early Bronze Age. The exact geographic location of Abarsal remains debated among scholars."
+    },
+    "imageKey": null,
+    "illustrationType": "ebla-treaty",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخيلي محلي (SVG) — لا يمثل صورة فوتوغرافية أرشيفية للوح الأصلي.",
+      "en": "Local conceptual vector illustration (SVG) — not an archival photograph of the original tablet."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): محفوظة في CDLI (الرابط الرسمي P241971) — الحقوق © المديرية العامة للآثار والمتاحف في الجمهورية العربية السورية. لم تُضمَّن محلياً احتراماً لحقوق النشر.",
+      "en": "Original artifact photograph source (future licensing): available on CDLI (P241971) — Photo © Directorate-General for Antiquities and Museums, Syrian Arab Republic. Not bundled locally out of respect for copyright."
+    },
+    "referenceIds": [
+      "ref-ebla-aret13",
+      "ref-ebla-sapienza",
+      "ref-ebla-met"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-ebla-02",
+    "accessionCode": "TM.75.G.1301 · MEE 4, 73",
+    "hallId": "ebla",
+    "title": {
+      "ar": "نموذج من القوائم المعجمية ثنائية اللغة (السومرية–الإبلائية)",
+      "en": "Ebla Bilingual Lexical Lists Excerpt (Sumerian–Eblaite)"
+    },
+    "category": {
+      "ar": "تعليم ومعاجم مسمارية",
+      "en": "Scribal Education & Lexica"
+    },
+    "materialNote": {
+      "ar": "طين منقوش بالخط المسماري (اللوح TM.75.G.1301 لوح دائري صغير دون حردة ختامية/colophon).",
+      "en": "Clay inscribed in cuneiform script (TM.75.G.1301 is a small, rounded tablet without a colophon)."
+    },
+    "functionNote": {
+      "ar": "نص معجمي ومقتطف مدرسي لتدريب الكتبة على مطابقة الرموز والكلمات السومرية بما يقابلها في اللغة الإبلائية المحلية.",
+      "en": "Lexical excerpt and school text training scribes to match Sumerian logograms and words with Eblaite equivalents."
+    },
+    "dimensionsNote": {
+      "ar": "القياسات الدقيقة بالسنتيمتر للوح TM.75.G.1301 غير متحققة في هذا السجل حالياً — يُراجع مجلد MEE 4.",
+      "en": "Exact centimeter measurements for TM.75.G.1301 are not verified in this record — consult MEE 4."
+    },
+    "findspotNote": {
+      "ar": "أرشيف القصر الملكي G، تل مرديخ (إيبلا)، حفريات عام 1975م.",
+      "en": "Royal Palace G archives, Tell Mardikh (Ebla), 1975 excavations."
+    },
+    "dateNote": {
+      "ar": "نحو 2400–2300 ق.م (تقديري ضمن سياق أرشيف القصر G).",
+      "en": "c. 2400–2300 BCE (approximate, within Royal Palace G archive context)."
+    },
+    "provenanceNote": {
+      "ar": "نُشر اللوح TM.75.G.1301 بوصفه MEE 4, 73 ضمن مجلد Materiali Epigrafici di Ebla, Vol. 4 (تحرير Giovanni Pettinato، 1982)، ويرتبط علمياً بتكوّن القوائم المعجمية الإبلائية ثنائية اللغة.",
+      "en": "TM.75.G.1301 is published as MEE 4, 73 in Materiali Epigrafici di Ebla, Vol. 4 (ed. Giovanni Pettinato, 1982), linked to the formation of the Ebla Bilingual Lexical Lists."
+    },
+    "description": {
+      "ar": "تمثل القوائم المعجمية في إيبلا أحد أقدم أشكال القواميس المنظمة في التاريخ، وقد أتاحت للعلماء فك رموز اللغة الإبلائية بوصفها لغة سامية شرقية مبكرة دوّنها الكتبة باستخدام الخط المسماري السومري. يظهر TM.75.G.1301 بوصفه مقتطفاً مدرسياً متصلاً بتلك المنظومة.",
+      "en": "The Ebla lexical lists are among the earliest systematic dictionaries in history, enabling scholars to decipher Eblaite as an archaic East Semitic language recorded in Sumerian cuneiform. TM.75.G.1301 serves as a small rounded school excerpt tied to that broader tradition."
+    },
+    "imageKey": null,
+    "illustrationType": "ebla-lexical",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخيلي محلي (SVG) — يعبّر تخطيطياً عن بنية الأعمدة المعجمية ولا يمثل شكلاً فوتوغرافياً للوح الدائري الأصلي.",
+      "en": "Local conceptual vector illustration (SVG) — schematically depicting multi-column lexical entries, not a photograph of the rounded original tablet."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): غير متاح محلياً بترخيص مفتوح بعد؛ يتطلب إذناً رسمياً من الجهات المتحفية أو نشرة MEE 4 / CDLI.",
+      "en": "Original artifact photograph source (future licensing): not yet bundled locally; requires institutional permission from museum authorities or MEE 4 / CDLI."
+    },
+    "referenceIds": [
+      "ref-ebla-mee4",
+      "ref-ebla-met",
+      "ref-ebla-sapienza"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-ebla-03",
+    "accessionCode": "TM.68.G.61",
+    "hallId": "ebla",
+    "title": {
+      "ar": "جذع تمثال الملك إيبيت ليم البازلتي",
+      "en": "Fragmentary Basalt Torso Statue of King Ibbit-Lim"
+    },
+    "category": {
+      "ar": "نحت ملكي ونقش نذري",
+      "en": "Royal Sculpture & Votive Inscription"
+    },
+    "materialNote": {
+      "ar": "حجر البازلت الداكن المنقوش بنقش مسماري باللغة الأكدية (26 سطراً).",
+      "en": "Dark basalt bearing a 26-line cuneiform inscription in Akkadian."
+    },
+    "functionNote": {
+      "ar": "تمثال نذري يوثق إهداء حوض/وعاء نذري وتمثال للإلهة عشتار من الحاكم إيبيت ليم بن إغريش خيبا (Igrish-Hepa)، الحامل للقب الملكي المحلي «مكيم» (mekim)، طلباً لحياته وحياة أبنائه.",
+      "en": "Votive royal dedication recording the offering of a basin and statue to the goddess Ishtar by ruler Ibbit-Lim, son of Igrish-Hepa, bearing the local royal title mekim, for his life and the life of his sons."
+    },
+    "dimensionsNote": {
+      "ar": "قطعة جذع غير مكتملة (مفقودة الرأس والجزء السفلي)؛ الارتفاع الدقيق ورقم الجرد المتحفي غير متحققين في هذا السجل.",
+      "en": "Fragmentary torso (head and lower body missing); exact surviving height and museum accession number are not verified in this record."
+    },
+    "findspotNote": {
+      "ar": "تل مرديخ (إيبلا)، شمال غرب سورية — اكتُشف عام 1968م.",
+      "en": "Tell Mardikh (Ebla), northwestern Syria — discovered in 1968."
+    },
+    "dateNote": {
+      "ar": "نحو 2000–1900 ق.م (تقديري — العصر البرونزي الوسيط / مرديخ IIIA).",
+      "en": "c. 2000–1900 BCE (approximate — Middle Bronze Age / Mardikh IIIA)."
+    },
+    "provenanceNote": {
+      "ar": "رقم التنقيب TM.68.G.61؛ محفوظ تاريخياً ضمن مجموعات المتحف الوطني بحلب (يتطلب تأكيد رقم الجرد المحلي الحديث).",
+      "en": "Excavation number TM.68.G.61; historically associated with the National Museum of Aleppo collections (current local inventory number requires confirmation)."
+    },
+    "description": {
+      "ar": "يمثل هذا التمثال نقطة التحول الحاسمة في تاريخ التنقيب بموقع تل مرديخ؛ إذ إن النقش الأكدّي المؤلف من 26 سطراً المنحوت على الصدر والظهر سمّى صراحةً «إيبيت ليم» حاكم «إيبلا»، ما أثبت بشكل قاطع أن التل هو موقع مملكة إيبلا القديمة.",
+      "en": "This fragmentary torso marked the decisive breakthrough at Tell Mardikh: its 26-line Akkadian inscription carved across the chest and back explicitly names Ibbit-Lim as ruler of Ebla, definitively confirming the mound’s identity as the ancient kingdom."
+    },
+    "imageKey": null,
+    "illustrationType": "ebla-ibbit-lim",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخيلي محلي (SVG) — لا يمثل صورة فوتوغرافية للتمثال الأصلي.",
+      "en": "Local conceptual vector illustration (SVG) — not an archival photograph of the original statue."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): غير متاح محلياً بترخيص مفتوح بعد؛ يُستمد مستقبلاً بإذن رسمي من المتحف الوطني بحلب / المديرية العامة للآثار والمتاحف.",
+      "en": "Original artifact photograph source (future licensing): not yet bundled locally; to be sourced with official permission from the National Museum of Aleppo / DGAM."
+    },
+    "referenceIds": [
+      "ref-ebla-sapienza",
+      "ref-ebla-britannica",
+      "ref-ebla-unesco"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/ebla/art-ebla-03.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibbit-Lim.png",
+      "institution": {
+        "ar": "المتحف الوطني في حلب (عبر ويكيميديا كومنز)",
+        "en": "National Museum of Aleppo (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Attar-Aram syria",
+        "en": "Attar-Aram syria"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": {
+        "ar": "الجذع البازلتي المنحوت لتمثال الملك إيبيت ليم وعليه نقش مسماري أكادي.",
+        "en": "Carved basalt torso of King Ibbit-Lim inscribed in Akkadian cuneiform."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-ebla-04",
+    "accessionCode": "TM.G · EGYPT",
+    "hallId": "ebla",
+    "title": {
+      "ar": "أجزاء أوانٍ وأغطية حجرية مصرية (خفرع وبيبي الأول)",
+      "en": "Egyptian Royal Stone Vessel Fragments (Khafre & Pepi I)"
+    },
+    "category": {
+      "ar": "هدايا دبلوماسية ومقتنيات مستوردة",
+      "en": "Diplomatic Gifts & Imports"
+    },
+    "materialNote": {
+      "ar": "مرمر/كالسيت مصري (ترافرتين) لغطاء بيبي الأول، وأحجار صلبة مثل الديوريت/غنايس الأنورثوزيت لشظايا خفرع.",
+      "en": "Egyptian calcite/alabaster (travertine) for the Pepi I lid, and hard stones such as diorite/anorthosite gneiss for Khafre fragments."
+    },
+    "functionNote": {
+      "ar": "أوانٍ ملكية فاخرة وصلت ضمن التبادل الدبلوماسي والتجاري بعيد المدى بين بلاط إيبلا ومصر القديمة في عهد الدولة القديمة.",
+      "en": "Prestige royal stone vessels reflecting long-distance trade and diplomatic gift exchange between Ebla and Old Kingdom Egypt."
+    },
+    "dimensionsNote": {
+      "ar": "أجزاء متعددة؛ الأبعاد الدقيقة وأرقام الجرد الفردية (TM.76.G / TM.77.G) غير متحققة لكل قطعة على حدة ضمن هذا الملف.",
+      "en": "Multiple fragments; exact individual dimensions and piece-level inventory IDs (within the TM.76.G / TM.77.G series) are not verified in this file."
+    },
+    "findspotNote": {
+      "ar": "سياقات القصر الملكي G، تل مرديخ (إيبلا).",
+      "en": "Royal Palace G contexts, Tell Mardikh (Ebla)."
+    },
+    "dateNote": {
+      "ar": "منقوشة لفرعونَي الدولة المصرية القديمة خفرع (الأسرة الرابعة) وبيبي الأول (الأسرة السادسة)، واكتُشفت في سياق القصر G (نحو 2400–2300 ق.م، تقديري).",
+      "en": "Inscribed for Old Kingdom pharaohs Khafre (4th Dynasty) and Pepi I (6th Dynasty); recovered from Palace G context (c. 2400–2300 BCE, approx.)."
+    },
+    "provenanceNote": {
+      "ar": "موثقة في تقارير حفريات القصر الملكي G ودراسات التزامن الأثري بين مصر وبلاد الشام.",
+      "en": "Documented in Royal Palace G excavation reports and Egypt–Levant chronological synchronism studies."
+    },
+    "description": {
+      "ar": "تشكل الأغطية والشظايا الحجرية المصرية المنقوشة بأسماء خفرع وبيبي الأول دليلاً مادياً لافتاً على اتساع الشبكة الدبلوماسية لمملكة إيبلا، وتساعد الباحثين على ربط تسلسلها الزمني بتسلسل الدولة المصرية القديمة.",
+      "en": "Stone vessel lids and fragments bearing the royal names of Khafre and Pepi I provide tangible proof of Ebla’s far-reaching diplomatic network and serve as important chronological synchronisms with Old Kingdom Egypt."
+    },
+    "imageKey": null,
+    "illustrationType": "ebla-egyptian-vessel",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخيلي محلي (SVG) — لا يمثل صورة فوتوغرافية للقطع الأصلية.",
+      "en": "Local conceptual vector illustration (SVG) — not an archival photograph of the original fragments."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): غير متاح محلياً بترخيص مفتوح بعد؛ يتطلب الرجوع لتقارير البعثة الإيطالية أو المتاحف الحاضنة.",
+      "en": "Original artifact photograph source (future licensing): not yet bundled locally; requires Italian Archaeological Mission archives or custodian museum permission."
+    },
+    "referenceIds": [
+      "ref-ebla-met",
+      "ref-ebla-sapienza"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-ebla-05",
+    "accessionCode": "TM.G · ARTS",
+    "hallId": "ebla",
+    "title": {
+      "ar": "لوحات تطعيم الأثاث الملكي والمنحوتات المركبة",
+      "en": "Inlaid Royal Furniture Plaques & Composite Sculpture"
+    },
+    "category": {
+      "ar": "فنون قصر ومواد تطعيم",
+      "en": "Palace Arts & Inlays"
+    },
+    "materialNote": {
+      "ar": "أحجار ملونة مختلفة، صدَف، خشب متفحم، وتطعيمات دقيقة.",
+      "en": "Multi-colored stones, shell, carbonized wood, and fine inlays."
+    },
+    "functionNote": {
+      "ar": "زخرفة الأثاث الملكي وتشكيل تماثيل مركبة داخل قاعات القصر الملكي G.",
+      "en": "Adornment of royal furniture and composite statuary displayed within Royal Palace G."
+    },
+    "dimensionsNote": {
+      "ar": "شظايا وقطع مركبة؛ القياسات الفردية وأرقام الجرد غير متحققة في هذا السجل.",
+      "en": "Fragmentary composite pieces; individual measurements and accession numbers are not verified in this record."
+    },
+    "findspotNote": {
+      "ar": "أنقاض القصر الملكي G المحترق، تل مرديخ (إيبلا).",
+      "en": "Burnt destruction debris of Royal Palace G, Tell Mardikh (Ebla)."
+    },
+    "dateNote": {
+      "ar": "النصف الثاني من الألف الثالث ق.م (تقديري).",
+      "en": "Second half of the 3rd millennium BCE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "موثقة في نشرة متحف المتروبوليتان وتقارير البعثة الإيطالية؛ تبقى أرقام القطع الفردية بحاجة لمطابقة كتالوجية دقيقة.",
+      "en": "Referenced by The Metropolitan Museum of Art and Italian Archaeological Mission reports; individual accession IDs await exact catalog matching."
+    },
+    "description": {
+      "ar": "كشفت أنقاض القصر الملكي G عن قطع فنية دقيقة الصنع من المنحوتات المركبة ولوحات التطعيم التي تصوّر مشاهد بشرية وحيوانية، ما يعكس مستوى رفيعاً من الحرفية الفنية السورية التي تقارنها الدراسات بالفن الأكادي اللاحق.",
+      "en": "Palace G yielded refined composite statues and carved inlay plaques depicting human and animal scenes, demonstrating advanced third-millennium Syrian craftsmanship compared by scholars to subsequent Akkadian court art."
+    },
+    "imageKey": null,
+    "illustrationType": "ebla-inlay",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخيلي محلي (SVG) — يعبّر عن فكرة التطعيم الهندسي دون الادعاء بأنه نسخة فوتوغرافية لقطعة مفردة.",
+      "en": "Local conceptual vector illustration (SVG) — representing inlaid plaque motifs rather than a single photographed artifact."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): غير متاح محلياً بترخيص مفتوح بعد؛ يتطلب توثيقاً وإذناً من الجهات المتحفية أو أرشيف البعثة الإيطالية.",
+      "en": "Original artifact photograph source (future licensing): not yet bundled locally; requires custodian museum or Italian Archaeological Mission permission."
+    },
+    "referenceIds": [
+      "ref-ebla-met",
+      "ref-ebla-sapienza"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-ugarit-01",
+    "accessionCode": "RS 12.063 · KTU 5.6",
+    "hallId": "ugarit",
+    "title": {
+      "ar": "لوح الأبجدية الأوغاريتية (أبجدية الثلاثين حرفاً)",
+      "en": "Ugaritic Abecedary Tablet (30-Letter Alphabet)"
+    },
+    "category": {
+      "ar": "كتابة أبجدية وتعليم",
+      "en": "Alphabetic Writing & Education"
+    },
+    "materialNote": {
+      "ar": "طين منقوش بالخط المسماري الأبجدي (30 حرفاً في ثلاثة صفوف أفقية من اليسار إلى اليمين).",
+      "en": "Clay inscribed in alphabetic cuneiform (30 signs arranged left-to-right across three horizontal registers)."
+    },
+    "functionNote": {
+      "ar": "لوح مدرسي تعليمي لتدريب الكتبة على الترتيب القياسي للأبجدية الأوغاريتية ذات النظام الصامتي (Abjad).",
+      "en": "Scribal school exercise tablet recording the canonical order of the 30-letter Ugaritic consonantal alphabet (abjad)."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 5.3 × 4.0 × 1.6 سم (ترد فروق قياس طفيفة بين المصادر والنسخ المطبوعة: الارتفاع بين 4.5 و5.3 سم، والسماكة 1.4–1.6 سم).",
+      "en": "Approx. 5.3 × 4.0 × 1.6 cm (minor variation across secondary reports: height cited 4.5–5.3 cm, thickness 1.4–1.6 cm)."
+    },
+    "findspotNote": {
+      "ar": "القصر الملكي، أوغاريت (رأس شمرا)، سورية.",
+      "en": "Royal Palace, Ugarit (Ras Shamra), Syria."
+    },
+    "dateNote": {
+      "ar": "نحو 1400–1300 ق.م (تقديري — القرن 14–13 ق.م).",
+      "en": "c. 1400–1300 BCE (approximate — 14th–13th century BCE)."
+    },
+    "provenanceNote": {
+      "ar": "رقم التنقيب RS 12.063 (المدرج في المدونة العلمية تحت KTU 5.6 / CAT 5.6)؛ محفوظ في المتحف الوطني بدمشق.",
+      "en": "Excavation number RS 12.063 (cataloged as KTU 5.6 / CAT 5.6); held at the National Museum of Damascus."
+    },
+    "description": {
+      "ar": "يُعد هذا اللوح الطيني الصغير من أهم الوثائق في تاريخ الكتابة الإنسانية، إذ يحفظ الترتيب القياسي الكامل للثلاثين حرفاً التي شكّلت إحدى أقدم الأبجديات المسمارية المنظمة في العالم.",
+      "en": "One of the landmark documents in the history of writing, this small clay tablet preserves the complete canonical order of the 30 signs forming Ugarit’s innovative cuneiform alphabet."
+    },
+    "imageKey": null,
+    "illustrationType": "ugarit-abecedary",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر تخطيطياً عن صفوف الأبجدية الثلاثة ولا يمثل صورة فوتوغرافية للوح الأصلي.",
+      "en": "Local schematic vector illustration (SVG) — represents the three horizontal registers conceptually, not a photograph of the original tablet."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): محفوظة في أرشيف المتحف الوطني بدمشق / المديرية العامة للآثار والمتاحف؛ لم تُضمَّن محلياً لحين الحصول على ترخيص رسمي.",
+      "en": "Original artifact photograph source (future licensing): National Museum of Damascus / DGAM archives; not bundled locally pending official permission."
+    },
+    "referenceIds": [
+      "ref-ugarit-damascus-hymn",
+      "ref-ugarit-ktu",
+      "ref-ugarit-unicode"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-ugarit-02",
+    "accessionCode": "RS 2.022 + RS 3.565 · AO 16641–16642",
+    "hallId": "ugarit",
+    "title": {
+      "ar": "لوح دورة بعل (اللوح الخامس KTU 1.5)",
+      "en": "Baal Cycle Tablet (Tablet 5, KTU 1.5)"
+    },
+    "category": {
+      "ar": "أدب وأساطير دينية",
+      "en": "Literature & Mythology"
+    },
+    "materialNote": {
+      "ar": "طين منقوش بالأبجدية المسمارية الأوغاريتية.",
+      "en": "Clay inscribed in Ugaritic alphabetic cuneiform."
+    },
+    "functionNote": {
+      "ar": "حفظ إحدى أهم الملاحم الدينية والأدبية في الشرق الأدنى القديم: صراع إله العاصفة «بعل» مع «موت» إله الموت ونزوله إلى العالم السفلي.",
+      "en": "Preserves a climactic episode of Levantine mythology: the storm god Baal’s confrontation with Mot (Death) and descent into the underworld."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 15.0 × 15.5 × 3.1 سم (150 × 155 × 31 مم).",
+      "en": "Approx. 15.0 × 15.5 × 3.1 cm (150 × 155 × 31 mm)."
+    },
+    "findspotNote": {
+      "ar": "مكتبة/دار الكاهن الأكبر على أكروبول رأس شمرا (موسما 1930–1931م).",
+      "en": "House/library of the High Priest on the acropolis of Ras Shamra (1930–1931 campaigns)."
+    },
+    "dateNote": {
+      "ar": "القرن 14 ق.م تقريباً (مع الإشارة إلى استمرار الجدل البحثي حول تأريخ حياة الكاتب إليميلكو بين القرن 14 والقرن 12 ق.م).",
+      "en": "c. 14th century BCE (approximate; scholars continue to debate whether scribe Ilimilku worked in the 14th or late 13th/12th century BCE)."
+    },
+    "provenanceNote": {
+      "ar": "شظيتان ملتحمتان برقمَي التنقيب RS 2.022 + RS 3.565 (النص KTU 1.5 / CTA 5)؛ محفوظتان في متحف اللوفر بباريس برقمَي الجرد AO 16641 + AO 16642.",
+      "en": "Joined fragments RS 2.022 + RS 3.565 (text KTU 1.5 / CTA 5); housed at the Musée du Louvre, Paris (AO 16641 + AO 16642)."
+    },
+    "description": {
+      "ar": "تمثل «دورة بعل» ذروة الإبداع الشعري والدرامي الأوغاريتي، وقد نُسب نسخ أجزاء السلسلة إلى الكاتب إليميلكو. وتكشف هذه الألواح عن البنية الشعرية والمعتقدات المرتبطة بالخصب والمطر والنظام الكوني على الساحل السوري.",
+      "en": "The Baal Cycle represents a pinnacle of ancient Near Eastern poetic drama, linked in colophons to the master scribe Ilimilku. These tablets illuminate beliefs connecting storm, seasonal rain, fertility, and cosmic order along the Syrian coast."
+    },
+    "imageKey": null,
+    "illustrationType": "ugarit-baal-cycle",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن بنية الأعمدة الشعرية ولا يمثل صورة أرشيفية للوحين الأصليين.",
+      "en": "Local schematic vector illustration (SVG) — representing multi-column poetic registers, not an archival photograph of the joined fragments."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): محفوظة في كتالوج متحف اللوفر (AO 16641 + AO 16642) وتخضع لشروط النشر المتحفي.",
+      "en": "Original artifact photograph source (future licensing): Musée du Louvre catalog (AO 16641 + AO 16642), subject to museum reuse licensing."
+    },
+    "referenceIds": [
+      "ref-ugarit-louvre",
+      "ref-ugarit-ktu",
+      "ref-ugarit-mission"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/ugarit/art-ugarit-02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tablet_Baal_death_Louvre_AO16641-AO16642.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Rama",
+        "en": "Rama"
+      },
+      "license": "CC BY-SA 2.0 fr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "caption": {
+        "ar": "لوح من دورة بعل الميثولوجية بالخط المسماري الأبجدي الأوغاريتي (AO 16641–16642).",
+        "en": "Tablet from the Baal Cycle in Ugaritic alphabetic cuneiform (AO 16641–16642)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-ugarit-03",
+    "accessionCode": "AO 15775 · RS 4.427",
+    "hallId": "ugarit",
+    "title": {
+      "ar": "مسلة بعل ذي الصاعقة",
+      "en": "Stele of Baal with the Thunderbolt"
+    },
+    "category": {
+      "ar": "نحت ديني ونصب معبد",
+      "en": "Religious Sculpture & Stele"
+    },
+    "materialNote": {
+      "ar": "حجر كلسي أوليتي فاتح (Oolitic limestone).",
+      "en": "Light beige oolitic limestone."
+    },
+    "functionNote": {
+      "ar": "نصب نذري ورمزي يصور إله العاصفة والمطر والبحر «بعل» متقدماً بهراوته ورمحه المنتهي بصاعقة/نبات، مع شكل صغير لملك أوغاريت عند قدميه طلباً للحماية.",
+      "en": "Votive cult stele portraying the storm god Baal striding with mace and lightning-tipped spear, accompanied at his feet by a smaller royal figure under his protection."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 144 سم × العرض 57.5 سم × السماكة 29 سم (عرض القاعدة نحو 50 سم).",
+      "en": "Height 144 cm × Width 57.5 cm × Depth 29 cm (base width approx. 50 cm)."
+    },
+    "findspotNote": {
+      "ar": "غرب معبد بعل، أكروبول رأس شمرا — اكتُشفت في 28 أيار/مايو 1932م أثناء حفريات كلود شيفر.",
+      "en": "West of the Temple of Baal, acropolis of Ras Shamra — discovered May 28, 1932 during Claude Schaeffer’s excavations."
+    },
+    "dateNote": {
+      "ar": "العصر البرونزي الوسيط إلى المتأخر (نحو القرن 15–13 ق.م، تقديري).",
+      "en": "Middle to Late Bronze Age (c. 15th–13th century BCE, approximate)."
+    },
+    "provenanceNote": {
+      "ar": "رقم التنقيب RS 4.427؛ محفوظة ومعروضة في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد AO 15775، جناح سولي، القاعة 301).",
+      "en": "Excavation ID RS 4.427; displayed at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, AO 15775, Sully Wing, Room 301)."
+    },
+    "description": {
+      "ar": "تُعد هذه المسلة الحجرية أشهر عمل نحتي معروف من أوغاريت؛ فهي تمزج بمهارة بين التأثيرات الفنية المصرية والبلادشامية لتقديم صورة بصرية مهيبة للإله بعل بوصفه حامياً للملاحة والأمطار والملكية الأوغاريتية.",
+      "en": "The most iconic sculpture from Ugarit, combining Egyptianizing and Levantine stylistic conventions to depict Baal as patron of rain, seafaring, and Ugaritic kingship."
+    },
+    "imageKey": null,
+    "illustrationType": "ugarit-baal-stele",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن التكوين العام للنصب ولا يمثل صورة فوتوغرافية للمسلة الأصلية.",
+      "en": "Local schematic vector illustration (SVG) — depicting the stele’s overall silhouette, not a photograph of the original limestone monument."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): متاحة في سجلات متحف اللوفر (AO 15775) ولم تُضمَّن محلياً احتراماً لحقوق الاستخدام.",
+      "en": "Original artifact photograph source (future licensing): documented in Musée du Louvre records (AO 15775); not bundled locally out of respect for licensing."
+    },
+    "referenceIds": [
+      "ref-ugarit-louvre",
+      "ref-ugarit-culture-fr",
+      "ref-ugarit-mission"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/ugarit/art-ugarit-03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baal_thunderbolt_Louvre_AO15775.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Jastrow (ملك عام)",
+        "en": "Jastrow (Public domain)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "مسلة الإله بعل ذي الصاعقة من أوغاريت (AO 15775).",
+        "en": "Stele of Baal with Thunderbolt from Ugarit (AO 15775)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-ugarit-04",
+    "accessionCode": "AO 17208 · RS 5.031",
+    "hallId": "ugarit",
+    "title": {
+      "ar": "الطبق الذهبي لمشهد الصيد (Patère de la chasse)",
+      "en": "Gold Hunting Bowl (Patère de la chasse)"
+    },
+    "category": {
+      "ar": "صياغة ذهبية وفنون البلاط",
+      "en": "Goldsmithing & Court Arts"
+    },
+    "materialNote": {
+      "ar": "ذهب مطروق بتقنية الريبوسيه (Repoussé) ومحزز التفاصيل.",
+      "en": "Sheet gold worked in repoussé relief with chased detailing."
+    },
+    "functionNote": {
+      "ar": "وعاء احتفالي وطقوسي فاخر يظهر ملكاً أو صياداً ملكياً على عربة حربية يطارد ثيراناً ووعولاً ضمن أشرطة دائرية متحدة المركز.",
+      "en": "Prestige ritual/ceremonial shallow bowl depicting a royal chariot hunt and caprids/bovines across concentric relief bands."
+    },
+    "dimensionsNote": {
+      "ar": "القطر نحو 18.5–18.8 سم، الارتفاع نحو 2.5–3.1 سم، الوزن الحالي نحو 218 غ.",
+      "en": "Diameter approx. 18.5–18.8 cm, height approx. 2.5–3.1 cm, current weight approx. 218 g."
+    },
+    "findspotNote": {
+      "ar": "جنوب غرب معبد بعل، أكروبول رأس شمرا — اكتُشف عام 1933م.",
+      "en": "Southwest of the Temple of Baal, acropolis of Ras Shamra — discovered in 1933."
+    },
+    "dateNote": {
+      "ar": "العصر البرونزي المتأخر II (نحو 1400–1200 ق.م، تقديري).",
+      "en": "Late Bronze Age II (c. 1400–1200 BCE, approximate)."
+    },
+    "provenanceNote": {
+      "ar": "رقم التنقيب RS 5.031؛ محفوظ في متحف اللوفر بباريس برقم الجرد AO 17208 (توجد نسخة جصية دراسية برقم AO 17208 BIS).",
+      "en": "Excavation ID RS 5.031; held at the Musée du Louvre, Paris (AO 17208; study plaster cast recorded as AO 17208 BIS)."
+    },
+    "description": {
+      "ar": "يعكس هذا الطبق الذهبي ثراء أوغاريت في العصر البرونزي المتأخر وتلاقح تقاليد الصياغة السورية والمصرية والإيجية، ويُقدّر وزنه الأصلي بنحو 30 شاقلاً قديماً.",
+      "en": "This shallow gold bowl highlights Late Bronze Age Ugarit’s prosperity and synthesis of Syrian, Egyptian, and Aegean metalwork traditions; its intact weight is estimated around 30 ancient shekels."
+    },
+    "imageKey": null,
+    "illustrationType": "ugarit-gold-bowl",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن التنظيم الدائري للطبق الذهبي ولا يمثل صورة للقطعة الأصلية.",
+      "en": "Local schematic vector illustration (SVG) — evoking the concentric relief bands, not a photograph of the original gold bowl."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): متاحة في سجلات متحف اللوفر (AO 17208) وتتطلب إذناً مؤسسياً للنشر.",
+      "en": "Original artifact photograph source (future licensing): Musée du Louvre records (AO 17208), requiring institutional permission."
+    },
+    "referenceIds": [
+      "ref-ugarit-louvre",
+      "ref-ugarit-culture-fr"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/ugarit/art-ugarit-04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patere_de_la_chasse_AO17208_interieur.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Zunkir",
+        "en": "Zunkir"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": {
+        "ar": "الطبق الذهبي المنقوش بمشهد الصيد من أوغاريت (AO 17208).",
+        "en": "Gold hunting bowl from Ugarit (AO 17208)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-ugarit-05",
+    "accessionCode": "AO 11601",
+    "hallId": "ugarit",
+    "title": {
+      "ar": "غطاء حقّ عاجي «سيدة الحيوانات» من مينة البيضاء",
+      "en": "Ivory Pyxis Lid: 'Mistress of the Animals' (Minet el-Beida)"
+    },
+    "category": {
+      "ar": "حرف عاجية وتجارة مرفئية",
+      "en": "Ivory Carving & Maritime Trade"
+    },
+    "materialNote": {
+      "ar": "عاج منحوت بنقش بارز دقيق.",
+      "en": "Finely carved ivory in low relief."
+    },
+    "functionNote": {
+      "ar": "غطاء وعاء تجميل ومقتنيات فاخرة (Pyxis) عُثر عليه في سياق جنائزي بمرفأ أوغاريت، يجسّد الحرف اليومية والتبادل الثقافي عبر المتوسط.",
+      "en": "Lid of a luxury cosmetic box (pyxis) recovered from a funerary context at Ugarit’s port, embodying daily luxury crafts and Mediterranean exchange."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 13.7 سم × العرض/القطر نحو 11.5–12.0 سم.",
+      "en": "Height 13.7 cm × Width/diameter approx. 11.5–12.0 cm."
+    },
+    "findspotNote": {
+      "ar": "المدفن III في ميناء مينة البيضاء (ماحادو قديماً)، المرفأ البحري لأوغاريت.",
+      "en": "Tomb III at Minet el-Beida (ancient Mahadu), the maritime harbor of Ugarit."
+    },
+    "dateNote": {
+      "ar": "نحو 1300–1150 ق.م (تقديري).",
+      "en": "c. 1300–1150 BCE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد AO 11601).",
+      "en": "Held at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, AO 11601)."
+    },
+    "description": {
+      "ar": "يصوّر الغطاء ربةً تحيط بها حيوانات برية/وعول على نحو متناظر، بأسلوب يُظهر انفتاح مرفأ مينة البيضاء على التيارات الفنية الميسينية والإيجية والشرقية.",
+      "en": "Depicting a goddess symmetrically flanked by wild goats, this ivory lid exemplifies how the harbor of Minet el-Beida blended Mycenaean, Aegean, and Levantine artistic currents."
+    },
+    "imageKey": null,
+    "illustrationType": "ugarit-ivory-pyxis",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن التناظر الزخرفي لغطاء العاج ولا يمثل صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — representing the symmetrical heraldic motif, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): متاحة في كتالوج متحف اللوفر (AO 11601) وتتطلب ترخيصاً رسمياً قبل التضمين.",
+      "en": "Original artifact photograph source (future licensing): Musée du Louvre catalog (AO 11601), requiring official permission."
+    },
+    "referenceIds": [
+      "ref-ugarit-louvre",
+      "ref-ugarit-mission",
+      "ref-ugarit-met"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/ugarit/art-ugarit-05.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyxis_lid_goddess_feeding_goats-AO_11601-IMG_1145-black.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Rama",
+        "en": "Rama"
+      },
+      "license": "CC BY-SA 2.0 fr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "caption": {
+        "ar": "غطاء علبة عاجية يصور سيدة تطعم ماعزين من مينة البيضاء / أوغاريت (AO 11601).",
+        "en": "Ivory pyxis lid depicting a goddess feeding two goats, Minet el-Beida / Ugarit (AO 11601)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-ugarit-06",
+    "accessionCode": "RS 15.30+15.49+17.387 · h.6",
+    "hallId": "ugarit",
+    "title": {
+      "ar": "لوح الترنيمة الحورية للإلهة نيكال (h.6)",
+      "en": "Hurrian Hymn No. 6 to Nikkal (h.6)"
+    },
+    "category": {
+      "ar": "تدوين موسيقي وطقوس",
+      "en": "Music Notation & Ritual"
+    },
+    "materialNote": {
+      "ar": "طين/تراكوتا منقوش بالخط المسماري (النص الغنائي بالحورية وإرشادات الضبط الموسيقي بالأكدية).",
+      "en": "Clay/terracotta inscribed in cuneiform (Hurrian lyric text above, Akkadian musical interval/tuning instructions below)."
+    },
+    "functionNote": {
+      "ar": "نص ترنيمة طقسية مرفق بتعليمات للأبعاد الموسيقية وضبط أوتار آلة وترية (كالقيثارة القديمة)، وهو أقدم عمل موسيقي مدوّن شبه مكتمل معروف في التاريخ.",
+      "en": "Cult hymn accompanied by tuning and interval notation for a stringed lyre-type instrument, recognized as the oldest substantially complete notated musical work known."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 17.0 × 6.3 × 2.5 سم.",
+      "en": "Approx. 17.0 × 6.3 × 2.5 cm."
+    },
+    "findspotNote": {
+      "ar": "القصر الملكي، أوغاريت (رأس شمرا)، سورية.",
+      "en": "Royal Palace, Ugarit (Ras Shamra), Syria."
+    },
+    "dateNote": {
+      "ar": "نحو 1400 ق.م (تقديري).",
+      "en": "c. 1400 BCE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "مجمّع من الشظايا RS 15.30 + RS 15.49 + RS 17.387؛ محفوظ في المتحف الوطني بدمشق (رقم الجرد: دمشق 3916).",
+      "en": "Reassembled from fragments RS 15.30 + RS 15.49 + RS 17.387; held at the National Museum of Damascus (inventory Damascus 3916)."
+    },
+    "description": {
+      "ar": "يبرهن هذا اللوح الفريد على التعددية اللغوية والثقافية في بلاط أوغاريت؛ إذ دوّنت الترنيمة باللغة الحورية بينما صيغت تعليمات العزف بمصطلحات موسيقية أكدية مستمدة من التراث الرافدي.",
+      "en": "This unique tablet attests to Ugarit’s multilingual court culture: a Hurrian devotional hymn paired with Akkadian musical terminology derived from Mesopotamian theoretical traditions."
+    },
+    "imageKey": null,
+    "illustrationType": "ugarit-hurrian-hymn",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر تخطيطياً عن انقسام اللوح إلى قسم غنائي وقسم موسيقي ولا يمثل صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — showing the split lyric/notation layout conceptually, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (للمستقبل): محفوظة لدى المتحف الوطني بدمشق / المديرية العامة للآثار والمتاحف؛ لم تُضمَّن محلياً لحين الحصول على إذن رسمي.",
+      "en": "Original artifact photograph source (future licensing): National Museum of Damascus / DGAM; not bundled locally pending official permission."
+    },
+    "referenceIds": [
+      "ref-ugarit-damascus-hymn",
+      "ref-ugarit-mission",
+      "ref-ugarit-britannica"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/ugarit/art-ugarit-06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus_National_Museum_musical_scales_of_Ugarit_7796.jpg",
+      "institution": {
+        "ar": "المتحف الوطني في دمشق (عبر ويكيميديا كومنز)",
+        "en": "National Museum of Damascus (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Dosseman",
+        "en": "Dosseman"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": {
+        "ar": "لوح الترنيمة الحورية والسلّم الموسيقي من أوغاريت معروضاً في المتحف الوطني بدمشق.",
+        "en": "Tablet of the Hurrian Hymn and musical notation from Ugarit displayed at the National Museum of Damascus."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-mari-01",
+    "accessionCode": "AO 17551",
+    "hallId": "mari",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تمثال المشرف إبيخ-إيل",
+      "en": "Statue of Ebih-Il, Superintendent of Mari"
+    },
+    "category": {
+      "ar": "نحت نذري ومواد مطعّمة",
+      "en": "Votive Sculpture & Inlays"
+    },
+    "materialNote": {
+      "ar": "المادة الأساسية: الجبس. مواد الترصيع: الصدف واللازورد، مع استخدام القار في الترصيع.",
+      "en": "Primary material: gypsum. Inlay materials: shell and lapis lazuli, with bitumen used in the inlay."
+    },
+    "functionNote": {
+      "ar": "تمثال نذري قُدم إلى معبد الإلهة عشتار يمثّل المشرف الإداري (nu-banda) في وضعية صلاة وتخشع.",
+      "en": "Votive figure dedicated in the Temple of Ishtar representing Mari’s superintendent (nu-banda) in perpetual prayer."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 52.5 سم × العرض 20.6 سم × العمق 30.0 سم.",
+      "en": "Height 52.5 cm × Width 20.6 cm × Depth 30.0 cm."
+    },
+    "findspotNote": {
+      "ar": "معبد عشتار، تل الحريري (ماري) — اكتُشف في 23 كانون الثاني/يناير 1934م أثناء حفريات أندريه بارو.",
+      "en": "Temple of Ishtar, Tell Hariri (Mari) — excavated January 23, 1934 by André Parrot."
+    },
+    "dateNote": {
+      "ar": "نحو 2400 ق.م (تقديري — عصر فجر السلالات الثالث ب / المرحلة الثانية لماري Ville II).",
+      "en": "c. 2400 BCE (approximate — Early Dynastic IIIb / Mari Ville II)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ ومعروض في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد المتحفي: AO 17551).",
+      "en": "Held and displayed at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, museum inventory AO 17551)."
+    },
+    "description": {
+      "ar": "تمثال المشرف إبيح-إيل، مصنوع من الجبس، ومرصع بالصدف واللازورد، مع استخدام القار في الترصيع. اكتُشف في معبد عشتار بماري، ويُعد من أبرز نماذج النحت في سورية القديمة.",
+      "en": "Statue of the superintendent Ebih-Il, made of gypsum and inlaid with shell and lapis lazuli, with bitumen used in the inlay. Discovered in the Temple of Ishtar at Mari, it is one of the notable examples of ancient Syrian sculpture."
+    },
+    "imageKey": null,
+    "illustrationType": "mari-ebih-il",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن التكوين العام للتمثال الجالس وليس صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — depicting the seated votive silhouette, not an original archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): متاح في سجلات متحف اللوفر (AO 17551) وتُحفظ حقوقه وفق شروط الترخيص المتحفي.",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (AO 17551), subject to museum reuse licensing."
+    },
+    "referenceIds": [
+      "ref-mari-louvre",
+      "ref-mari-culture-fr",
+      "ref-mari-publications"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/mari/art-mari-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebih-Il_Louvre_AO17551_n01.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Jastrow (ملك عام)",
+        "en": "Jastrow (Public domain)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "تمثال المشرف إبيخ-إيل المصنوع من الجبس واللازورد من ماري (AO 17551).",
+        "en": "Statue of Ebih-Il, superintendent of Mari, in gypsum and lapis lazuli (AO 17551)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-mari-02",
+    "accessionCode": "M 10406",
+    "hallId": "mari",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تمثال الملك إيشقي ماري (المقروء سابقاً لامغي ماري)",
+      "en": "Statue of King Ishqi-Mari (Formerly Read Lamgi-Mari)"
+    },
+    "category": {
+      "ar": "نحت ملكي ونقش تعريفي",
+      "en": "Royal Sculpture & Inscription"
+    },
+    "materialNote": {
+      "ar": "حجر جبس/مرمر منحوت مع نقش مسماري على الكتف الأيسر والظهر.",
+      "en": "Carved gypsum/alabaster bearing a cuneiform dedicatory inscription across the left shoulder and back."
+    },
+    "functionNote": {
+      "ar": "تمثال ملكي نذري أتاح نقشه المسماري إثبات أن موقع تل الحريري هو مملكة ماري القديمة بصورة قاطعة.",
+      "en": "Royal votive figure whose cuneiform inscription decisively proved that Tell Hariri is the ancient kingdom of Mari."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 27.7 × 10.3 × 11.5 سم (وفق النشرات المتداولة).",
+      "en": "Approx. 27.7 × 10.3 × 11.5 cm (per published records)."
+    },
+    "findspotNote": {
+      "ar": "معبد عشتار، تل الحريري (ماري) — اكتُشف في 23 كانون الثاني/يناير 1934م.",
+      "en": "Temple of Ishtar, Tell Hariri (Mari) — discovered January 23, 1934."
+    },
+    "dateNote": {
+      "ar": "نحو 2400 ق.م (تقديري — عصر فجر السلالات الثالث / المرحلة الثانية لماري Ville II).",
+      "en": "c. 2400 BCE (approximate — Early Dynastic III / Mari Ville II)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في المتحف الوطني بحلب، سورية (رقم الجرد المتحفي المعتمد في المصادر: M 10406). قرأت الدراسات المبكرة اسمه «لامغي ماري» قبل تصحيح القراءة الشائعة إلى «إيشقي ماري».",
+      "en": "Held at the National Museum of Aleppo, Syria (museum inventory cited in sources: M 10406). Early scholarship read the name as 'Lamgi-Mari', later refined to 'Ishqi-Mari'."
+    },
+    "description": {
+      "ar": "يمثل هذا التمثال الصغير مفتاح التعرف الحديث على ماري، إذ نقشت عليه عبارة تُعرِّف صاحبه بـ«ملك ماري»، ما دشّن حقبة من الاكتشافات التي أعادت كتابة تاريخ الفرات الأوسط.",
+      "en": "This compact royal statue served as the decisive key to Tell Hariri: its inscription titles the ruler 'King of Mari', launching decades of discoveries along the Middle Euphrates."
+    },
+    "imageKey": null,
+    "illustrationType": "mari-ishqi-mari",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن هيئة التمثال الملكي وشريط النقش وليس صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — depicting the royal silhouette and inscription band, not an original archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): محفوظة لدى المتحف الوطني بحلب / المديرية العامة للآثار والمتاحف؛ لم تُضمَّن محلياً لحين الحصول على إذن رسمي.",
+      "en": "Original artifact photograph source (separate from illustration): National Museum of Aleppo / DGAM; not bundled locally pending official permission."
+    },
+    "referenceIds": [
+      "ref-mari-syria-museums",
+      "ref-mari-publications",
+      "ref-mari-unesco"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-mari-03",
+    "accessionCode": "AO 19826",
+    "hallId": "mari",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "لوحة تنصيب زمري ليم (لوحة جدارية مرسومة)",
+      "en": "The Investiture of Zimri-Lim (Painted Wall Mural)"
+    },
+    "category": {
+      "ar": "لوحة جدارية مرسومة متعددة الألوان",
+      "en": "Polychrome Painted Wall Mural"
+    },
+    "materialNote": {
+      "ar": "أصباغ تمبرا متعددة الألوان مرسومة على جص طيني (ألوان مغرة وحمراء وزرقاء وسوداء وخضراء على جدار من اللبن).",
+      "en": "Polychrome tempera pigments painted on mud-plastered wall surface (ochres, red, blue, black, and green)."
+    },
+    "functionNote": {
+      "ar": "لوحة جدارية مرسومة متعددة الألوان من القصر الملكي في ماري تصوّر شخصية ملكية تتسلّم شارتَي الملك (العصا والحلقة) من الإلهة عشتار، محاطةً بنخيل ومياه جارية وكائنات حارسة.",
+      "en": "Polychrome painted wall mural from the Royal Palace at Mari depicting a royal figure receiving the rod and ring of kingship from Ishtar, framed by palms, flowing waters, and guardian creatures."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 250 × 175 سم (الارتفاع نحو 175 سم × العرض نحو 250 سم، وفق المنشور في سجل متحف اللوفر).",
+      "en": "Approx. 250 × 175 cm (height approx. 175 cm × width approx. 250 cm, per published Musée du Louvre record)."
+    },
+    "findspotNote": {
+      "ar": "باحة 106 المعروفة باسم باحة النخيل في القصر الملكي بماري — حفريات موسمي 1935–1936م.",
+      "en": "Court 106, known as the Court of the Palms, in the Royal Palace at Mari — 1935–1936 excavation campaigns."
+    },
+    "dateNote": {
+      "ar": "القرن 18 ق.م (تقريبي — تُنسب تقليدياً إلى عهد زمري ليم نحو 1774/1775–1761 ق.م وفق التسلسل الزمني الأوسط، أو إلى أحد أسلافه، وتختلف التواريخ المطلقة وفق نظام التأريخ المعتمد).",
+      "en": "18th century BCE (approximate — traditionally associated with Zimri-Lim, c. 1774/1775–1761 BCE in the Middle Chronology, or a predecessor; absolute dates vary by chronological system)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد المتحفي: AO 19826).",
+      "en": "Held at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, museum inventory AO 19826)."
+    },
+    "description": {
+      "ar": "لوحة جدارية مرسومة متعددة الألوان من القصر الملكي في ماري (AO 19826)، عُثر عليها في باحة 106 المعروفة باسم باحة النخيل. ورغم شيوع اسمها بلوحة تنصيب زمري ليم، تشير الدراسات الأثرية إلى أن الشخصية الملكية المصوّرة قد تكون أحد أسلاف زمري ليم، وليس زمري ليم نفسه. لذلك يجب عدم تقديم هوية الشخصية المصوّرة باعتبارها حقيقة محسومة.",
+      "en": "A polychrome painted wall mural from the Royal Palace at Mari (AO 19826), discovered in Court 106 (the Court of the Palms). Although commonly known as the Investiture of Zimri-Lim, archaeological interpretations suggest that the depicted ruler may be one of Zimri-Lim's predecessors rather than Zimri-Lim himself. The identity of the figure should therefore not be presented as conclusively established."
+    },
+    "imageKey": null,
+    "illustrationType": "mari-investiture",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن التخطيط الهندسي للوحة الجدارية وليس صورة فوتوغرافية للأصل.",
+      "en": "Local schematic vector illustration (SVG) — representing the mural’s symmetrical register framing, not an original archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): متاح في سجلات متحف اللوفر (AO 19826) ويخضع لشروط النشر المتحفي.",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (AO 19826), subject to museum reuse licensing."
+    },
+    "referenceIds": [
+      "ref-mari-louvre",
+      "ref-mari-culture-fr",
+      "ref-mari-met"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/mari/art-mari-03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Investiture_of_Zimri-Lim_Louvre_AO19826_n01.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "مؤلف غير معروف (ملك عام)",
+        "en": "Unknown author (Public domain)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "لوحة تنصيب زمري ليم الجدارية المرسومة من باحة 106 في القصر الملكي بماري (AO 19826).",
+        "en": "Painted wall mural of the Investiture of Zimri-Lim from Court 106 of the Royal Palace of Mari (AO 19826)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-mari-04",
+    "accessionCode": "M 1100",
+    "hallId": "mari",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تمثال الربة ذات الإناء المتدفق",
+      "en": "Goddess with the Flowing Vase"
+    },
+    "category": {
+      "ar": "نحت معماري ورمزية مائية",
+      "en": "Palace Sculpture & Water Symbolism"
+    },
+    "materialNote": {
+      "ar": "حجر كلسي أبيض منحوت ومزوّد بقناة داخلية لتدفق المياه.",
+      "en": "Carved white limestone fitted with an internal conduit for flowing water."
+    },
+    "functionNote": {
+      "ar": "تمثال-نافورة طقوسي داخل القصر الملكي يربط بين الخصب والحكم الملكي ومياه الفرات، ويحمل تسمية وصفية لعدم وجود نقش يحسم هوية الإلهة الممثَّلة.",
+      "en": "Ritual fountain-statue inside the Royal Palace symbolizing fertility, abundance, and Euphrates waters; known by a descriptive title because no inscription definitively names the deity."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 142 سم × العرض 48 سم.",
+      "en": "Height 142 cm × Width 48 cm."
+    },
+    "findspotNote": {
+      "ar": "الغرفة 64 (الدهليز المؤدي إلى قاعة العرش 65 بمحاذاة باحة 106)، القصر الملكي في تل الحريري (ماري) — موسم 1935–1936م.",
+      "en": "Room 64 (vestibule leading to Throne Room 65 alongside Court 106), Royal Palace, Tell Hariri (Mari) — 1935–1936 campaign."
+    },
+    "dateNote": {
+      "ar": "نحو القرن 18 ق.م (عصر زمري ليم / العصر البابلي القديم، تقديري).",
+      "en": "c. 18th century BCE (Old Babylonian / Zimri-Lim era, approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في المتحف الوطني بحلب، سورية (المرجع المتحفي/الميداني المتداول في نشرات حفريات ماري: M 1100). ملاحظة توثيقية: يرد الرقم 1659 في أرشيف بعثة بارو مقترناً بألواح الصور الزجاجية ولا ينبغي دمجه مع رقم جرد التمثال.",
+      "en": "Held at the National Museum of Aleppo, Syria (reference commonly cited in Mari publications: M 1100). Archival note: number 1659 appears in Parrot’s mission records for glass-plate documentation and must not be merged as the statue’s museum inventory code."
+    },
+    "description": {
+      "ar": "تحمل الربة تاجاً مقرنّاً وإناءً تتدفق منه خطوط مائية مموجة وأسماك منحوتة على ثوبها المتدرج. ونظراً لخلو التمثال من نقش نذري، لا تُحسم هوية الإلهة علمياً بصورة قاطعة: إذ يرجّح باحثون مثل جان-كلود مارغورون أنها عشتار بحكم موقعها قرب لوحة التنصيب في باحة 106، بينما يربطها آخرون بإلهات الخصب والمياه الرافدية–السورية بوجه عام.",
+      "en": "Wearing a horned crown, the figure holds a vase with sculpted wavy streams and fish cascading down her flounced robe. Because the statue carries no dedicatory inscription, her exact divine identity is not definitively settled: scholars such as Jean-Claude Margueron favor Ishtar due to proximity to Court 106’s Investiture mural, while others interpret her more broadly as a Syrian–Mesopotamian water or fertility goddess."
+    },
+    "imageKey": null,
+    "illustrationType": "mari-flowing-vase",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن فكرة الإناء وتدفق الماء وليس صورة أثرية للتمثال الأصلي.",
+      "en": "Local schematic vector illustration (SVG) — evoking the flowing-vase motif, not an original archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): محفوظة لدى المتحف الوطني بحلب / المديرية العامة للآثار والمتاحف؛ لم تُضمَّن محلياً لحين الحصول على ترخيص.",
+      "en": "Original artifact photograph source (separate from illustration): National Museum of Aleppo / DGAM; not bundled locally pending permission."
+    },
+    "referenceIds": [
+      "ref-mari-syria-museums",
+      "ref-mari-publications"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/mari/art-mari-04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deesse_au_vase_(Mari).jpg",
+      "institution": {
+        "ar": "المتحف الوطني في حلب (عبر ويكيميديا كومنز)",
+        "en": "National Museum of Aleppo (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Mbenoist",
+        "en": "Mbenoist"
+      },
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": {
+        "ar": "تمثال ربة الإناء المتدفق من القصر الملكي في ماري.",
+        "en": "Statue of the Goddess with the Flowing Vase from the Royal Palace of Mari."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-mari-05",
+    "accessionCode": "S 2071",
+    "hallId": "mari",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تمثال المغني أور نانشي",
+      "en": "Seated Statue of the Singer Ur-Nanshe"
+    },
+    "category": {
+      "ar": "نحت نذري وفنون موسيقية",
+      "en": "Votive Sculpture & Court Music"
+    },
+    "materialNote": {
+      "ar": "جبس منحوت مع تطعيمات من الصدف واللازورد في العينين.",
+      "en": "Carved gypsum with shell and lapis lazuli eye inlays."
+    },
+    "functionNote": {
+      "ar": "تمثال نذري لكبير المغنين/المنشدين في بلاط الملك إبلول-إيل (Iblul-il)، أُهدي في معبد نيني-زازا.",
+      "en": "Votive statuette of the chief singer Ur-Nanshe, dedicated during the reign of King Iblul-il in the Temple of Ninni-zaza."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 26 سم، وقطر الوسادة الدائرية 11.6 سم.",
+      "en": "Height 26 cm; circular seat cushion diameter 11.6 cm."
+    },
+    "findspotNote": {
+      "ar": "معبد نيني-زازا، الغرفة 13، تل الحريري (ماري) — خريف عام 1952م.",
+      "en": "Temple of Ninni-zaza, Room 13, Tell Hariri (Mari) — autumn 1952."
+    },
+    "dateNote": {
+      "ar": "نحو منتصف الألف الثالث ق.م (عصر فجر السلالات الثالث / المرحلة الثانية لماري Ville II، نحو 2600–2350 ق.م، تقديري).",
+      "en": "Mid-3rd millennium BCE (Late Early Dynastic / Mari Ville II, c. 2600–2350 BCE, approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في المتحف الوطني بدمشق (رقم الجرد المتحفي فقط: S 2071). أما الرقمان M. 2416 وM. 2365 فهما رقما التنقيب الميداني المسجّلان لقطع/أجزاء التمثال أثناء حفريات أندريه بارو، وليسا مدمجين مع رقم الجرد المتحفي.",
+      "en": "Held at the National Museum of Damascus (museum inventory number only: S 2071). Numbers M. 2416 and M. 2365 are separate field/excavation registration numbers assigned during André Parrot’s campaign, kept distinct from the museum inventory code."
+    },
+    "description": {
+      "ar": "يُجسّد «تمثال المغني أور نانشي» مكانة الموسيقى والغناء الشعائري في حياة المعابد والقصور خلال العصر البرونزي المبكر بماري، ويبرز براعة النحاتين في تصوير الوجوه المطعمة بالصدف واللازورد والجلسة الرشيقة على وسادة دائرية.",
+      "en": "The seated statue of the singer Ur-Nanshe attests to the prominence of ritual music and court singers in Early Bronze Age Mari, prized for its shell-and-lapis inlaid eyes and poised posture upon a rounded cushion."
+    },
+    "imageKey": null,
+    "illustrationType": "mari-ur-nanshe",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن الجلسة فوق الوسادة الدائرية وليس صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — depicting the seated cushion silhouette, not an original archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): محفوظة لدى المتحف الوطني بدمشق / المديرية العامة للآثار والمتاحف؛ لم تُضمَّن محلياً لحين الحصول على إذن رسمي.",
+      "en": "Original artifact photograph source (separate from illustration): National Museum of Damascus / DGAM; not bundled locally pending permission."
+    },
+    "referenceIds": [
+      "ref-mari-syria-museums",
+      "ref-mari-publications"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-mari-06",
+    "accessionCode": "ARM · ARCHIBAB",
+    "hallId": "mari",
+    "recordKind": "corpus",
+    "title": {
+      "ar": "أرشيف القصر الملكي في ماري (مجموعة وثائق تاريخية)",
+      "en": "Royal Archives of Mari (Historical Document Corpus)"
+    },
+    "category": {
+      "ar": "مجموعة وثائق تاريخية — أرشيف دبلوماسي وإداري",
+      "en": "Historical Document Corpus — Diplomatic & Administrative Archive"
+    },
+    "materialNote": {
+      "ar": "مجموعة ضخمة من الألواح والشظايا الطينية المكتوبة بالمسمارية باللغة البابلية القديمة (الأكدية).",
+      "en": "Extensive corpus of clay tablets and broken fragments inscribed in Old Babylonian (Akkadian) cuneiform."
+    },
+    "functionNote": {
+      "ar": "توثيق المراسلات الملكية والدبلوماسية والعسكرية، وقوائم التجارة بالقصدير والنحاس، والتموين، والإحصاءات، والضرائب النهرية عبر الشرق الأدنى.",
+      "en": "Recorded royal, diplomatic, and military letters, tin and copper trade ledgers, rations, census lists, and river tolls across the ancient Near East."
+    },
+    "dimensionsNote": {
+      "ar": "مجموعة وثائق وليست قطعة مفردة: يُقدَّر إجمالي اللقى بنحو 20,000 إلى 25,000 لوح وشظية طينية، بينما يُقدَّر عدد النصوص المميزة القابلة للدراسة والاستفادة بنحو 13,000 نص (إذ تمثّل الشظايا أجزاءً مكسورة قد يتجمع عدة منها لتكوين لوح واحد أو تبقى غير مقروءة منفردةً). وتختلف الأبعاد وأرقام النشر من لوح لآخر ضمن سلسلة ARM.",
+      "en": "Collective corpus rather than a single object: total recovered finds are estimated at roughly 20,000 to 25,000 tablets and fragments, yielding approximately 13,000 distinct usable texts (many fragments are broken pieces that either join into one text or remain illegible in isolation). Individual dimensions and catalog IDs vary across ARM volumes."
+    },
+    "findspotNote": {
+      "ar": "قاعات الأرشيف في القصر الملكي، تل الحريري (ماري) — اُكتشفت غالبيتها بين 1934 و1938م، مع لقى لاحقة في نطاقات فرعية من الموقع.",
+      "en": "Archive rooms of the Royal Palace, Tell Hariri (Mari) — mostly excavated between 1934 and 1938, with additional caches uncovered in later sectors."
+    },
+    "dateNote": {
+      "ar": "مطلع الألف الثاني ق.م (توقف النشاط الإداري الملكي نحو 1761 ق.م مع هزيمة ماري على يد حمورابي؛ ويُربط تدمير القصر وحفظ الألواح بسياق الحملة البابلية دون الجزم بسنة واحدة منفصلة. التواريخ تقريبية وتختلف وفق التسلسل الزمني المعتمد).",
+      "en": "Early 2nd millennium BCE (active royal administration ended c. 1761 BCE with Hammurabi’s defeat of Mari; the palace’s destruction and baking of tablets belong to the broader Babylonian campaign without treating a separate single year as conclusively fixed. Dates are approximate and vary by chronological system)."
+    },
+    "provenanceNote": {
+      "ar": "مفهرسة علمياً ضمن سلسلة «Archives Royales de Mari» (ARM) وقاعدة البيانات الرقمية ARCHIBAB (كوليج دو فرانس والـ CNRS)، وتتوزع محفوظاتها بين متاحف سورية (دمشق وحلب) وفرنسا (اللوفر).",
+      "en": "Cataloged across the Archives Royales de Mari (ARM) monograph series and the ARCHIBAB digital database (Collège de France & CNRS); holdings are shared between Syrian national museums and the Louvre."
+    },
+    "description": {
+      "ar": "تُقدَّم هذه المادة بوصفها مجموعة وثائق تاريخية كاملة منفصلة عن القطع الأثرية المفردة. وقد أتاح أرشيف ماري إعادة بناء خريطة التحالفات والحروب والقوافل التجارية من بابل وإشنونا حتى حلب وحاصور وأوغاريت.",
+      "en": "Presented explicitly as a collective historical document corpus separate from individual museum objects. The Mari archives allow scholars to reconstruct alliances, warfare, and trade networks stretching from Babylon and Eshnunna to Aleppo, Hazor, and Ugarit."
+    },
+    "imageKey": null,
+    "illustrationType": "mari-arm-archive",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي رمزي محلي (SVG) — يعبّر عن تكدّس الألواح الطينية الأرشيفية ولا يمثل صورة فوتوغرافية للوح مفرد محدد.",
+      "en": "Local schematic vector illustration (SVG) — symbolizing layered archive tablets rather than an original photograph of a single tablet."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصور الأثرية الأصلية (منفصل عن الرسم): متاح مؤسسياً عبر نشرات ARM وARCHIBAB والجهات المتحفية الحاضنة وفق شروط النشر العلمي.",
+      "en": "Original artifact photograph sources (separate from illustration): available institutionally via ARM/ARCHIBAB and custodian museums under academic licensing."
+    },
+    "referenceIds": [
+      "ref-mari-archibab",
+      "ref-mari-publications",
+      "ref-mari-britannica"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-palmyra-01",
+    "accessionCode": "PAT 0259 · CIS II 3913",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "مسلة التعريفة الضريبية لتدمر (قانون الجمارك التدمري)",
+      "en": "The Tax Tariff of Palmyra"
+    },
+    "category": {
+      "ar": "نقوش قانونية واقتصادية ثنائية اللغة",
+      "en": "Bilingual Legal & Economic Epigraphy"
+    },
+    "materialNote": {
+      "ar": "لوح ضخم من الحجر الكلسي المسامي، منقوش بالآرامية التدمرية واليونانية في أربعة أعمدة رئيسية.",
+      "en": "Large porous limestone stele inscribed bilingually in Palmyrene Aramaic and Greek across four main columns."
+    },
+    "functionNote": {
+      "ar": "مرسوم بلدي نظّم الضرائب والرسوم على الواردات والصادرات والخدمات المحلية واستخدام المياه خلال العصر الروماني.",
+      "en": "Municipal fiscal decree regulating tolls and taxes on imports, exports, local crafts, and water access."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 4.75–4.80 × 1.50 متر تقريباً (قُسِّم اللوح إلى أربعة أقسام عمودية عام 1901 م لتسهيل نقله).",
+      "en": "Approx. 4.75–4.80 × 1.50 m (sawn into four vertical sections in 1901 to facilitate transport)."
+    },
+    "findspotNote": {
+      "ar": "تدمر (قرب ساحة الأغورا / منطقة المعبد) — اكتُشفت عام 1881 م على يد الأمير الروسي سيميون أباميليك-لازاريف.",
+      "en": "Palmyra (near the Agora/sanctuary area) — discovered in 1881 by Prince Semyon Abamelek-Lazarev."
+    },
+    "dateNote": {
+      "ar": "137 م (مؤكد — صدر في عهد الإمبراطور الروماني هادريان).",
+      "en": "137 CE (confirmed — enacted during the reign of Emperor Hadrian)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في متحف الإرميتاج الحكومي بسانت بطرسبرغ، روسيا (نُقلت عام 1901 م؛ الأرقام العلمية القياسية: PAT 0259 / CIS II 3913).",
+      "en": "Held at the State Hermitage Museum, Saint Petersburg, Russia (transferred in 1901; standard epigraphic IDs: PAT 0259 / CIS II 3913)."
+    },
+    "description": {
+      "ar": "تُعد مسلة التعريفة الضريبية أطول نقش آرامي حجري مكتشف حتى اليوم، وهي مرجع فريد لفهم اقتصاد واحة تدمر وعلاقتها بالتنظيم الإداري الروماني وتدفق القوافل عبر البادية السورية.",
+      "en": "The Palmyra Tariff is the longest known West Semitic inscription carved on stone and an unmatched source for understanding oasis economics, municipal governance, and caravan commerce under Rome."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-tax-tariff",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يمثّل تخطيط الأعمدة الأربعة للمسلة ولا يُعد صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — depicting the stele’s four-column layout, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): متحف الإرميتاج الحكومي بسانت بطرسبرغ؛ لم تُضمَّن محلياً لحين الحصول على ترخيص.",
+      "en": "Original artifact photograph source (separate from illustration): State Hermitage Museum, Saint Petersburg; not bundled locally pending licensing."
+    },
+    "referenceIds": [
+      "ref-palmyra-tariff",
+      "ref-palmyra-epigraphy",
+      "ref-palmyra-culture-fr"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/palmyra/art-palmyra-01.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmyra_Tariff_col._1.png",
+      "institution": {
+        "ar": "متحف الإرميتاج (اللوحة محفوظة في سانت بطرسبرغ — عبر ويكيميديا كومنز)",
+        "en": "State Hermitage Museum (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "مؤلف غير معروف (ملك عام)",
+        "en": "Unknown author (Public domain)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "العمود الأول من لوحة تعريفة تدمر الجمركية ثنائية اللغة (اليونانية والتدمرية).",
+        "en": "Column 1 of the bilingual (Greek–Palmyrene) Tax Tariff of Palmyra."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-palmyra-02",
+    "accessionCode": "AO 2196",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تمثال نصفي جنائزي لأُمَيّات (مثال للنحت النسائي التدمري)",
+      "en": "Funerary Bust of Ummayat (Palmyrene Women’s Portraiture)"
+    },
+    "category": {
+      "ar": "نحت جنائزي ونقش آرامي",
+      "en": "Funerary Sculpture & Aramaic Inscription"
+    },
+    "materialNote": {
+      "ar": "حجر كلسي منحوت بنقش بارز عالٍ.",
+      "en": "Carved limestone in high relief."
+    },
+    "functionNote": {
+      "ar": "نصب حجري يُغلق به أحد محاريب الدفن داخل المدافن العائلية التدمريّة لتخليد ذكرى المتوفاة واسم عائلتها.",
+      "en": "Limestone sealing plaque placed in a family tomb niche to commemorate the deceased woman and her lineage."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 53 سم × العرض 43 سم × العمق 21 سم (وفق سجل متحف اللوفر).",
+      "en": "Height 53 cm × Width 43 cm × Depth 21 cm (per Musée du Louvre record)."
+    },
+    "findspotNote": {
+      "ar": "تدمر، سورية (سياق المدافن الجنائزية التدمريّة).",
+      "en": "Palmyra, Syria (funerary tomb context)."
+    },
+    "dateNote": {
+      "ar": "أواخر القرن الثاني الميلادي (تقديري).",
+      "en": "Late 2nd century CE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد: AO 2196). تنبيه علمي مهم: لا يُعرَف تمثال حجري مؤكد للملكة زنوبيا، لذا تُعرض هذه القطعة بوصفها مثالاً موثقاً على تصوير النساء في الفن التدمري فقط.",
+      "en": "Held at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, AO 2196). Scholarly note: no verified ancient sculptural portrait of Queen Zenobia is known to survive; this bust exemplifies elite Palmyrene women’s portraiture."
+    },
+    "description": {
+      "ar": "يُبرز هذا التمثال النصفي عناية النحاتين التدمريين بتفاصيل الغطاء الرأسي والمجوهرات وطيّات الثياب والكتابة الآرامية التعريفية، مع تجنّب أي ادعاء غير مثبت يربط التماثيل الجنائزية المماثلة بالملكة زنوبيا.",
+      "en": "This high-relief bust displays characteristic Palmyrene attention to headdress, jewelry, drapery, and Aramaic naming inscriptions, while carefully avoiding unsupported claims identifying similar funerary busts as Queen Zenobia."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-ummayat-bust",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن التكوين العام للتمثال الجنائزي داخل المحراب وليس صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — depicting the funerary bust niche silhouette, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات متحف اللوفر (AO 2196) وفق شروط الترخيص المتحفي.",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (AO 2196), subject to museum licensing."
+    },
+    "referenceIds": [
+      "ref-palmyra-louvre",
+      "ref-palmyra-culture-fr"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-palmyra-03",
+    "accessionCode": "AO 19801",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "نقش الثالوث الإلهي التدمري: بعل شمين وعجليبول وملكبل",
+      "en": "Relief of the Divine Triad: Baalshamin, Aglibol & Malakbel"
+    },
+    "category": {
+      "ar": "نحت ديني ومعتقدات",
+      "en": "Religious Relief Sculpture"
+    },
+    "materialNote": {
+      "ar": "حجر كلسي منحوت بنقش بارز قليل العمق.",
+      "en": "Carved limestone bas-relief."
+    },
+    "functionNote": {
+      "ar": "لوحة نذرية تُجسد تلاقي الآلهة السماوية المحلية في تدمر ضمن تقليد بصري يجمع بين الوقار الأمامي الشرقي والأزياء العسكرية الكلاسيكية.",
+      "en": "Votive plaque expressing Palmyrene civic-solar-lunar devotion, blending Near Eastern frontality with Graeco-Roman military dress."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 60 سم × العرض 72 سم × السماكة 7 سم (وفق سجل اللوفر الرسمي؛ تورد بعض سجلات القوالب أبعاداً قريبة نحو 57 × 73 سم).",
+      "en": "Height 60 cm × Width 72 cm × Depth 7 cm (official Louvre record; some cast catalogs cite approx. 57 × 73 cm)."
+    },
+    "findspotNote": {
+      "ar": "تدمر (منطقة الحوض/المحيط القريب من بير إلياس/بير طيبا وفق نشرات النحت التدمري المبكر).",
+      "en": "Palmyra region (attributed to the Palmyrene countryside / sanctuary context in early sculptural catalogs)."
+    },
+    "dateNote": {
+      "ar": "القرن الأول الميلادي (تقديري — النصف الأول من القرن الأول).",
+      "en": "1st century CE (approximate — first half of the 1st century CE)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد: AO 19801).",
+      "en": "Held at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, AO 19801)."
+    },
+    "description": {
+      "ar": "يظهر في الوسط الإله بعل شمين، محاطاً بعجليبول (رمز القمر المقترن بالهلال) وملكبل (المرتبط بالشمس)، مما يكشف عن غنى البانثيون التدمري وتعدد روافده الثقافية.",
+      "en": "Baalshamin stands flanked by the lunar deity Aglibol (crescent emblem) and the solar deity Malakbel, illustrating the layered religious world of ancient Palmyra."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-triad-relief",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يمثّل توزيع الشخصيات الثلاث أمامياً ولا يمثل صورة فوتوغرافية للأصل.",
+      "en": "Local schematic vector illustration (SVG) — showing the frontal triad composition, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات متحف اللوفر (AO 19801).",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (AO 19801)."
+    },
+    "referenceIds": [
+      "ref-palmyra-louvre",
+      "ref-palmyra-culture-fr"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-palmyra-04",
+    "accessionCode": "Met 02.29.1",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "نصب جنائزي لـ زبدي بول وعائلته (مشهد المأدبة)",
+      "en": "Funerary Relief of Zabdibol and His Family"
+    },
+    "category": {
+      "ar": "نحت جنائزي عائلي",
+      "en": "Family Funerary Relief"
+    },
+    "materialNote": {
+      "ar": "حجر كلسي منحوت مع نقوش آرامية تدمرية تعريفية.",
+      "en": "Carved limestone bearing Palmyrene Aramaic identifying inscriptions."
+    },
+    "functionNote": {
+      "ar": "توثيق الروابط الأسرية والوجاهة الاجتماعية داخل قاعة مدفن عائلي عبر مشهد المأدبة الجنائزية التقليدي.",
+      "en": "Commemorated family ties and elite identity inside a family tomb chamber through the traditional funerary banquet motif."
+    },
+    "dimensionsNote": {
+      "ar": "51.4 × 64.6 × 17.5 سم (وفق سجل متحف المتروبوليتان).",
+      "en": "51.4 × 64.6 × 17.5 cm (per The Metropolitan Museum of Art catalog)."
+    },
+    "findspotNote": {
+      "ar": "تدمر، سورية (مدفن عائلي).",
+      "en": "Palmyra, Syria (family tomb context)."
+    },
+    "dateNote": {
+      "ar": "نحو القرنين الثاني والثالث الميلاديين (تقديري).",
+      "en": "c. 2nd–3rd century CE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف المتروبوليتان للفنون بنيويورك (رقم الجرد: 02.29.1).",
+      "en": "Held at The Metropolitan Museum of Art, New York (accession 02.29.1)."
+    },
+    "description": {
+      "ar": "يصوّر النصب رجلاً متكئاً على سرير المأدبة يُعرِّفه النقش باسم زبدي بول بن مقيمو إلى جانب أطفاله (تدمر، مقيمو، وعليات)، مجسِّداً حضور الأسرة والأطفال في الفن الجنائزي التدمري.",
+      "en": "Depicts a reclining man named Zabdibol, son of Mokimu, accompanied by his children (Tadmur, Mokimu, and 'Alayyat), highlighting the prominence of family lineage in Palmyrene funerary art."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-family-relief",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن تكوين المأدبة الجنائزية وليس صورة أثرية أصلية.",
+      "en": "Local schematic vector illustration (SVG) — representing the banquet relief layout, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): كتالوج متحف المتروبوليتان للفنون (02.29.1).",
+      "en": "Original artifact photograph source (separate from illustration): The Metropolitan Museum of Art catalog (02.29.1)."
+    },
+    "referenceIds": [
+      "ref-palmyra-met",
+      "ref-palmyra-culture-fr"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/palmyra/art-palmyra-04.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/322375",
+      "institution": {
+        "ar": "متحف المتروبوليتان للفنون، نيويورك (Open Access)",
+        "en": "The Metropolitan Museum of Art, New York (Open Access)"
+      },
+      "authorCredit": {
+        "ar": "Purchase, 1902 (Met 02.29.1)",
+        "en": "Purchase, 1902 (Met 02.29.1)"
+      },
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": {
+        "ar": "منحوتة جنائزية عائلية من تدمر تعود إلى القرنين الثاني–الثالث الميلادي (02.29.1).",
+        "en": "Palmyrene funerary relief, ca. 2nd–3rd century CE (Met 02.29.1)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-palmyra-05",
+    "accessionCode": "B 472",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "نقش موكب ديني وتقديم بخور من معبد بل",
+      "en": "Religious Procession & Offering Relief (Temple of Bel)"
+    },
+    "category": {
+      "ar": "طقوس دينية ونحت معماري",
+      "en": "Ritual Relief & Temple Art"
+    },
+    "materialNote": {
+      "ar": "حجر كلسي منحوت بنقش سطحي في مستوى بصري واحد.",
+      "en": "Limestone carved in shallow, single-plane archaic relief."
+    },
+    "functionNote": {
+      "ar": "توثيق طقس تقديم البخور والمشاركة المجتمعية (رجال ونساء محجبات) في المواكب الدينية المرتبطة بمعبد بل.",
+      "en": "Documents incense-offering rituals and civic participation (men and veiled women) in processions tied to the Temple of Bel."
+    },
+    "dimensionsNote": {
+      "ar": "43 × 51 سم.",
+      "en": "43 × 51 cm."
+    },
+    "findspotNote": {
+      "ar": "فناء معبد بل، تدمر — اكتُشف عامي 1938–1939 م معاداً استخدامه ووجهه نحو الأسفل في أرضية مرحلة لاحقة من المعبد.",
+      "en": "Courtyard of the Temple of Bel, Palmyra — excavated 1938–1939 reused face-down in a later pavement phase."
+    },
+    "dateNote": {
+      "ar": "طراز مبكر قيد المراجعة العلمية (يُربط غالباً بالمرحلة المبكرة للمعبد، أواخر القرن 1 ق.م – أوائل القرن 1 م).",
+      "en": "Early archaic style — exact dating formally under scholarly review (typically tied to late 1st c. BCE – early 1st c. CE)."
+    },
+    "provenanceNote": {
+      "ar": "متحف تدمر / المديرية العامة للآثار والمتاحف (رقم الجرد: B 472 · رمز الفهرسة الأرشيفي: PLM.0228).",
+      "en": "Palmyra Museum / Syrian DGAM (inventory B 472 · index code PLM.0228)."
+    },
+    "description": {
+      "ar": "يُظهر النقش موكباً يتجه نحو كاهن يحرق البخور، ويليه رجل يحمل إكليلاً ثم امرأتان محجّبتان تحمل إحداهما مبخرة والأخرى كأساً، ما يقدّم شهادة مباشرة على الطقوس اليومية المبكرة في تدمر.",
+      "en": "Shows a procession approaching a priest burning incense, followed by a wreath-bearer and two veiled women carrying a censer and a cup — direct visual evidence of early Palmyrene sanctuary ritual."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-bel-relief",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن فكرة الموكب والمبخرة وليس صورة فوتوغرافية للأصل.",
+      "en": "Local schematic vector illustration (SVG) — evoking the processional offering motif, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): أرشيف متحف تدمر والمديرية العامة للآثار والمتاحف / البعثة الفرنسية.",
+      "en": "Original artifact photograph source (separate from illustration): Palmyra Museum / DGAM & French Archaeological Mission archives."
+    },
+    "referenceIds": [
+      "ref-palmyra-museum-dgam",
+      "ref-palmyra-culture-fr"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-palmyra-06",
+    "accessionCode": "PAT 0294 · CIS II 3948",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "نقش القافلة التكريمي لـ تيمرسو في الرواق العظيم",
+      "en": "Honorific Caravan Inscription of Taimarsu (Great Colonnade)"
+    },
+    "category": {
+      "ar": "نقوش القوافل والحياة المدنية",
+      "en": "Caravan & Civic Epigraphy"
+    },
+    "materialNote": {
+      "ar": "نقش حجري ثنائي اللغة (يونانية وآرامية تدمرية) على بدن عمود من الحجر الكلسي.",
+      "en": "Bilingual Greek and Palmyrene Aramaic inscription carved on a limestone column drum."
+    },
+    "functionNote": {
+      "ar": "تكريم قائد القافلة (السينوديارخ) تيمرسو وأبنائه من قِبل تجار عادوا من ميناء سباسينو كاراكس على رأس الخليج.",
+      "en": "Publicly honored caravan leader (synodiarch) Taimarsu and his sons, erected by merchants returning from Spasinou Charax."
+    },
+    "dimensionsNote": {
+      "ar": "ميداني ضمن عمود حجري في الرواق العظيم (لا يُثبَّت بُعد منفصل لعدم نشر قياس موحّد للكتلة).",
+      "en": "In situ on a Great Colonnade column drum (no single standardized detached block measurement cited)."
+    },
+    "findspotNote": {
+      "ar": "الرواق العظيم (الشارع المستقيم)، تدمر.",
+      "en": "The Great Colonnade, Palmyra."
+    },
+    "dateNote": {
+      "ar": "193 م (مؤكد — شهر كسانْديكوس من العام 504 وفق التقويم السلوقي).",
+      "en": "193 CE (confirmed — month of Xandikos, Seleucid year 504)."
+    },
+    "provenanceNote": {
+      "ar": "من نقوش الرواق العظيم في موقع تدمر الأثري؛ مفهرس علمياً ضمن PAT 0294 وCIS II 3948.",
+      "en": "In situ architectural epigraphy from Palmyra’s Great Colonnade; cataloged as PAT 0294 and CIS II 3948."
+    },
+    "description": {
+      "ar": "يوثق النقش امتنان التجار لتيمرسو وابنَيه يَدّاي وزبدي بول لأنهم وفّروا على القافلة العائدة من سباسينو كاراكس نفقة قدرها ثلاثمئة دينار ذهبي قديم، ما يكشف كيف نظّمت النخب المدنية التمويل التجاري البعيد.",
+      "en": "Records merchants honoring Taimarsu and his sons Yaddai and Zabdibol for sparing a caravan returning from Spasinou Charax 300 old gold denarii in expenses — illuminating elite civic sponsorship of long-distance trade."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-caravan-inscription",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن عمود الرواق العظيم والكتف الحامل والنقش وليس صورة فوتوغرافية.",
+      "en": "Local schematic vector illustration (SVG) — depicting a bracketed colonnade column drum, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): المدوّنات النقشية المعتمدة (CIS II / PAT) وأرشيف البعثات في تدمر.",
+      "en": "Original documentation source (separate from illustration): CIS II / PAT epigraphic plates and Palmyra mission archives."
+    },
+    "referenceIds": [
+      "ref-palmyra-epigraphy",
+      "ref-palmyra-unesco"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-palmyra-07",
+    "accessionCode": "BM 1974,1001.3",
+    "hallId": "palmyra",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "عملة أنتونيانيانوس باسم الملكة زنوبيا (دار سك أنطاكية)",
+      "en": "Antoninianus Coin of Queen Zenobia (Antioch Mint)"
+    },
+    "category": {
+      "ar": "مسكوكات وسيادة سياسية",
+      "en": "Numismatics & Royal Authority"
+    },
+    "materialNote": {
+      "ar": "بيلون / سبيكة فضية منخفضة العيار مضروبة بقالب.",
+      "en": "Struck billon/silver alloy antoninianus."
+    },
+    "functionNote": {
+      "ar": "إصدار نقدي سيادي حمل لقب «زنوبيا أوغوستا» في ذروة الصدام السياسي مع روما عام 272 م.",
+      "en": "Imperial-style coinage issued bearing the title 'Zenobia Augusta' at the height of the 272 CE break with Rome."
+    },
+    "dimensionsNote": {
+      "ar": "الوزن: 3.37 غرام · القطر: 20 مم (وفق السجل النقدي للمتحف البريطاني).",
+      "en": "Weight: 3.37 g · Diameter: 20 mm (per British Museum numismatic record)."
+    },
+    "findspotNote": {
+      "ar": "دار سك أنطاكية (أنتيوكيا على العاصي) — محفوظة خارج سورية دون توثيق موقع عثور طبقي.",
+      "en": "Mint of Antioch — preserved museum specimen without recorded stratigraphic findspot."
+    },
+    "dateNote": {
+      "ar": "نحو 272 م (مؤكد ضمن الإطار الزمني لحملة أوريليان).",
+      "en": "c. 272 CE (confirmed within the context of Aurelian’s campaign)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في المتحف البريطاني بلندن (رقم التسجيل: BM 1974,1001.3). تنبيه: الصورة على العملة تجسيد نمطي رسمي لدور السك ولا تُعد بورتريهاً واقعياً مؤكداً للملكة.",
+      "en": "Held at the British Museum, London (BM 1974,1001.3). Note: die-engraved coin portraits follow idealized imperial conventions and should not be read as literal life portraits of Zenobia."
+    },
+    "description": {
+      "ar": "يحمل وجه العملة صورة جانبية منمّطة لامرأة متوّجة بإكليل مع نقش جزئي يُقرأ `[---]ZOBIA AVG`، وعلى الظهر صورة جونو ريجينا ممسكةً بصولجان وطاسة قرابين مع أسطورة `IUNO REGINA`.",
+      "en": "Obverse displays a stylized crowned bust facing right with partial legend `[---]ZOBIA AVG`; reverse depicts standing Juno Regina holding a patera and scepter with legend `IUNO REGINA`."
+    },
+    "imageKey": null,
+    "illustrationType": "palmyra-zenobia-coin",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تفسيري محلي (SVG) — يعبّر عن وجه العملة وظهرها تخطيطياً وليس صورة فوتوغرافية للأصل.",
+      "en": "Local schematic vector illustration (SVG) — showing schematic obverse and reverse discs, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجل المتحف البريطاني (BM 1974,1001.3).",
+      "en": "Original artifact photograph source (separate from illustration): British Museum collection record (BM 1974,1001.3)."
+    },
+    "referenceIds": [
+      "ref-palmyra-bm",
+      "ref-palmyra-britannica"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/palmyra/art-palmyra-07.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZenobiaAnt.jpg",
+      "institution": {
+        "ar": "صورة لنموذج عملة أنتونيانيانوس للملكة زنوبيا (CNG Coins عبر ويكيميديا كومنز)",
+        "en": "Numismatic type example photo (CNG Coins via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "CharlesS / CNG coins (بإذن الاستخدام)",
+        "en": "CharlesS / CNG coins (with permission)"
+      },
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": {
+        "ar": "نموذج تصويري توضيحي لعملة أنتونيانيانوس تحمل صورة الملكة زنوبيا (حوالي 272م) — وليس صورة طبق الأصل للقطعة رقم BM 1974,1001.3.",
+        "en": "Type example photograph of a Queen Zenobia antoninianus (ca. 272 CE); shown as a numismatic parallel to BM 1974,1001.3."
+      },
+      "photoKind": "comparative"
+    }
+  },
+  {
+    "id": "art-rb-01",
+    "accessionCode": "Ma 3443",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "فسيفساء حكم باريس من أنطاكية (دافني)",
+      "en": "Mosaic of the Judgment of Paris (Antioch / Daphne)"
+    },
+    "category": {
+      "ar": "فسيفساء رومانية أرضية",
+      "en": "Roman Floor Mosaic"
+    },
+    "materialNote": {
+      "ar": "مكعبات (Tesserae) من الرخام والحجر الكلسي الملون.",
+      "en": "Marble and limestone tesserae."
+    },
+    "functionNote": {
+      "ar": "لوحة مركزية لأرضية قاعة الطعام (Triclinium) في منزل الأتريوم بأنطاكية، تجسّد ثقافة النخب السكنية الهلنستية–الرومانية.",
+      "en": "Central dining-room (triclinium) floor panel from the Atrium House at Antioch, showcasing elite Graeco-Roman domestic culture."
+    },
+    "dimensionsNote": {
+      "ar": "196 × 196 سم (نحو 4 أمتار مربعة).",
+      "en": "196 × 196 cm (approx. 4 square meters)."
+    },
+    "findspotNote": {
+      "ar": "منزل الأتريوم في أنطاكية على العاصي (سورية الرومانية التاريخية؛ الموقع الحديث أنطاكية في تركيا حالياً).",
+      "en": "Atrium House, Antioch-on-the-Orontes (historic Roman Syria; modern Antakya, Turkey)."
+    },
+    "dateNote": {
+      "ar": "النصف الأول من القرن الثاني الميلادي (نحو 115–150 م، تقديري).",
+      "en": "First half of the 2nd century CE (c. 115–150 CE, approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في متحف اللوفر بباريس (رقم الجرد المتحفي: Ma 3443؛ ويُفصل عن رقم الاقتناء المرجعي MND 1945).",
+      "en": "Held at the Musée du Louvre, Paris (inventory Ma 3443; distinct from acquisition record MND 1945)."
+    },
+    "description": {
+      "ar": "تصوّر الفسيفساء الأسطورة اليونانية لباريس وهو يحكم بين الإلهات الثلاث بحضور هرمس وبسيخي وإيروس، مما يعكس عمق الحضور الفني والأدبي الكلاسيكي داخل بيوت أنطاكية في العصر الإمبراطوري الروماني.",
+      "en": "Depicts the mythological Judgment of Paris choosing among Hera, Athena, and Aphrodite accompanied by Hermes, Psyche, and Eros — illustrating classical literary taste in Roman Antioch’s elite homes."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-paris-mosaic",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يمثّل الإطار الهندسي لأرضية الفسيفساء وليس صورة أثرية أصلية.",
+      "en": "Local schematic SVG illustration — representing the mosaic floor frame, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات متحف اللوفر (Ma 3443) وفق شروط الترخيص المتحفي.",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (Ma 3443), subject to museum licensing."
+    },
+    "referenceIds": [
+      "ref-rb-louvre",
+      "ref-rb-britannica"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/roman-byzantine/art-rb-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Judgement_Paris_Antioch_Louvre_Ma3443.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "ملك عام — عبر ويكيميديا كومنز (Louvre Ma 3443)",
+        "en": "Public domain — via Wikimedia Commons (Louvre Ma 3443)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "فسيفساء حكم باريس من أنطاكية، محفوظة في متحف اللوفر (Ma 3443).",
+        "en": "Judgement of Paris mosaic from Antioch, Louvre Museum (Ma 3443)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-rb-02",
+    "accessionCode": "AO 20126",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تمثال أفروديت مع السلحفاة من دورا أوروبوس",
+      "en": "Statue of Aphrodite with a Turtle (Dura-Europos)"
+    },
+    "category": {
+      "ar": "نحت رخامي ديني",
+      "en": "Marble Religious Sculpture"
+    },
+    "materialNote": {
+      "ar": "رخام منحوت مع بقايا ألوان حمراء أصلية.",
+      "en": "Carved marble retaining traces of red polychromy."
+    },
+    "functionNote": {
+      "ar": "تمثال نذري يجسّد التفاعل بين الأيقونغرافية الكلاسيكية اليونانية–الرومانية والعبادات المحلية في مدينة حدودية على الفرات.",
+      "en": "Votive statue embodying the dialogue between classical Graeco-Roman iconography and local cult practice on the Euphrates frontier."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 57 سم × العرض 22 سم × السماكة 14 سم.",
+      "en": "Height 57 cm × Width 22 cm × Depth 14 cm."
+    },
+    "findspotNote": {
+      "ar": "الغرفة B في معبد أرتميس، دورا أوروبوس (شرق سورية).",
+      "en": "Room B, Temple of Artemis, Dura-Europos (eastern Syria)."
+    },
+    "dateNote": {
+      "ar": "نحو القرنين الثاني والثالث الميلاديين (100–300 م، تقديري).",
+      "en": "c. 2nd–3rd century CE (100–300 CE, approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد: AO 20126).",
+      "en": "Held at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, AO 20126)."
+    },
+    "description": {
+      "ar": "يكشف وجود تمثال رخامي كلاسيكي لأفروديت داخل معبد أرتميس في دورا أوروبوس عن طبيعة المجتمع متعدد الثقافات والديانات على الضفة السورية للفرات خلال العصر الروماني.",
+      "en": "Found inside the Temple of Artemis at Dura-Europos, this marble sculpture highlights the city’s remarkably cosmopolitan blend of Graeco-Roman and Near Eastern religious traditions."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-dura-aphrodite",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يعبّر عن التكوين العام للتمثال وليس صورة أثرية أصلية.",
+      "en": "Local schematic SVG illustration — evoking the statue silhouette, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات متحف اللوفر (AO 20126).",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (AO 20126)."
+    },
+    "referenceIds": [
+      "ref-rb-louvre",
+      "ref-rb-unesco-dura"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/roman-byzantine/art-rb-02.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aphrodite_standing_on_a_tortoise_Dura_Louvre_AO20126-01b.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "Vania Teofilo",
+        "en": "Vania Teofilo"
+      },
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": {
+        "ar": "تمثال أفروديت الرخامي الواقف على سلحفاة من دورا أوروبوس (AO 20126).",
+        "en": "Marble statuette of Aphrodite standing on a tortoise from Dura-Europos (AO 20126)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-rb-03",
+    "accessionCode": "AO 18200",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "نقش نذري يوناني من معبد أدونيس في دورا أوروبوس",
+      "en": "Greek Votive Inscription from the Temple of Adonis (Dura-Europos)"
+    },
+    "category": {
+      "ar": "نقوش يونانية ومعابد",
+      "en": "Greek Epigraphy & Sanctuary Architecture"
+    },
+    "materialNote": {
+      "ar": "كتلة حجرية منحوتة ومكتوبة باللغة اليونانية.",
+      "en": "Carved stone block inscribed in Greek."
+    },
+    "functionNote": {
+      "ar": "توثيق بناء قاعة مآدب مقدسة وتكريسها من قِبل جماعة من المصلين في معبد أدونيس.",
+      "en": "Commemorates the construction of a sacred banquet hall funded by a group of worshippers in the Temple of Adonis."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 46.8 سم × العرض 33.5 سم × السماكة 10.9 سم.",
+      "en": "Height 46.8 cm × Width 33.5 cm × Depth 10.9 cm."
+    },
+    "findspotNote": {
+      "ar": "معبد أدونيس، دورا أوروبوس (شرق سورية).",
+      "en": "Temple of Adonis, Dura-Europos (eastern Syria)."
+    },
+    "dateNote": {
+      "ar": "153 م (مؤكد نصياً داخل النقش).",
+      "en": "153 CE (confirmed by internal inscription date)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف اللوفر بباريس (قسم آثار الشرق الأدنى، رقم الجرد: AO 18200).",
+      "en": "Held at the Musée du Louvre, Paris (Department of Near Eastern Antiquities, AO 18200)."
+    },
+    "description": {
+      "ar": "يعكس استخدام اليونانية لتوثيق تبرع جماعي لخدمة طقس شرقي (المأدبة الدينية في معبد أدونيس) عمق التفاعل اللغوي والثقافي في سورية خلال القرن الثاني الميلادي.",
+      "en": "Using Greek to commemorate communal patronage of a Near Eastern ritual banquet hall demonstrates the layered linguistic and cultural fabric of 2nd-century CE Syria."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-dura-inscription",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يمثّل لوحة النقش الرمزية وليس صورة فوتوغرافية للأصل.",
+      "en": "Local schematic SVG illustration — representing the inscribed block, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات متحف اللوفر (AO 18200).",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (AO 18200)."
+    },
+    "referenceIds": [
+      "ref-rb-louvre",
+      "ref-rb-unesco-dura"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/roman-byzantine/art-rb-03.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inscription_Dura_Europos_Louvre_AO18200.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "فنان غير معروف (ملك عام)",
+        "en": "Unknown artist (Public domain)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "نقش إهدائي يوناني من دورا أوروبوس (AO 18200).",
+        "en": "Greek dedicatory inscription from Dura-Europos (AO 18200)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-rb-04",
+    "accessionCode": "Met 17.194.252",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "قارورة زجاجية رومانية سورية على شكل عنقود عنب",
+      "en": "Roman Syrian Mold-Blown Glass Bottle (Grape Cluster)"
+    },
+    "category": {
+      "ar": "حرف وصناعة الزجاج الروماني",
+      "en": "Roman Glassmaking & Everyday Craft"
+    },
+    "materialNote": {
+      "ar": "زجاج منفوخ داخل قالب (Mold-blown glass).",
+      "en": "Mold-blown glass."
+    },
+    "functionNote": {
+      "ar": "قارورة عطور أو زيوت فاخرة تعكس ريادة الورش السورية في تطوير تقنيات النفخ في القالب خلال العصر الروماني.",
+      "en": "Perfume or oil vessel showcasing Syrian workshops’ mastery of mold-blown glass production in the Roman Empire."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع 13 سم (5 1/8 بوصة).",
+      "en": "Height 13 cm (5 1/8 in.)."
+    },
+    "findspotNote": {
+      "ar": "منطقة سورية (نُسبت للورش السورية الرومانية دون سجل حفري طبقي مفصل لكونها ضمن مقتنيات هبة 1917 م).",
+      "en": "Roman Syria (attributed to Syrian workshops; no detailed stratigraphic excavation findspot recorded in the 1917 gift)."
+    },
+    "dateNote": {
+      "ar": "نحو القرن الثالث الميلادي (تقديري).",
+      "en": "c. 3rd century CE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في متحف المتروبوليتان للفنون بنيويورك (رقم الجرد: 17.194.252، هبة J. Pierpont Morgan لعام 1917 م).",
+      "en": "Held at The Metropolitan Museum of Art, New York (17.194.252, Gift of J. Pierpont Morgan, 1917)."
+    },
+    "description": {
+      "ar": "اشتهرت سورية الرومانية بصناعة الزجاج الفاخر واليومي وتصديره إلى سائر أرجاء المتوسط؛ وتبرهن هذه القارورة على الدقة الحرفية العالية في تشكيل زخارف عنقود العنب بالزجاج المنفوخ في قالب.",
+      "en": "Roman Syrian glassworkers exported utilitarian and luxury vessels across the Mediterranean; this grape-cluster bottle illustrates their technical ingenuity in mold-blown design."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-syrian-glass",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يعبّر عن شكل القارورة الزجاجية وليس صورة أثرية أصلية.",
+      "en": "Local schematic SVG illustration — evoking the grape-cluster bottle shape, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): كتالوج متحف المتروبوليتان للفنون (17.194.252).",
+      "en": "Original artifact photograph source (separate from illustration): The Metropolitan Museum of Art catalog (17.194.252)."
+    },
+    "referenceIds": [
+      "ref-rb-met"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/roman-byzantine/art-rb-04.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/249495",
+      "institution": {
+        "ar": "متحف المتروبوليتان للفنون، نيويورك (Open Access)",
+        "en": "The Metropolitan Museum of Art, New York (Open Access)"
+      },
+      "authorCredit": {
+        "ar": "Gift of J. Pierpont Morgan, 1917 (Met 17.194.252)",
+        "en": "Gift of J. Pierpont Morgan, 1917 (Met 17.194.252)"
+      },
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": {
+        "ar": "قارورة زجاجية سورية منفوخة في قالب على شكل عنقود عنب، نحو القرن الثالث الميلادي (17.194.252).",
+        "en": "Syrian mold-blown glass bottle in the shape of a bunch of grapes, ca. 3rd century CE (Met 17.194.252)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-rb-05",
+    "accessionCode": "RIC IV.3, 2b",
+    "hallId": "roman-byzantine",
+    "recordKind": "corpus",
+    "title": {
+      "ar": "طراز عملة أنتونيانيانوس للإمبراطور فيليب العربي (مرجع نمطي)",
+      "en": "Antoninianus Coin Type of Emperor Philip the Arab (Typological Reference)"
+    },
+    "category": {
+      "ar": "مسكوكات إمبراطورية رومانية",
+      "en": "Roman Imperial Coinage"
+    },
+    "materialNote": {
+      "ar": "بيلون / سبيكة نحاس مفضّضة.",
+      "en": "Billon / silver-enriched copper alloy."
+    },
+    "functionNote": {
+      "ar": "يمثّل هذا الطراز النقدي صعود إمبراطور روماني مولود في شهبا (فيليبوبوليس جنوب سورية) إلى عرش روما بين 244 و249 م.",
+      "en": "Typological record reflecting the reign of Emperor Philip I (244–249 CE), born in Shahba (Philippopolis, southern Syria)."
+    },
+    "dimensionsNote": {
+      "ar": "نطاق قياسي للطراز (وليست قياسات قطعة مفردة): الوزن نحو 3.5–4.8 غ · القطر نحو 20.5–23 مم.",
+      "en": "Typical metrological range for the type (not a single specimen): ~3.5–4.8 g · ~20.5–23 mm."
+    },
+    "findspotNote": {
+      "ar": "سجل طراز نقدي قياسي (RIC IV.3, 2b) موثق عبر عدة مجموعات؛ لم يُنسب إلى موقع حفر واحد بعينه.",
+      "en": "Standard numismatic type (RIC IV.3, 2b) attested across multiple collections; not attributed to a single findspot."
+    },
+    "dateNote": {
+      "ar": "244–249 م (عهد الإمبراطور فيليب العربي).",
+      "en": "244–249 CE (reign of Philip I the Arab)."
+    },
+    "provenanceNote": {
+      "ar": "تنبيه توثيقي: الرمز RIC IV.3, 2b هو رقم تصنيف نمطي في فهرس المسكوكات الإمبراطورية الرومانية (وليس رقم جرد خاص بقطعة متحفية مفردة).",
+      "en": "Documentation note: RIC IV.3, 2b is a standard typological catalog reference in Roman Imperial Coinage, kept distinct from individual museum accession numbers."
+    },
+    "description": {
+      "ar": "يحمل وجه الطراز صورة متوّجة للإمبراطور فيليب الأول مع أسطورة `IMP M IVL PHILIPPVS AVG`، وعلى الظهر صورة الإمبراطور جالساً ممسكاً بالكرة والصولجان. يُظهر هذا الإصدار مدى اندماج النخب السورية في قلب الحكم الروماني.",
+      "en": "Obverse bears a radiate bust of Philip I inscribed `IMP M IVL PHILIPPVS AVG`; reverse shows the emperor seated holding a globe and scepter — reflecting the integration of Syrian elites into imperial governance."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-philip-coin",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يعبّر عن طراز العملة ولا يمثّل صورة لقطعة مفردة.",
+      "en": "Local schematic SVG illustration — representing the coin type, not a photograph of a single specimen."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصور الأثرية الأصلية (منفصل عن الرسم): قواعد البيانات النقدية المعتمدة (OCRE / ANS / المتحف البريطاني).",
+      "en": "Original reference imagery (separate from illustration): standard numismatic repositories (OCRE / ANS / British Museum)."
+    },
+    "referenceIds": [
+      "ref-rb-ric",
+      "ref-rb-britannica"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-rb-06",
+    "accessionCode": "Ma 3442",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "فسيفساء طائر العنقاء والورود من دافني (أنطاكية)",
+      "en": "Mosaic of the Phoenix and Roses (Daphne / Antioch)"
+    },
+    "category": {
+      "ar": "فسيفساء بيزنطية مبكرة",
+      "en": "Early Byzantine Floor Mosaic"
+    },
+    "materialNote": {
+      "ar": "مكعبات رخام وحجر كلسي على خلفية فاتحة (تقنية tessellatum).",
+      "en": "Marble and limestone tesserae on a light ground (tessellatum technique)."
+    },
+    "functionNote": {
+      "ar": "أرضية فاخرة من العصر البيزنطي المبكر تمزج بين رمزية التجدد الكلاسيكية والتصوير الزخرفي النباتي المتوازن.",
+      "en": "Monumental Early Byzantine pavement blending classical renewal symbolism with patterned floral ornament."
+    },
+    "dimensionsNote": {
+      "ar": "نحو 573 × 423 × 6.3 سم (ملاحظة: يرد العرض في بعض حقول الفهرسة بصيغة قريبة من 432.3 سم نتيجة اختلاف تنسيق الوحدات المليمترية).",
+      "en": "Approx. 573 × 423 × 6.3 cm (note: some catalog fields record width near 432.3 cm due to millimeter formatting variants)."
+    },
+    "findspotNote": {
+      "ar": "دافني، ضاحية أنطاكية على العاصي (اكتُشفت عام 1934 م؛ الموقع الحديث أنطاكية في تركيا حالياً).",
+      "en": "Daphne, suburb of Antioch-on-the-Orontes (excavated 1934; modern Antakya, Turkey)."
+    },
+    "dateNote": {
+      "ar": "نحو 475–500 م (الربع الأخير من القرن الخامس الميلادي — مدعوم بعملة ثيودوسيوس الثاني تحت الأرضية).",
+      "en": "c. 475–500 CE (late 5th century CE — supported by a coin of Theodosius II beneath the pavement)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في متحف اللوفر بباريس (رقم الجرد: Ma 3442؛ ويُفصل عن رقم الاقتناء MND 1948).",
+      "en": "Held at the Musée du Louvre, Paris (inventory Ma 3442; distinct from acquisition number MND 1948)."
+    },
+    "description": {
+      "ar": "تُجسّد هذه اللوحة الضخمة استمرار التقاليد الحرفية للفسيفساء السورية–الأنطاكية في قلب العصر البيزنطي المبكر، حيث تتوزع الورود بتناظر حول طائر العنقاء المحاط بهالة مشعة.",
+      "en": "This expansive pavement exemplifies the vitality of Early Byzantine mosaic workshops in Antioch, framing a radiant phoenix amidst a symmetrical field of scattered roses."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-phoenix-mosaic",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يعبّر عن فكرة التوزيع البصري للعنقاء والورود وليس صورة أثرية أصلية.",
+      "en": "Local schematic SVG illustration — evoking the phoenix-and-roses composition, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات متحف اللوفر (Ma 3442).",
+      "en": "Original artifact photograph source (separate from illustration): Musée du Louvre records (Ma 3442)."
+    },
+    "referenceIds": [
+      "ref-rb-louvre",
+      "ref-rb-britannica"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/artifacts/roman-byzantine/art-rb-06.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosa%C3%AFque_du_Ph%C3%A9nix_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_grecques,_%C3%A9trusques_et_romaines_MND_1948,_Ma_3442.jpg",
+      "institution": {
+        "ar": "متحف اللوفر، باريس (عبر ويكيميديا كومنز)",
+        "en": "Louvre Museum, Paris (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "مؤلف غير معروف (ملك عام)",
+        "en": "Unknown author (Public domain)"
+      },
+      "license": "Public domain",
+      "caption": {
+        "ar": "فسيفساء العنقاء من دافني/أنطاكية محفوظة في متحف اللوفر (MND 1948 / Ma 3442).",
+        "en": "Phoenix mosaic from Daphne/Antioch, Louvre Museum (MND 1948 / Ma 3442)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-rb-07",
+    "accessionCode": "BZ.1924.5",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "طبق ريحا الليتورجي (مناولة الرسل) — شمال سورية",
+      "en": "The Riha Paten (Communion of the Apostles)"
+    },
+    "category": {
+      "ar": "فضيات ليتورجية بيزنطية",
+      "en": "Byzantine Liturgical Silver"
+    },
+    "materialNote": {
+      "ar": "فضة مذهّبة ومطعّمة بالنييلو (Silver-gilt and niello).",
+      "en": "Silver-gilt and niello."
+    },
+    "functionNote": {
+      "ar": "صينية طقسية استُخدمت في الليتورجيا الكنسية، وتكشف عن ثراء الكنائس الريفية والحضرية في شمال سورية خلال القرن السادس الميلادي.",
+      "en": "Liturgical bread-plate attesting to the prosperity and artistic patronage of northern Syrian churches in the 6th century CE."
+    },
+    "dimensionsNote": {
+      "ar": "القطر: 35 سم.",
+      "en": "Diameter: 35 cm."
+    },
+    "findspotNote": {
+      "ar": "اكتُشف قرب بلدة ريحا (جنوب غرب حلب، سورية).",
+      "en": "Discovered near Riha (southwest of Aleppo, Syria)."
+    },
+    "dateNote": {
+      "ar": "565–578 م (مؤكد بواسطة أختام الرقابة الإمبراطورية من عهد جستين الثاني).",
+      "en": "565–578 CE (confirmed by imperial control stamps of Emperor Justin II)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في مجموعة دمبارتون أوكس البيزنطية بواشنطن (رقم الجرد: BZ.1924.5).",
+      "en": "Held in the Dumbarton Oaks Byzantine Collection, Washington, D.C. (BZ.1924.5)."
+    },
+    "description": {
+      "ar": "يُعد طبق ريحا من أشهر نماذج الفضيات الكنسية البيزنطية؛ إذ يجمع بين دقة الحفر والتذهيب وأختام الدولة البيزنطية الرسمية، ما يؤكد ارتباط كنائس شمال سورية بمركز الإمبراطورية.",
+      "en": "One of the finest surviving Early Byzantine silver vessels, the Riha Paten combines repoussé craftsmanship, gilding, and official imperial control stamps linking Syrian churches directly to Constantinople."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-riha-paten",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يمثّل التوزيع الدائري للطبق وليس صورة فوتوغرافية للأصل.",
+      "en": "Local schematic SVG illustration — representing the circular paten composition, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): سجلات دمبارتون أوكس (BZ.1924.5).",
+      "en": "Original artifact photograph source (separate from illustration): Dumbarton Oaks records (BZ.1924.5)."
+    },
+    "referenceIds": [
+      "ref-rb-doaks",
+      "ref-rb-unesco-villages"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-rb-08",
+    "accessionCode": "Walters 48.1938",
+    "hallId": "roman-byzantine",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "تذكار حج فخاري (أولوجيا) من مزار القديس سمعان العمودي",
+      "en": "Pilgrim Token (Eulogia) of St. Symeon"
+    },
+    "category": {
+      "ar": "الحياة اليومية والحج البيزنطي",
+      "en": "Byzantine Pilgrimage & Daily Devotion"
+    },
+    "materialNote": {
+      "ar": "طين أحمر غير مشوي / فخار منخفض الحرق (مختوم بقالب).",
+      "en": "Unfired red clay / low-fired earthenware (mold-stamped)."
+    },
+    "functionNote": {
+      "ar": "تذكار مبارك صغير كان يقتنيه الحجاج الزائرون لمزارات القديسين العموديين في شمال سورية طلباً للبركة والحماية.",
+      "en": "Small devotional blessing token acquired by pilgrims visiting Syrian stylite sanctuaries."
+    },
+    "dimensionsNote": {
+      "ar": "القطر: 3.5 سم (1 3/8 بوصة).",
+      "en": "Diameter: 3.5 cm (1 3/8 in.)."
+    },
+    "findspotNote": {
+      "ar": "سورية (مرتبط بسياق مزارات القديس سمعان العمودي في جبل سمعان/شمال غرب سورية أو المزار القريب من أنطاكية).",
+      "en": "Syria (attributed to the shrine context of St. Symeon the Elder at Qal'at Sim'an or St. Symeon the Younger near Antioch)."
+    },
+    "dateNote": {
+      "ar": "القرنان السادس والسابع الميلاديان (تقديري).",
+      "en": "6th–7th century CE (approximate)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ في متحف والترز للفنون ببالتيمور (رقم الجرد: 48.1938). تنبيه بحثي: تتشابه بعض قوالب تذكارات القديس سمعان الكبير (قلعة سمعان) والقديس سمعان الصغير.",
+      "en": "Held at The Walters Art Museum, Baltimore (48.1938). Note: scholars carefully distinguish mold types between St. Symeon the Elder (Qal'at Sim'an) and the Younger (near Antioch)."
+    },
+    "description": {
+      "ar": "يُصوّر القرص القديس أعلى عموده محاطاً بملاكَيْن ونقش يوناني مختصر؛ وهي قطعة متواضعة مادياً لكنها غنية تاريخياً لتوثيق حركة الحج والاقتصاد الديني في القرى الكلسية لشمال سورية.",
+      "en": "Depicts the saint atop his pillar flanked by angels and brief Greek lettering — a humble clay object offering vivid evidence of pilgrimage networks across northern Syria."
+    },
+    "imageKey": null,
+    "illustrationType": "rb-symeon-token",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تخطيطي محلي (SVG) — يعبّر عن العمود والقرص الطيني وليس صورة أثرية أصلية.",
+      "en": "Local schematic SVG illustration — evoking the stamped clay token, not an archival photograph."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأثرية الأصلية (منفصل عن الرسم): كتالوج متحف والترز للفنون (48.1938).",
+      "en": "Original artifact photograph source (separate from illustration): The Walters Art Museum catalog (48.1938)."
+    },
+    "referenceIds": [
+      "ref-rb-walters",
+      "ref-rb-unesco-villages"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-islamic-01",
+    "accessionCode": "SYR-IS-001",
+    "hallId": "islamic",
+    "title": {
+      "ar": "وحدة زخرفية حجرية وهندسية",
+      "en": "Geometric Carved Stonework Slot"
+    },
+    "category": {
+      "ar": "زخرفة وعمارة إسلامية",
+      "en": "Geometric Ornament"
+    },
+    "materialNote": {
+      "ar": "حجر منحوت (قيد التوثيق المعتمد)",
+      "en": "Carved stone (pending verification)"
+    },
+    "dimensionsNote": {
+      "ar": "تُضاف القياسات التفصيلية لاحقاً",
+      "en": "Detailed measurements to be added"
+    },
+    "provenanceNote": {
+      "ar": "قاعة العصور الإسلامية — ملف توثيق قيد الإعداد",
+      "en": "Islamic-Era Hall — record under preparation"
+    },
+    "description": {
+      "ar": "مساحة مهيأة لعرض تحليل هندسي ومعماري للمقرنصات والمشربيات الحجرية في العمارة السورية التاريخية.",
+      "en": "Prepared showcase for documenting the geometry and masonry of carved muqarnas and lattice screens."
+    },
+    "imageKey": "islamic",
+    "status": "planned"
+  },
+  {
+    "id": "art-heritage-01",
+    "accessionCode": "Met 09.50.2764",
+    "hallId": "heritage",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "قطعة نسيج حريري مبروكر من سورية",
+      "en": "Brocaded Silk Textile Fragment from Syria"
+    },
+    "category": {
+      "ar": "منسوجات وبروكار تقليدي (مادي)",
+      "en": "Traditional Textiles & Brocade (Tangible)"
+    },
+    "materialNote": {
+      "ar": "حرير منسوج بحياكة السيرج مع زخرفة مبروكرة.",
+      "en": "Silk; serge weave, brocaded."
+    },
+    "functionNote": {
+      "ar": "توثيق لتقنيات النسج الحريري الدقيق وتكرار الزخارف النباتية أو الهندسية التي شكّلت أساس الملابس والمنسوجات الاحتفالية.",
+      "en": "Represents fine Syrian silk-weaving techniques used for ceremonial dress and domestic textiles."
+    },
+    "findspotNote": {
+      "ar": "منسوبة إلى سورية (مكان الصنع المحدّد غير مفصّل في سجل العرض المختصر).",
+      "en": "Attributed to Syria (specific city of manufacture not specified in catalog summary)."
+    },
+    "dateNote": {
+      "ar": "أواخر القرن التاسع عشر الميلادي.",
+      "en": "Late 19th century CE."
+    },
+    "dimensionsNote": {
+      "ar": "غير موثقة في المقتطف المرجعي المتاح؛ تُترك دون تخمين.",
+      "en": "Not verified in the available catalog summary; left unspecified."
+    },
+    "provenanceNote": {
+      "ar": "قسم الفن الإسلامي، متحف المتروبوليتان للفنون (صندوق روجرز، 1909). معرّف القاعة التحضيري حُفظ كما هو: art-heritage-01.",
+      "en": "Department of Islamic Art, The Metropolitan Museum of Art (Rogers Fund, 1909). Original slot ID preserved: art-heritage-01."
+    },
+    "description": {
+      "ar": "نموذج مادي موثق لقطع النسيج الحريري المبروكر المنسوبة إلى سورية في أواخر القرن التاسع عشر، ويعكس استمرار خبرة النول اليدوي والخيوط الزخرفية قبل توسع النسيج الصناعي الحديث.",
+      "en": "A documented late-19th-century brocaded silk fragment attributed to Syria, illustrating enduring handloom mastery prior to widespread industrialization."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-brocade",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the object or practice."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأصلية (منفصل عن الرسم): بوابة مقتنيات متحف المتروبوليتان للفنون — رقم الجرد 09.50.2764.",
+      "en": "Original object photography (separate from illustration): The Metropolitan Museum of Art collection portal — accession 09.50.2764."
+    },
+    "referenceIds": [
+      "ref-heritage-met"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/heritage/art-heritage-01.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/445946",
+      "institution": {
+        "ar": "متحف المتروبوليتان للفنون، نيويورك (Open Access)",
+        "en": "The Metropolitan Museum of Art, New York (Open Access)"
+      },
+      "authorCredit": {
+        "ar": "Rogers Fund, 1909 (Met 09.50.2764)",
+        "en": "Rogers Fund, 1909 (Met 09.50.2764)"
+      },
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": {
+        "ar": "نموذج نسيجي توثيقي يعود لأواخر القرن التاسع عشر في متحف المتروبوليتان (09.50.2764)، وهو إعادة نسج لنمط حريري تاريخي قديم.",
+        "en": "Late 19th-century textile fragment/reproduction study at The Met (09.50.2764), after a historic silk motif."
+      },
+      "photoKind": "reproduction"
+    }
+  },
+  {
+    "id": "art-heritage-02",
+    "accessionCode": "Met C.I.53.21.4",
+    "hallId": "heritage",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "ثوب احتفالي مطرّز من منطقة القلمون",
+      "en": "Festive Embroidered Dress from the Qalamun Region"
+    },
+    "category": {
+      "ar": "أزياء وتطريز تقليدي (مادي)",
+      "en": "Regional Dress & Embroidery (Tangible)"
+    },
+    "materialNote": {
+      "ar": "قطن وحرير وخيط ملفوف بالمعدن؛ حياكة بسيطة مع طباعة بالقوالب والبكرات وتطريز يدوي.",
+      "en": "Cotton, silk, metal-wrapped thread; plain weave, block-printed, roll-printed, embroidered."
+    },
+    "functionNote": {
+      "ar": "ثوب احتفالي يعكس تنوع تقنيات الزينة والملابس في بلدات منطقة القلمون ولا يُعد زياً موحداً لجميع المناطق السورية.",
+      "en": "Festive garment showcasing the distinct decorative vocabulary of Qalamun—not a single uniform dress for all Syria."
+    },
+    "findspotNote": {
+      "ar": "صُنع في منطقة القلمون، سورية.",
+      "en": "Made in the Qalamun region, Syria."
+    },
+    "dateNote": {
+      "ar": "نحو 1900 – مطلع القرن العشرين (ضمن تقاليد أواخر القرن التاسع عشر).",
+      "en": "ca. 1900 – early 20th century (late 19th-century stylistic tradition)."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع: 139.7 سم · العرض: 181 سم (55 × 71.25 بوصة).",
+      "en": "H. 139.7 cm × W. 181 cm (55 × 71 1/4 in.)."
+    },
+    "provenanceNote": {
+      "ar": "محفوظ حالياً في متحف المتروبوليتان للفنون (نيويورك)، مع تمييز واضح بين مكان الصنع (القلمون) ومكان الحفظ.",
+      "en": "Currently held at The Metropolitan Museum of Art (New York); place of manufacture kept distinct from current repository."
+    },
+    "description": {
+      "ar": "يجمع هذا الثوب بين الطباعة على القماش والتطريز بخيوط الحرير والمعدن، مما يبرز التفاعل بين الحرف النسيجية والذوق الجمالي المحلي في المناسبات الاجتماعية.",
+      "en": "Combining printed cotton with silk and metallic-thread embroidery, this dress reflects the interplay of textile crafts and local aesthetic traditions for celebratory wear."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-qalamun-dress",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the object or practice."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأصلية (منفصل عن الرسم): متحف المتروبوليتان للفنون — رقم الجرد C.I.53.21.4.",
+      "en": "Original object photography (separate from illustration): The Met — accession C.I.53.21.4."
+    },
+    "referenceIds": [
+      "ref-heritage-met"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-heritage-03",
+    "accessionCode": "Met 89.4.374",
+    "hallId": "heritage",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "عود سوري تقليدي (آلة وترية)",
+      "en": "Traditional Syrian Ūd (Short-Necked Lute)"
+    },
+    "category": {
+      "ar": "آلات موسيقية تقليدية (مادي)",
+      "en": "Traditional Musical Instruments (Tangible)"
+    },
+    "materialNote": {
+      "ar": "أخشاب تقليدية ومكونات وترية ضمن مجموعة الآلات الموسيقية.",
+      "en": "Wood and stringed instrument fittings."
+    },
+    "functionNote": {
+      "ar": "آلة موسيقية محورية في الأداء الفردي وفرق التخت الشرقي ومرافقة الموشحات والقدود والمناسبات الاجتماعية.",
+      "en": "Core melodic instrument in solo performance, traditional ensembles, and social celebrations."
+    },
+    "findspotNote": {
+      "ar": "منسوبة إلى سورية (مكان الورشة المحدّد غير مدوّن في المقتطف المختصر).",
+      "en": "Attributed to Syria (specific workshop not named in catalog summary)."
+    },
+    "dateNote": {
+      "ar": "أواخر القرن التاسع عشر الميلادي.",
+      "en": "Late 19th century CE."
+    },
+    "dimensionsNote": {
+      "ar": "الطول: 74.9 سم · العرض: 35.6 سم (29.5 × 14 بوصة).",
+      "en": "L. 74.9 cm × W. 35.6 cm (29 1/2 × 14 in.)."
+    },
+    "provenanceNote": {
+      "ar": "مجموعة كروسبي براون للآلات الموسيقية، متحف المتروبوليتان للفنون (اقتناء 1889).",
+      "en": "The Crosby Brown Collection of Musical Instruments, The Metropolitan Museum of Art (acquired 1889)."
+    },
+    "description": {
+      "ar": "يمثّل هذا العود المادي الشقّ الملموس لتقليد حيّ مستمر أُدرجت ممارسات صناعته والعزف عليه في قائمة اليونسكو للتراث غير المادي عام 2022 ضمن ملف مشترك بين سورية وإيران.",
+      "en": "This tangible late-19th-century instrument complements the living tradition of oud crafting and playing inscribed on UNESCO’s Representative List in 2022 (joint file: Syria & Iran)."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-oud",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the object or practice."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأصلية (منفصل عن الرسم): متحف المتروبوليتان للفنون — رقم الجرد 89.4.374.",
+      "en": "Original object photography (separate from illustration): The Met — accession 89.4.374."
+    },
+    "referenceIds": [
+      "ref-heritage-met",
+      "ref-heritage-unesco-oud"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/heritage/art-heritage-03.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/500996",
+      "institution": {
+        "ar": "متحف المتروبوليتان للفنون، نيويورك (Open Access)",
+        "en": "The Metropolitan Museum of Art, New York (Open Access)"
+      },
+      "authorCredit": {
+        "ar": "The Crosby Brown Collection, 1889 (Met 89.4.374)",
+        "en": "The Crosby Brown Collection, 1889 (Met 89.4.374)"
+      },
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "caption": {
+        "ar": "آلة عود من أواخر القرن التاسع عشر محفوظة في مجموعة الآلات الموسيقية بمتحف المتروبوليتان (89.4.374).",
+        "en": "Late 19th-century oud in the Crosby Brown Collection of Musical Instruments at The Met (89.4.374)."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-heritage-04",
+    "accessionCode": "Met 1970.170",
+    "hallId": "heritage",
+    "recordKind": "artifact",
+    "title": {
+      "ar": "الغرفة الدمشقية (قاعة استقبال تاريخية)",
+      "en": "The Damascus Room (Reception Chamber / Qa‘a)"
+    },
+    "category": {
+      "ar": "عمارة تقليدية وزخرفة خشبية (مادي)",
+      "en": "Traditional Architecture & Woodwork (Tangible)"
+    },
+    "materialNote": {
+      "ar": "خشب مزخرف بالجص البارز وورق الذهب والقصدير، وفسقية مائية (ارتفاع الفسقية 12.5 سم).",
+      "en": "Wood, gesso relief, gold and tin leaf, mixed-media interior with fountain (fountain H. 12.5 cm)."
+    },
+    "functionNote": {
+      "ar": "قاعة استقبال شتوية/ضيافة في بيت دمشقي تقليدي، تبرز براعة النجارة والدهان والزخرفة النباتية والكتابية.",
+      "en": "Residential reception chamber (qa‘a) showcasing carpentry, polychrome ornament, and poetic inscriptions."
+    },
+    "findspotNote": {
+      "ar": "دمشق، سورية.",
+      "en": "Damascus, Syria."
+    },
+    "dateNote": {
+      "ar": "مؤرّخة بنقش: 1119 هـ / 1707 م.",
+      "en": "Dated by inscription: 1119 AH / 1707 CE."
+    },
+    "dimensionsNote": {
+      "ar": "الارتفاع: 671.6 سم · العرض: 509.2 سم · العمق: 804.2 سم.",
+      "en": "H. 671.6 cm × W. 509.2 cm × D. 804.2 cm."
+    },
+    "provenanceNote": {
+      "ar": "محفوظة في متحف المتروبوليتان للفنون (هبة مؤسسة هاغوب كيفوركيان، 1970). نموذج لبيت دمشقي ثري لا يمثّل جميع أنماط العمارة السورية.",
+      "en": "Held at The Metropolitan Museum of Art (Gift of The Hagop Kevorkian Fund, 1970). Represents one elite Damascene house type, not all Syrian architecture."
+    },
+    "description": {
+      "ar": "تحفة معمارية داخلية تجسّد تكامل الحرف التقليدية في البيت الدمشقي من نجارة دقيقة وجص ملون وتوزيع مدروس للضوء والماء والمقاعد.",
+      "en": "An intact reception interior exemplifying the union of Damascene carpentry, gesso relief, lighting, and indoor water features."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-damascus-room",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the object or practice."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأصلية (منفصل عن الرسم): متحف المتروبوليتان للفنون — رقم الجرد 1970.170.",
+      "en": "Original photography (separate from illustration): The Met — accession 1970.170."
+    },
+    "referenceIds": [
+      "ref-heritage-met",
+      "ref-heritage-vam"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/heritage/art-heritage-04.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus_Room.jpg",
+      "institution": {
+        "ar": "متحف المتروبوليتان للفنون، نيويورك (عبر ويكيميديا كومنز)",
+        "en": "The Metropolitan Museum of Art, New York (via Wikimedia Commons)"
+      },
+      "authorCredit": {
+        "ar": "The Metropolitan Museum of Art",
+        "en": "The Metropolitan Museum of Art"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": {
+        "ar": "الغرفة الدمشقية (القاعة الشامية) المؤرخة عام 1119هـ / 1707م معروضة في متحف المتروبوليتان.",
+        "en": "The Damascus Room (dated AH 1119 / 1707 CE) installed at The Metropolitan Museum of Art."
+      },
+      "photoKind": "original"
+    }
+  },
+  {
+    "id": "art-heritage-05",
+    "accessionCode": "Met C.I.39.91.6a–e",
+    "hallId": "heritage",
+    "recordKind": "corpus",
+    "title": {
+      "ar": "مجموعة أزياء سورية تقليدية (مجموعة متحفية)",
+      "en": "Group of Traditional Syrian Garments (Museum Ensemble)"
+    },
+    "category": {
+      "ar": "مجموعة أزياء إقليمية (مادي — مجموعة)",
+      "en": "Regional Dress Ensemble (Tangible — Group)"
+    },
+    "materialNote": {
+      "ar": "منسوجات متنوعة من القطن والحرير والخيوط الزخرفية (ثوب احتفالي وعباءة وقطع مكملة).",
+      "en": "Assorted cotton, silk, and decorative textiles (festive dress, abaya, and related pieces)."
+    },
+    "functionNote": {
+      "ar": "مجموعة تُظهر التنوع الإقليمي للملبس بين القلمون وحلب ودمشق في أواخر القرن التاسع عشر ومطلع العشرين.",
+      "en": "Ensemble demonstrating regional diversity across Qalamun, Aleppo, and Damascus in the late 19th–early 20th centuries."
+    },
+    "findspotNote": {
+      "ar": "منسوبة إلى سورية (منطقة القلمون، وحلب أو دمشق لبعض القطع).",
+      "en": "Attributed to Syria (Qalamun region; other pieces attributed to Aleppo or Damascus)."
+    },
+    "dateNote": {
+      "ar": "أواخر القرن التاسع عشر – مطلع القرن العشرين.",
+      "en": "Late 19th – early 20th century CE."
+    },
+    "dimensionsNote": {
+      "ar": "مجموعة متعددة القطع (a–e)؛ تختلف قياسات كل قطعة ولم تُثبت قياساتها التفصيلية هنا.",
+      "en": "Multi-part ensemble (a–e); individual garment dimensions not listed in summary."
+    },
+    "provenanceNote": {
+      "ar": "سجل مجموعة (corpus) في متحف المتروبوليتان للفنون، منفصل عن بطاقات القطع المفردة.",
+      "en": "Cataloged as a museum ensemble (corpus) at The Met, kept distinct from single-object records."
+    },
+    "description": {
+      "ar": "يؤكد وجود هذه المجموعة المحفوظة معاً أن الأزياء السورية التاريخية تتنوع باختلاف المدينة والريف والمناسبة والطبقة الاجتماعية، ولا يمكن اختزالها في زيّ واحد موحّد.",
+      "en": "This grouped holding underscores that historic Syrian clothing varied by region, rural/urban context, occasion, and social status rather than forming a single uniform costume."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-garments-group",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطع أو للممارسات.",
+      "en": "Local educational SVG illustration — not original photographs of the garments."
+    },
+    "originalPhotoSource": {
+      "ar": "مصدر الصورة الأصلية (منفصل عن الرسم): متحف المتروبوليتان للفنون — المجموعة C.I.39.91.6a–e.",
+      "en": "Original photography (separate from illustration): The Met — group C.I.39.91.6a–e."
+    },
+    "referenceIds": [
+      "ref-heritage-met"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-heritage-06",
+    "accessionCode": "UNESCO ICH 01578",
+    "hallId": "heritage",
+    "recordKind": "intangible",
+    "title": {
+      "ar": "القدود الحلبية",
+      "en": "Al-Qudoud al-Halabiya"
+    },
+    "category": {
+      "ar": "تراث ثقافي غير مادي — موسيقى وغناء",
+      "en": "Intangible Cultural Heritage — Music & Singing"
+    },
+    "materialNote": {
+      "ar": "أداء غنائي جماعي وفردي ترافقُه عادةً آلات التخت الشرقي (كالعود والقانون والناي والإيقاع).",
+      "en": "Vocal repertoire typically accompanied by traditional ensemble instruments (oud, qanun, nay, percussion)."
+    },
+    "functionNote": {
+      "ar": "المجتمع الحلبي والمنشدون والمطربون؛ تعبير عن الهوية الثقافية والتماسك المجتمعي في المناسبات الدينية والاحتفالية.",
+      "en": "Aleppan community, singers, and ensembles; fosters cultural identity and social resilience in sacred and festive settings."
+    },
+    "findspotNote": {
+      "ar": "حلب ومجتمعاتها داخل سورية وخارجها.",
+      "en": "Aleppo and bearer communities in Syria and diaspora."
+    },
+    "dateNote": {
+      "ar": "تاريخ الإدراج الدولي: 2021 (ممارسة متوارثة لا يُنسب لها تاريخ تأسيس واحد دقيق).",
+      "en": "UNESCO inscription: 2021 (living tradition with no single founding date)."
+    },
+    "dimensionsNote": {
+      "ar": "القائمة التمثيلية للتراث الثقافي غير المادي للبشرية (لا رقم جرد متحفي).",
+      "en": "Representative List of the Intangible Cultural Heritage of Humanity (no museum accession number)."
+    },
+    "provenanceNote": {
+      "ar": "سجل ممارسة غير مادية رسمي — ملف اليونسكو رقم 01578 (مستقل تماماً عن القطع الأثرية).",
+      "en": "Official intangible heritage record — UNESCO file 01578 (distinct from museum artifacts)."
+    },
+    "description": {
+      "ar": "قالب غنائي تقليدي من حلب يعتمد على ألحان ثابتة تُركّب عليها كلمات دينية أو اجتماعية متجددة بحسب المناسبة، وينتقل عبر التعليم غير الرسمي والمعاهد الثقافية والإعلام.",
+      "en": "Traditional Aleppan vocal form pairing fixed melodies with lyrics adapted to religious or social occasions, transmitted informally and through cultural institutions."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-qudoud",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the practice."
+    },
+    "originalPhotoSource": {
+      "ar": "التوثيق البصري والسمعي الأصلي (منفصل عن الرسم): سجل اليونسكو الرسمي للملف 01578.",
+      "en": "Official audiovisual documentation (separate from illustration): UNESCO ICH record 01578."
+    },
+    "referenceIds": [
+      "ref-heritage-unesco-qudoud"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-heritage-07",
+    "accessionCode": "UNESCO ICH 01368",
+    "hallId": "heritage",
+    "recordKind": "intangible",
+    "title": {
+      "ar": "مسرح خيال الظل (كراكوز وعواظ)",
+      "en": "Shadow Play (Karakoz & Eiwaz)"
+    },
+    "category": {
+      "ar": "تراث ثقافي غير مادي — فنون شعبية وأدائية",
+      "en": "Intangible Cultural Heritage — Folk Performing Arts"
+    },
+    "materialNote": {
+      "ar": "دمى جلدية ملوّنة ومحرّكة بعصي، وستار قماشي أبيض مضاء من الخلف.",
+      "en": "Articulated translucent leather puppets manipulated with rods behind a backlit screen."
+    },
+    "functionNote": {
+      "ar": "المخايِلون (فنانو خيال الظل) وصانعو الدمى والجمهور الشعبي في المقاهي والمناسبات.",
+      "en": "Puppeteers, craftspeople, and audiences; social satire, humor, poetry, and community storytelling."
+    },
+    "findspotNote": {
+      "ar": "تتركّز الممارسة الموثقة في دمشق مع انتشار تاريخي أوسع في المشرق.",
+      "en": "Practiced mainly in Damascus within a broader regional shadow-theater history."
+    },
+    "dateNote": {
+      "ar": "تاريخ الإدراج الدولي: 2018 (ممارسة مهددة بالاندثار تتطلب صوناً عاجلاً).",
+      "en": "UNESCO inscription: 2018 (living tradition needing urgent safeguarding)."
+    },
+    "dimensionsNote": {
+      "ar": "قائمة التراث الثقافي غير المادي الذي يحتاج إلى صون عاجل (USL).",
+      "en": "List of Intangible Cultural Heritage in Need of Urgent Safeguarding (USL)."
+    },
+    "provenanceNote": {
+      "ar": "سجل ممارسة غير مادية رسمي — ملف اليونسكو رقم 01368 (دون رقم جرد متحفي).",
+      "en": "Official intangible heritage record — UNESCO file 01368 (no museum accession number)."
+    },
+    "description": {
+      "ar": "فن مسرحي شعبي يجمع بين الشعر والنثر والموسيقى والنقد الاجتماعي الساخر عبر حوار الشخصيتين الشهيرتين «كراكوز» و«عواظ».",
+      "en": "Traditional theater weaving poetry, prose, music, and satire through the witty dialogue between Karakoz and Eiwaz."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-shadow-play",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the practice."
+    },
+    "originalPhotoSource": {
+      "ar": "التوثيق الرسمي (منفصل عن الرسم): سجل اليونسكو للملف 01368.",
+      "en": "Official documentation (separate from illustration): UNESCO ICH record 01368."
+    },
+    "referenceIds": [
+      "ref-heritage-unesco-shadow"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-heritage-08",
+    "accessionCode": "UNESCO ICH 01956",
+    "hallId": "heritage",
+    "recordKind": "intangible",
+    "title": {
+      "ar": "نفخ الزجاج السوري التقليدي",
+      "en": "Traditional Syrian Glassblowing"
+    },
+    "category": {
+      "ar": "تراث ثقافي غير مادي — حرف تقليدية",
+      "en": "Intangible Cultural Heritage — Traditional Crafts"
+    },
+    "materialNote": {
+      "ar": "زجاج مُعاد التدوير يُصهر في أفران طوب يدوية، وأنبوب نفخ معدني، وملاقط تشكيل، وألوان معدنية.",
+      "en": "Recycled waste glass melted in handmade brick ovens, metal blowpipe, tongs, and vivid pigments."
+    },
+    "functionNote": {
+      "ar": "المعلمون الحرفيون وورشات العائلات؛ صناعة المزهريات والفوانيس والأكواب ودعم سبل العيش والهوية المحلية.",
+      "en": "Master glassblowers and family workshops producing lamps, vases, and tableware while anchoring local livelihood."
+    },
+    "findspotNote": {
+      "ar": "تُمارس بصورة رئيسية في دمشق (وكذلك تقاليد معروفة تاريخياً في أرماناز وغيرها).",
+      "en": "Practiced primarily in Damascus, with related historic traditions such as Armanaz."
+    },
+    "dateNote": {
+      "ar": "تاريخ الإدراج الدولي: 2023 (ضمن قائمة الصون العاجل).",
+      "en": "UNESCO inscription: 2023 (Urgent Safeguarding List)."
+    },
+    "dimensionsNote": {
+      "ar": "قائمة التراث الثقافي غير المادي الذي يحتاج إلى صون عاجل (USL).",
+      "en": "List of Intangible Cultural Heritage in Need of Urgent Safeguarding (USL)."
+    },
+    "provenanceNote": {
+      "ar": "سجل ممارسة غير مادية رسمي — ملف اليونسكو رقم 01956 (لا رقم جرد متحفي).",
+      "en": "Official intangible heritage record — UNESCO file 01956 (no museum accession number)."
+    },
+    "description": {
+      "ar": "حرفة تقليدية تعيد إحياء الزجاج المستعمل بتشكيله منفوخاً يدوياً بألوان الأزرق والأخضر والقرمزي، وواجهت تراجعاً حاداً أدى لإدراجها ضمن قائمة الصون العاجل.",
+      "en": "Handmade craft turning recycled glass into vivid vessels; severe decline prompted its inscription for urgent safeguarding in 2023."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-glassblowing",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the practice."
+    },
+    "originalPhotoSource": {
+      "ar": "التوثيق الرسمي (منفصل عن الرسم): سجل اليونسكو للملف 01956.",
+      "en": "Official documentation (separate from illustration): UNESCO ICH record 01956."
+    },
+    "referenceIds": [
+      "ref-heritage-unesco-glass"
+    ],
+    "status": "documented"
+  },
+  {
+    "id": "art-heritage-09",
+    "accessionCode": "UNESCO ICH 02132",
+    "hallId": "heritage",
+    "recordKind": "intangible",
+    "title": {
+      "ar": "حرفة صناعة صابون الغار الحلبي",
+      "en": "Craftsmanship of Aleppo Ghar Soap"
+    },
+    "category": {
+      "ar": "تراث ثقافي غير مادي — حرف تقليدية",
+      "en": "Intangible Cultural Heritage — Traditional Crafts"
+    },
+    "materialNote": {
+      "ar": "زيت زيتون محلي وزيت ثمار الغار وماء وصودا كاوية؛ مصابن حجرية، قدور طبخ، وأختام عائلية.",
+      "en": "Local olive oil, laurel berry oil, traditional masonry masbanas, cauldrons, and family stamps."
+    },
+    "functionNote": {
+      "ar": "العائلات والحرفيون في المصابن الحلبية، وجامعو ثمار الغار في الخريف؛ تكامل بين التراث المادي (المصبنة) وغير المادي (المهارة).",
+      "en": "Aleppan soap-making families, autumn laurel harvesters, and masbana workers bridging built and living heritage."
+    },
+    "findspotNote": {
+      "ar": "مدينة حلب القديمة ومحيطها الزراعي.",
+      "en": "Old City of Aleppo and surrounding olive/laurel areas."
+    },
+    "dateNote": {
+      "ar": "تاريخ الإدراج الدولي: 2024 (ضمن القائمة التمثيلية).",
+      "en": "UNESCO inscription: 2024 (Representative List)."
+    },
+    "dimensionsNote": {
+      "ar": "القائمة التمثيلية للتراث الثقافي غير المادي للبشرية (RL).",
+      "en": "Representative List of the Intangible Cultural Heritage of Humanity (RL)."
+    },
+    "provenanceNote": {
+      "ar": "سجل ممارسة غير مادية رسمي — ملف اليونسكو رقم 02132 (دون رقم جرد متحفي).",
+      "en": "Official intangible heritage record — UNESCO file 02132 (no museum accession number)."
+    },
+    "description": {
+      "ar": "دورة إنتاج سنوية تبدأ بجني ثمار الغار خريفاً، ثم الطبخ شتاءً داخل المصابن والفرد والتقطيع اليدوي والختم والتعتيق لعدة أشهر حتى تجف الألواح طبيعياً.",
+      "en": "Seasonal cycle from autumn laurel berry harvesting to winter cauldron boiling, hand-cutting, stamping, and months-long curing."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-ghar-soap",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the practice."
+    },
+    "originalPhotoSource": {
+      "ar": "التوثيق الرسمي (منفصل عن الرسم): سجل اليونسكو للملف 02132.",
+      "en": "Official documentation (separate from illustration): UNESCO ICH record 02132."
+    },
+    "referenceIds": [
+      "ref-heritage-unesco-soap"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/heritage/art-heritage-09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleppo_soap_01.jpg",
+      "institution": {
+        "ar": "ويكيميديا كومنز (تصوير توثيقي)",
+        "en": "Wikimedia Commons (documentary photograph)"
+      },
+      "authorCredit": {
+        "ar": "Bernard Gagnon",
+        "en": "Bernard Gagnon"
+      },
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": {
+        "ar": "قوالب صابون الغار الحلبي التقليدي المختومة بالحرفية المحلية.",
+        "en": "Traditional stamped blocks of Aleppo laurel (ghar) soap."
+      },
+      "photoKind": "documentary"
+    }
+  },
+  {
+    "id": "art-heritage-10",
+    "accessionCode": "UNESCO ICH 01369",
+    "hallId": "heritage",
+    "recordKind": "intangible",
+    "title": {
+      "ar": "الممارسات والحرف المرتبطة بالوردة الشامية في المراح",
+      "en": "Practices & Craftsmanship Associated with the Damascene Rose in Al-Mrah"
+    },
+    "category": {
+      "ar": "تراث ثقافي غير مادي — معارف زراعية وحرفية",
+      "en": "Intangible Cultural Heritage — Agricultural & Craft Traditions"
+    },
+    "materialNote": {
+      "ar": "أزهار الوردة الشامية، أجهزة تقطير نحاسية تقليدية (الكرخ)، زيوت عطرية، ماء ورد، ومربيات.",
+      "en": "Damascene rose blossoms, traditional copper distillation stills (Alkirkh), essential oil, rose water, and preserves."
+    },
+    "functionNote": {
+      "ar": "المزارعون والعائلات في قرية المراح بريف دمشق؛ ممارسة جماعية تشمل القطف والغناء والاحتفال السنوي.",
+      "en": "Farmers and families of Al-Mrah village; communal knowledge uniting agriculture, distillation, cuisine, and seasonal festivity."
+    },
+    "findspotNote": {
+      "ar": "قرية المراح (منطقة القلمون)، ريف دمشق.",
+      "en": "Al-Mrah village (Qalamun), rural Damascus."
+    },
+    "dateNote": {
+      "ar": "تاريخ الإدراج الدولي: 2019 (ضمن القائمة التمثيلية).",
+      "en": "UNESCO inscription: 2019 (Representative List)."
+    },
+    "dimensionsNote": {
+      "ar": "القائمة التمثيلية للتراث الثقافي غير المادي للبشرية (RL).",
+      "en": "Representative List of the Intangible Cultural Heritage of Humanity (RL)."
+    },
+    "provenanceNote": {
+      "ar": "سجل ممارسة غير مادية رسمي — ملف اليونسكو رقم 01369 (دون رقم جرد متحفي).",
+      "en": "Official intangible heritage record — UNESCO file 01369 (no museum accession number)."
+    },
+    "description": {
+      "ar": "منظومة معارف متوارثة تبدأ بغرس الوردة ورعايتها ثم قطفها يدوياً في أيار وتقطيرها لصناعة ماء الورد والزيوت والحلويات والمستحضرات التقليدية، مع مهرجان سنوي يعزّز الروابط الاجتماعية.",
+      "en": "Living knowledge linking cultivation, May handpicking, copper distillation, culinary uses, and an annual harvest celebration."
+    },
+    "imageKey": null,
+    "illustrationType": "heritage-damascene-rose",
+    "isConceptualImage": true,
+    "imageAttribution": {
+      "ar": "رسم توضيحي تعليمي محلي (SVG)، وليس صورة أصلية للقطعة أو للممارسة.",
+      "en": "Local educational SVG illustration — not an original photograph of the practice."
+    },
+    "originalPhotoSource": {
+      "ar": "التوثيق الرسمي (منفصل عن الرسم): سجل اليونسكو للملف 01369.",
+      "en": "Official documentation (separate from illustration): UNESCO ICH record 01369."
+    },
+    "referenceIds": [
+      "ref-heritage-unesco-rose"
+    ],
+    "status": "documented",
+    "photo": {
+      "localPath": "./assets/heritage/art-heritage-10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamask_Rose.jpg",
+      "institution": {
+        "ar": "ويكيميديا كومنز (تصوير نباتي توثيقي)",
+        "en": "Wikimedia Commons (botanical photograph)"
+      },
+      "authorCredit": {
+        "ar": "Shams948",
+        "en": "Shams948"
+      },
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": {
+        "ar": "نموذج حي لشجيرة الورد الدمشقي (الوردة الشامية / Rosa × damascena).",
+        "en": "Living example of the Damask rose bush (Rosa × damascena)."
+      },
+      "photoKind": "documentary"
+    }
+  }
+]

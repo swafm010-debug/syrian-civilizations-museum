@@ -1,0 +1,1763 @@
+[
+  {
+    "id": "ref-ebla-met",
+    "category": "academic",
+    "title": {
+      "ar": "إيبلا في الألف الثالث قبل الميلاد (Heilbrunn Timeline of Art History)",
+      "en": "Ebla in the Third Millennium B.C. (Heilbrunn Timeline of Art History)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف المتروبوليتان للفنون — قسم فنون الشرق الأدنى القديم، نيويورك",
+      "en": "The Metropolitan Museum of Art — Department of Ancient Near Eastern Art, New York"
+    },
+    "authorNote": {
+      "ar": "مقالة مؤسسية مرجعية ضمن خط تاريخ الفن العالمي (نُشرت في أكتوبر 2002).",
+      "en": "Institutional curatorial essay within the Heilbrunn Timeline of Art History (published October 2002)."
+    },
+    "sourceType": {
+      "ar": "مقالة متحفية محكّمة",
+      "en": "Museum curatorial essay"
+    },
+    "verificationNote": {
+      "ar": "يتناول حفريات تل مرديخ، القصر الملكي G، الأرشيف المسماري، المنحوتات المركبة، والصلات بمصر القديمة والإمبراطورية الأكدية.",
+      "en": "Covers Tell Mardikh excavations, Palace G, cuneiform archives, composite sculpture, and contacts with Old Kingdom Egypt and the Akkadian Empire."
+    },
+    "url": "https://www.metmuseum.org/toah/hd/ebla/hd_ebla.htm",
+    "urlStatusNote": {
+      "ar": "رابط مؤسسي رسمي معروف؛ أعاد الفحص الآلي HTTP 429 (حماية ضد الزيارات الآلية) ويُنصح بفتحه في المتصفح.",
+      "en": "Confirmed canonical institutional URL; automated check returned HTTP 429 (rate-limit protection) — open in a regular browser."
+    },
+    "yearNote": {
+      "ar": "أكتوبر 2002 م",
+      "en": "October 2002"
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-ebla-britannica",
+    "category": "academic",
+    "title": {
+      "ar": "مدخل: إيبلا (مدينة قديمة، سورية)",
+      "en": "Ebla (Ancient City, Syria)"
+    },
+    "authorOrInstitution": {
+      "ar": "الموسوعة البريطانية (Encyclopædia Britannica)",
+      "en": "Encyclopædia Britannica"
+    },
+    "authorNote": {
+      "ar": "موسوعة علمية دولية معتمدة.",
+      "en": "Established international reference encyclopedia."
+    },
+    "sourceType": {
+      "ar": "موسوعة تاريخية",
+      "en": "Historical encyclopedia"
+    },
+    "verificationNote": {
+      "ar": "يوثق الموقع الجغرافي (نحو 53 كم جنوب غرب حلب)، ذروة الازدهار التقريبية (2600–2240 ق.م)، ونظام الحكم الملكي غير الوراثي مع مجلس الشيوخ.",
+      "en": "Documents the location (~53 km southwest of Aleppo), approximate height of power (c. 2600–2240 BCE), and nonhereditary kingship with a council of elders."
+    },
+    "url": "https://www.britannica.com/place/Ebla",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد في الفهارس؛ أعاد الفحص الآلي HTTP 403 (جدار حماية للمتصفحات) ويُفتح بصورة طبيعية عبر المتصفح.",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection) — open in a regular browser."
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-ebla-unesco",
+    "category": "heritage",
+    "title": {
+      "ar": "ملف القائمة التمهيدية للتراث العالمي: إيبلا (تل مرديخ) — المرجع 1293",
+      "en": "World Heritage Tentative List: Ebla (Tell Mardikh) — Ref. 1293"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (UNESCO World Heritage Centre)",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "الجمهورية العربية السورية — أُدرج في 8 يونيو 1999م وفق المعيارين الثقافيين (iii) و(vi).",
+      "en": "Syrian Arab Republic — submitted June 8, 1999 under cultural criteria (iii) and (vi)."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "يوثق الأهمية الحضرية لتل مرديخ غرب الفرات من الألف الثالث حتى النصف الأول من الألف الثاني ق.م (ملاحظة: يرد بدء التنقيب في هذا الملف بعام 1965م بينما توثقه المصادر الأثرية الأخرى بعام 1964م).",
+      "en": "Confirms Tell Mardikh’s urban significance west of the Euphrates from the 3rd to early 2nd millennium BCE (note: this filing mentions 1965 for excavation start, whereas most archaeological sources record 1964)."
+    },
+    "url": "https://whc.unesco.org/en/tentativelists/1293/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (جدار حماية ضد الزيارات الآلية).",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "yearNote": {
+      "ar": "1999 م",
+      "en": "1999"
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-ebla-sapienza",
+    "category": "archaeology",
+    "title": {
+      "ar": "تقارير البعثة الأثرية الإيطالية إلى سورية — حفريات تل مرديخ (إيبلا)",
+      "en": "Italian Archaeological Mission in Syria — Tell Mardikh (Ebla) Excavations"
+    },
+    "authorOrInstitution": {
+      "ar": "جامعة سابينزا في روما — بإدارة باولو ماتييه (Sapienza University of Rome)",
+      "en": "Sapienza University of Rome — led by Paolo Matthiae"
+    },
+    "authorNote": {
+      "ar": "تتولى التنقيب الميداني في تل مرديخ منذ عام 1964م، وتشمل اكتشاف تمثال إيبيت ليم (TM.68.G.61) عام 1968م وأرشيف القصر G عامي 1974–1975م.",
+      "en": "Field mission at Tell Mardikh since 1964, encompassing the 1968 Ibbit-Lim statue (TM.68.G.61) and the 1974–1975 Palace G archives."
+    },
+    "sourceType": {
+      "ar": "تقارير بعثة أثرية جامعية",
+      "en": "University archaeological mission reports"
+    },
+    "verificationNote": {
+      "ar": "سجل ببليوغرافي موثق للمؤسسة ومدير البعثة؛ لم يُدرج رابط فرعي عميق لعدم التثبت من رابط دائم ثابت خلال الفحص المباشر.",
+      "en": "Verified institutional attribution; no deep subpath URL included pending confirmation of a stable permalink."
+    },
+    "yearNote": {
+      "ar": "منذ 1964 م",
+      "en": "Since 1964"
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-ebla-aret13",
+    "category": "archaeology",
+    "title": {
+      "ar": "الأرشيفات الملكية في إيبلا — المجلد الثالث عشر (ARET 13, 05 · TM.75.G.02420 · CDLI P241971)",
+      "en": "Archivi Reali di Ebla, Testi XIII (ARET 13, 05 · TM.75.G.02420 · CDLI P241971)"
+    },
+    "authorOrInstitution": {
+      "ar": "مبادرة المكتبة الرقمية المسمارية (CDLI) وسلسلة ARET",
+      "en": "Cuneiform Digital Library Initiative (CDLI) & ARET Publication Series"
+    },
+    "authorNote": {
+      "ar": "بطاقة النص الرسمية لمعاهدة إيبلا وأبارسال: موقع العثور L 2769، الأبعاد 221.0 × 239.0 × 50.0 مم، اللغة الإبلائية، المتحف الوطني السوري بإدلب.",
+      "en": "Official catalog entry for the Ebla–Abarsal treaty: findspot L 2769, dimensions 221.0 × 239.0 × 50.0 mm, language Eblaite, National Museum of Syria, Idlib."
+    },
+    "sourceType": {
+      "ar": "سجل رقمي مسماري ونشرة محكّمة",
+      "en": "Cuneiform digital catalog & edition"
+    },
+    "verificationNote": {
+      "ar": "تم فحص الرابط المباشر واستجاب بنجاح (HTTP 200 OK). صورة اللوح الأصلية في CDLI محفوظة الحقوق للمديرية العامة للآثار والمتاحف في الجمهورية العربية السورية.",
+      "en": "Direct URL verified live (HTTP 200 OK). Original tablet photograph on CDLI is copyrighted © Directorate-General for Antiquities and Museums, Syrian Arab Republic."
+    },
+    "url": "https://cdli.earth/artifacts/241971",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-ebla-mee4",
+    "category": "academic",
+    "title": {
+      "ar": "المواد الكتابية في إيبلا — المجلد الرابع (MEE 4): القوائم المعجمية ثنائية اللغة",
+      "en": "Materiali Epigrafici di Ebla, Vol. 4 (MEE 4): Bilingual Lexical Lists"
+    },
+    "authorOrInstitution": {
+      "ar": "تحرير جيوفاني بيتيناتو (Giovanni Pettinato) — سلسلة MEE",
+      "en": "Edited by Giovanni Pettinato — Materiali Epigrafici di Ebla (MEE)"
+    },
+    "authorNote": {
+      "ar": "الطبعة العلمية الصادرة عام 1982م التي نشرت القوائم المعجمية السومرية–الإبلائية، ومنها النص TM.75.G.1301 (MEE 4, 73).",
+      "en": "1982 scholarly edition publishing the Sumerian–Eblaite bilingual lexical lists, including school excerpt TM.75.G.1301 (MEE 4, 73)."
+    },
+    "sourceType": {
+      "ar": "نشرة علمية مطبوعة",
+      "en": "Printed academic edition"
+    },
+    "verificationNote": {
+      "ar": "اسم المحرر وسنة النشر والسلسلة ورقم النص TM.75.G.1301 = MEE 4, 73 متحققة؛ لم تُضف أرقام صفحات أو رابط مباشر غير مفحوص.",
+      "en": "Editor, publication year, series, and tablet equivalence TM.75.G.1301 = MEE 4, 73 verified; page numbers and unverified deep URL omitted."
+    },
+    "yearNote": {
+      "ar": "1982 م",
+      "en": "1982"
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-ebla-archi-biga",
+    "category": "academic",
+    "title": {
+      "ar": "دراسة: انتصار على ماري وسقوط إيبلا (A Victory over Mari and the Fall of Ebla)",
+      "en": "A Victory over Mari and the Fall of Ebla"
+    },
+    "authorOrInstitution": {
+      "ar": "ألفونسو آركي وماريا جيوفانا بيغا (Alfonso Archi & Maria Giovanna Biga)",
+      "en": "Alfonso Archi & Maria Giovanna Biga"
+    },
+    "authorNote": {
+      "ar": "دراسة أكاديمية محورية حول الصراع بين إيبلا وماري وإعادة تقييم التسلسل الزمني لسقوط القصر الملكي G مقارنة بحملات الملوك الأكاديين.",
+      "en": "Landmark study analyzing the Ebla–Mari rivalry and re-evaluating Palace G’s destruction chronology relative to Akkadian campaigns."
+    },
+    "sourceType": {
+      "ar": "مقالة بحثية محكّمة (مطبوعة)",
+      "en": "Peer-reviewed journal article (print)"
+    },
+    "verificationNote": {
+      "ar": "موثق لأسماء المؤلفين وموضوع الدراسة؛ تُترك بيانات المجلة والمجلد والصفحات والرابط لحين المطابقة الببليوغرافية الكاملة.",
+      "en": "Authors and core thesis verified; journal volume, exact page range, and DOI/link reserved for full bibliographic matching."
+    },
+    "hallId": "ebla"
+  },
+  {
+    "id": "ref-mari-culture-fr",
+    "category": "archaeology",
+    "title": {
+      "ar": "ماري (تل الحريري): سلسلة المواقع الأثرية الكبرى",
+      "en": "Mari (Tell Hariri): Great Archaeological Sites"
+    },
+    "authorOrInstitution": {
+      "ar": "وزارة الثقافة الفرنسية — بوابة علم الآثار",
+      "en": "French Ministry of Culture — Archaeology Portal"
+    },
+    "authorNote": {
+      "ar": "دليل مؤسسي شامل يغطي تأسيس ماري نحو 2900 ق.م، مراحلها العمرانية الثلاث، القصر الملكي الكبير، وتقنيات عمارة اللبن.",
+      "en": "Institutional synthesis covering Mari’s founding (c. 2900 BCE), three urban phases, the Great Royal Palace, and mud-brick architecture."
+    },
+    "sourceType": {
+      "ar": "بوابة تراثية وحكومية رسمية",
+      "en": "Official cultural heritage portal"
+    },
+    "verificationNote": {
+      "ar": "يوثق موقع تل الحريري على الضفة اليمنى للفرات، مساحة القصر الملكي (نحو 2.5 هكتار و260–300 غرفة)، وأبرز المكتشفات.",
+      "en": "Documents Tell Hariri on the Euphrates’ right bank, the ~2.5 ha palace (~260–300 rooms), and key discoveries."
+    },
+    "url": "https://archeologie.culture.gouv.fr/mari/en",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق (HTTP 200 OK؛ يعتمد على JavaScript عند الفتح في المتصفح).",
+      "en": "Verified direct link (HTTP 200 OK; uses JS redirect in browsers)."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-archibab",
+    "category": "digital",
+    "title": {
+      "ar": "قاعدة بيانات الأرشيفات البابلية القديمة (ARCHIBAB) — أرشيفات ماري الملكية",
+      "en": "ARCHIBAB Digital Database — Old Babylonian & Mari Archives"
+    },
+    "authorOrInstitution": {
+      "ar": "كوليج دو فرانس والـ CNRS — بإشراف دومينيك شاربين (Dominique Charpin)",
+      "en": "Collège de France & CNRS — Directed by Dominique Charpin"
+    },
+    "authorNote": {
+      "ar": "أكبر مشروع رقمي أكاديمي متخصص في الأرشيفات المسمارية البابلية القديمة، ويضم آلاف الوثائق من أرشيف القصر الملكي في ماري (ARM).",
+      "en": "Leading academic database of Old Babylonian cuneiform archives, incorporating thousands of Royal Archives of Mari (ARM) texts."
+    },
+    "sourceType": {
+      "ar": "قاعدة بيانات أكاديمية رقمية",
+      "en": "Academic digital database"
+    },
+    "verificationNote": {
+      "ar": "مرجع رئيس لتوثيق مراسلات زمري ليم والدبلوماسية الإقليمية وهزيمة ماري نحو 1761 ق.م (التسلسل الزمني الأوسط؛ تواريخ تقريبية تختلف وفق نظام التأريخ المعتمد دون الجزم بسنة منفصلة لتدمير القصر).",
+      "en": "Core scholarly source for Zimri-Lim’s diplomacy and Hammurabi’s defeat of Mari c. 1761 BCE (Middle Chronology; approximate dates varying by chronological system without fixing a separate year for the palace’s destruction)."
+    },
+    "url": "https://www.archibab.fr/",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-louvre",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات متحف اللوفر — آثار الشرق الأدنى (قطع ماري: AO 17551، AO 19826)",
+      "en": "Musée du Louvre Catalog — Near Eastern Antiquities (Mari: AO 17551, AO 19826)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف اللوفر (Musée du Louvre)، باريس",
+      "en": "Musée du Louvre, Paris"
+    },
+    "authorNote": {
+      "ar": "يوثق تمثال المشرف إبيخ-إيل (AO 17551) واللوحة الجدارية المرسومة لتنصيب زمري ليم من باحة 106 بالقصر الملكي (AO 19826، أبعاد 175 × 250 سم).",
+      "en": "Official museum records for the Statue of Ebih-Il (AO 17551) and the painted Investiture of Zimri-Lim wall mural from Court 106 (AO 19826, 175 × 250 cm)."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "بوابة اللوفر الرئيسية تعمل مباشرةً (HTTP 200 OK)؛ وعند تفعيل حماية المعدل الآلية (HTTP 429) على صفحات collections.louvre.fr فذلك إجراء حماية تقني ولا يعني أن الروابط غير صالحة.",
+      "en": "Main Louvre portal live (HTTP 200 OK). Any HTTP 429 rate-limit response on automated collections.louvre.fr queries reflects bot/traffic protection and does not mean the URL is invalid."
+    },
+    "url": "https://www.louvre.fr/en",
+    "urlStatusNote": {
+      "ar": "رابط البوابة الرئيسية يعمل (HTTP 200 OK)؛ واستجابة HTTP 429 على الاستعلامات الآلية لـ collections.louvre.fr لا تعد دليلاً على عطل الرابط.",
+      "en": "Main portal live (HTTP 200 OK); HTTP 429 on automated collections.louvre.fr checks is rate limiting, not a broken link."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-unesco",
+    "category": "heritage",
+    "title": {
+      "ar": "ملف القائمة التمهيدية للتراث العالمي: ماري (تل الحريري) — المرجع 1294",
+      "en": "World Heritage Tentative List: Mari (Tell Hariri) — Ref. 1294"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (UNESCO World Heritage Centre)",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "الجمهورية العربية السورية — أُدرج في 8 يونيو 1999م وفق المعيارين الثقافيين (iii) و(vi).",
+      "en": "Syrian Arab Republic — submitted June 8, 1999 under cultural criteria (iii) and (vi)."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "يوثق الموقع على بعد نحو 10 كم شمال غرب البوكمال وأهمية ماري كدولة-مدينة ملكية محورية منذ الألف الثالث ق.م.",
+      "en": "Confirms Tell Hariri (~10 km NW of Abu Kamal) and Mari’s exceptional significance since the 3rd millennium BCE."
+    },
+    "url": "https://whc.unesco.org/en/tentativelists/1294/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 بسبب جدار الحماية ضد البوتات، ولا يُعد ذلك دليلاً على أن الرابط غير صحيح — يُفتح عبر المتصفح العادي.",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 due to bot protection, which is not evidence of an invalid link — open in a regular browser."
+    },
+    "yearNote": {
+      "ar": "1999 م",
+      "en": "1999"
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-britannica",
+    "category": "academic",
+    "title": {
+      "ar": "مدخل: ماري (مدينة قديمة، سورية)",
+      "en": "Mari (Ancient City, Syria)"
+    },
+    "authorOrInstitution": {
+      "ar": "الموسوعة البريطانية (Encyclopædia Britannica)",
+      "en": "Encyclopædia Britannica"
+    },
+    "authorNote": {
+      "ar": "مرجع موسوعي دولي يوثق تاريخ ماري وعلاقتها بحمورابي وأرشيف الألواح الطينية.",
+      "en": "International encyclopedia entry documenting Mari’s history, royal archives, and conflict with Hammurabi."
+    },
+    "sourceType": {
+      "ar": "موسوعة تاريخية",
+      "en": "Historical encyclopedia"
+    },
+    "verificationNote": {
+      "ar": "يدعم الخط الزمني العام والعلاقات الإقليمية مع بابل وبلاد الشام.",
+      "en": "Supports general chronology and regional ties with Babylon and the Levant."
+    },
+    "url": "https://www.britannica.com/place/Mari-ancient-city-Syria",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 بسبب الحماية ضد الزيارات الآلية، ولا يُعد ذلك دليلاً على أن الرابط غير صحيح — يُفتح عبر المتصفح العادي.",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 due to bot protection, which is not evidence of an invalid link — open in a regular browser."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-met",
+    "category": "academic",
+    "title": {
+      "ar": "ماري (تل الحريري) — خط تاريخ الفن (Heilbrunn Timeline of Art History)",
+      "en": "Mari (Tell Hariri) — Heilbrunn Timeline of Art History"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف المتروبوليتان للفنون — قسم فنون الشرق الأدنى القديم",
+      "en": "The Metropolitan Museum of Art — Department of Ancient Near Eastern Art"
+    },
+    "authorNote": {
+      "ar": "مرجع متحفي حول الفنون النذرية والعمارة الطينية ومكانة ماري بين الرافدين وسورية.",
+      "en": "Curatorial reference covering votive sculpture, earthen architecture, and Mari’s bridge role between Mesopotamia and Syria."
+    },
+    "sourceType": {
+      "ar": "مقالة متحفية محكّمة",
+      "en": "Museum curatorial essay"
+    },
+    "verificationNote": {
+      "ar": "يوثق السياق الفني والتجاري عبر الألفين الثالث والثاني ق.م.",
+      "en": "Supports artistic and commercial context across the 3rd and 2nd millennia BCE."
+    },
+    "url": "https://www.metmuseum.org/toah/hd/mari/hd_mari.htm",
+    "urlStatusNote": {
+      "ar": "رابط مؤسسي مؤكد؛ أعاد الفحص الآلي HTTP 429 (تقييد مؤقت للطلبات الآلية)، ولا يُعد ذلك دليلاً على أن الرابط غير صحيح — يُفتح عبر المتصفح العادي.",
+      "en": "Canonical institutional URL; automated check returned HTTP 429 (rate-limit protection), which is not evidence of an invalid link — open in a regular browser."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-syria-museums",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات المتحفين الوطنيين بحلب ودمشق — مقتنيات ماري (M 10406، M 1100، S 2071)",
+      "en": "National Museums of Aleppo & Damascus — Mari Holdings (M 10406, M 1100, S 2071)"
+    },
+    "authorOrInstitution": {
+      "ar": "المديرية العامة للآثار والمتاحف — سورية",
+      "en": "Directorate-General for Antiquities and Museums — Syria"
+    },
+    "authorNote": {
+      "ar": "يوثق تمثال الملك إيشقي ماري (حلب M 10406)، وتمثال الربة ذات الإناء المتدفق (حلب M 1100؛ مع التمييز عن رقم اللوح الزجاجي الأرشيفي 1659)، وتمثال المغني أور نانشي (دمشق S 2071؛ مع فصل رقمَي التنقيب M. 2416 / M. 2365 عن رقم الجرد المتحفي).",
+      "en": "Custodian documentation for King Ishqi-Mari (Aleppo M 10406), Goddess with Flowing Vase (Aleppo M 1100; distinguished from archival glass-plate number 1659), and Seated Statue of the Singer Ur-Nanshe (Damascus S 2071; excavation numbers M. 2416 / M. 2365 kept separate)."
+    },
+    "sourceType": {
+      "ar": "توثيق متحفي مؤسسي",
+      "en": "Institutional museum documentation"
+    },
+    "verificationNote": {
+      "ar": "لم يُدرج رابط فرعي مباشر لعدم توفر رابط دائم متحقق خلال الفحص؛ تتطلب بطاقات الجرد المحلية مطابقة مباشرة مع الفهارس المتحفية الرسمية عند إتاحتها رقمياً.",
+      "en": "No deep URL added pending verified permalinks; local museum inventory numbers should be cross-checked directly with official museum registries when digitized."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-mari-publications",
+    "category": "academic",
+    "title": {
+      "ar": "تقارير حفريات ماري وسلسلة الأرشيفات الملكية (MAM · ARM)",
+      "en": "Mission Archéologique de Mari (MAM) & Archives Royales de Mari (ARM)"
+    },
+    "authorOrInstitution": {
+      "ar": "أندريه بارو (André Parrot) وجان-كلود مارغورون (Jean-Claude Margueron)",
+      "en": "André Parrot & Jean-Claude Margueron"
+    },
+    "authorNote": {
+      "ar": "المنشورات الأثرية التأسيسية للحملات التي بدأت عام 1933م بقيادة بارو ثم تواصلت بإدارة مارغورون (1979–2004م).",
+      "en": "Foundational excavation series launched following the 1933 discovery under Parrot and continued under Margueron (1979–2004)."
+    },
+    "sourceType": {
+      "ar": "تقارير تنقيب وسلاسل علمية مطبوعة",
+      "en": "Printed excavation monographs & archive series"
+    },
+    "verificationNote": {
+      "ar": "يستند إليه تقسيم المدن الثلاث (Ville I–III) ووصف القصر الملكي ومعابد عشتار ونيني-زازا؛ دون اختلاق أرقام صفحات غير مفحوصة.",
+      "en": "Supports the three-city phasing (Ville I–III), palace layout, and temple records; unverified page numbers omitted."
+    },
+    "hallId": "mari"
+  },
+  {
+    "id": "ref-ugarit-mission",
+    "category": "archaeology",
+    "title": {
+      "ar": "موقع البعثة الأثرية السورية–الفرنسية في رأس شمرا – أوغاريت",
+      "en": "Syrian–French Archaeological Mission of Ras Shamra–Ugarit"
+    },
+    "authorOrInstitution": {
+      "ar": "البعثة الأثرية السورية–الفرنسية — المديرية العامة للآثار والمتاحف والـ CNRS",
+      "en": "Syrian–French Archaeological Mission — DGAM & CNRS"
+    },
+    "authorNote": {
+      "ar": "المرجع الميداني الرسمي لأعمال التنقيب التي بدأت عام 1929م بقيادة كلود شيفر وتحوّلت إلى بعثة سورية–فرنسية مشتركة عام 1999م.",
+      "en": "Official field mission portal documenting excavations begun in 1929 under Claude Schaeffer and reorganized as a joint Syrian–French mission in 1999."
+    },
+    "sourceType": {
+      "ar": "بوابة بعثة أثرية رسمية",
+      "en": "Official archaeological mission portal"
+    },
+    "verificationNote": {
+      "ar": "يوثق طبوغرافية تل رأس شمرا وميناء مينة البيضاء (ماحادو قديماً)، تاريخ الحملات الميدانية، وأبرز المكتشفات.",
+      "en": "Documents Ras Shamra, the port of Minet el-Beida (ancient Mahadu), excavation campaign history, and key discoveries."
+    },
+    "url": "https://www.mission-ougarit.fr/",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "yearNote": {
+      "ar": "منذ 1929 م / مشتركة منذ 1999 م",
+      "en": "Since 1929 / joint since 1999"
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-culture-fr",
+    "category": "archaeology",
+    "title": {
+      "ar": "رأس شمرا – أوغاريت: سلسلة المواقع الأثرية الكبرى",
+      "en": "Ras Shamra – Ugarit: Great Archaeological Sites"
+    },
+    "authorOrInstitution": {
+      "ar": "وزارة الثقافة الفرنسية — بوابة علم الآثار",
+      "en": "French Ministry of Culture — Archaeology Portal"
+    },
+    "authorNote": {
+      "ar": "دليل مؤسسي شامل عن تاريخ المدينة منذ العصر الحجري الحديث، تخطيطها الحضري، واللقى الأثرية والمحفوظات.",
+      "en": "Institutional synthesis covering Neolithic roots through Late Bronze Age urbanism, architecture, and archives."
+    },
+    "sourceType": {
+      "ar": "بوابة تراثية وحكومية رسمية",
+      "en": "Official cultural heritage portal"
+    },
+    "verificationNote": {
+      "ar": "يوثق موقع رأس شمرا على بعد نحو 10 كم شمال اللاذقية، ومرفأ مينة البيضاء، وتقاليد الكتابة والفنون والحرف.",
+      "en": "Documents Ras Shamra (~10 km north of Latakia), Minet el-Beida harbor, writing traditions, and crafts."
+    },
+    "url": "https://archeologie.culture.gouv.fr/ras-shamra-ougarit/en",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق (HTTP 200 OK؛ يعتمد على JavaScript عند الفتح في المتصفح).",
+      "en": "Verified direct link (HTTP 200 OK; uses JS redirect in browsers)."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-unicode",
+    "category": "digital",
+    "title": {
+      "ar": "مخطط معيار Unicode الرسمي لكتلة الخط الأوغاريتي (U+10380–U+1039F)",
+      "en": "Official Unicode Code Chart: Ugaritic Block (U+10380–U+1039F)"
+    },
+    "authorOrInstitution": {
+      "ar": "اتحاد يونيكود العالمي (The Unicode Consortium)",
+      "en": "The Unicode Consortium"
+    },
+    "authorNote": {
+      "ar": "المرجع المعياري العالمي لتشفير الحروف الأوغاريتية الثلاثين وفاصل الكلمات (U+1039F).",
+      "en": "International encoding standard defining the 30 Ugaritic alphabetic characters and the word divider (U+1039F)."
+    },
+    "sourceType": {
+      "ar": "معيار تقني عالمي (PDF رسمي)",
+      "en": "International standard chart (PDF)"
+    },
+    "verificationNote": {
+      "ar": "يُستند إليه مباشرةً في مستكشف الأبجدية الأوغاريتية لعرض الأسماء الرسمية والرموز وترتيبها المعياري.",
+      "en": "Used directly by the interactive Ugaritic Alphabet Explorer for official character names, glyphs, and code points."
+    },
+    "url": "https://www.unicode.org/charts/PDF/U10380.pdf",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-unesco",
+    "category": "heritage",
+    "title": {
+      "ar": "ملف القائمة التمهيدية للتراث العالمي: أوغاريت (تل شمرا) — المرجع 1292",
+      "en": "World Heritage Tentative List: Ugarit (Tell Shamra) — Ref. 1292"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (UNESCO World Heritage Centre)",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "الجمهورية العربية السورية — أُدرج في 8 يونيو 1999م وفق المعيارين الثقافيين (iii) و(vi).",
+      "en": "Syrian Arab Republic — submitted June 8, 1999 under cultural criteria (iii) and (vi)."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "يوثق القيمة العالمية الاستثنائية لأوغاريت بوصفها مرفأً وحاضرةً ومصدراً لأقدم النصوص الأبجدية الأدبية.",
+      "en": "Confirms Ugarit’s outstanding universal value as a coastal capital and source of the earliest alphabetic literary texts."
+    },
+    "url": "https://whc.unesco.org/en/tentativelists/1292/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد الزيارات الآلية).",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "yearNote": {
+      "ar": "1999 م",
+      "en": "1999"
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-britannica",
+    "category": "academic",
+    "title": {
+      "ar": "مدخل: أوغاريت (مدينة قديمة، سورية)",
+      "en": "Ugarit (Ancient City, Syria)"
+    },
+    "authorOrInstitution": {
+      "ar": "الموسوعة البريطانية (Encyclopædia Britannica)",
+      "en": "Encyclopædia Britannica"
+    },
+    "authorNote": {
+      "ar": "موسوعة علمية دولية معتمدة توثق ذروة المدينة بين نحو 1450–1200 ق.م وعلاقاتها بمصر والحثيين.",
+      "en": "Established international encyclopedia documenting Ugarit’s Late Bronze Age peak (c. 1450–1200 BCE) and Egyptian/Hittite ties."
+    },
+    "sourceType": {
+      "ar": "موسوعة تاريخية",
+      "en": "Historical encyclopedia"
+    },
+    "verificationNote": {
+      "ar": "يدعم السياق السياسي والتجاري وانهيار المدينة في أوائل القرن الثاني عشر ق.م.",
+      "en": "Supports political context, maritime diplomacy, and early 12th-century BCE destruction overview."
+    },
+    "url": "https://www.britannica.com/place/Ugarit",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (جدار حماية ضد الزيارات الآلية).",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-met",
+    "category": "academic",
+    "title": {
+      "ar": "أوغاريت (رأس شمرا الحديثة) — خط تاريخ الفن (Heilbrunn Timeline)",
+      "en": "Ugarit (Modern Ras Shamra) — Heilbrunn Timeline of Art History"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف المتروبوليتان للفنون — قسم فنون الشرق الأدنى القديم",
+      "en": "The Metropolitan Museum of Art — Department of Ancient Near Eastern Art"
+    },
+    "authorNote": {
+      "ar": "مرجع متحفي يتناول شبكات التجارة المتوسطية مع مصر وميسينا وكريت والحثيين والميتانيين وبلاد الرافدين.",
+      "en": "Curatorial reference covering trade crossroads linking Egypt, Mycenae, Crete, Hatti, Mitanni, and Mesopotamia."
+    },
+    "sourceType": {
+      "ar": "مقالة متحفية محكّمة",
+      "en": "Museum curatorial essay"
+    },
+    "verificationNote": {
+      "ar": "مرتبط بالسياق الإقليمي والحضاري وتواريخ الاستيطان منذ العصر الحجري الحديث حتى نهاية العصر البرونزي المتأخر.",
+      "en": "Documents settlement continuity from the Neolithic through the Late Bronze Age collapse."
+    },
+    "url": "https://www.metmuseum.org/toah/hd/ugar/hd_ugar.htm",
+    "urlStatusNote": {
+      "ar": "رابط مؤسسي معروف؛ أعاد الفحص الآلي HTTP 429 (حماية ضد الطلبات الآلية) ويُنصح بفتحه في المتصفح.",
+      "en": "Canonical institutional URL; automated check returned HTTP 429 (rate-limit protection) — open in a regular browser."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-louvre",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات متحف اللوفر — قسم آثار الشرق الأدنى (قطع أوغاريت: AO 15775، AO 17208، AO 11601، AO 16641+16642)",
+      "en": "Musée du Louvre Catalog — Department of Near Eastern Antiquities (AO 15775, AO 17208, AO 11601, AO 16641+16642)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف اللوفر (Musée du Louvre)، باريس",
+      "en": "Musée du Louvre, Paris"
+    },
+    "authorNote": {
+      "ar": "يوثق أرقام الجرد والأبعاد والمواد وسياق العثور لكل من مسلة بعل والطبق الذهبي وغطاء الحق العاجي ولوح دورة بعل.",
+      "en": "Official museum custodian records for the Baal Stele, Gold Hunting Bowl, Ivory Pyxis Lid, and Baal Cycle tablet."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "بوابة متحف اللوفر الرئيسية متاحة مباشرةً (HTTP 200 OK)، بينما أعادت استعلامات collections.louvre.fr الآلية رمز HTTP 429.",
+      "en": "Main Louvre portal verified live (HTTP 200 OK); automated requests to collections.louvre.fr returned HTTP 429."
+    },
+    "url": "https://www.louvre.fr/en",
+    "urlStatusNote": {
+      "ar": "رابط البوابة الرئيسية يعمل (HTTP 200 OK)؛ الروابط الفردية العميقة لـ collections.louvre.fr تخضع لحماية HTTP 429.",
+      "en": "Main portal live (HTTP 200 OK); individual collections.louvre.fr lookups are rate-limited (HTTP 429)."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-ktu",
+    "category": "academic",
+    "title": {
+      "ar": "النصوص الأبجدية المسمارية من أوغاريت (KTU / CAT: Die keilalphabetischen Texte aus Ugarit)",
+      "en": "The Cuneiform Alphabetic Texts from Ugarit (KTU / CAT)"
+    },
+    "authorOrInstitution": {
+      "ar": "مانفريد ديتريش، أوسفالد لوريتس، خواكين سانمارتين (Dietrich, Loretz & Sanmartín)",
+      "en": "Manfred Dietrich, Oswald Loretz & Joaquín Sanmartín"
+    },
+    "authorNote": {
+      "ar": "المرجع الأكاديمي القياسي لترقيم النصوص الأوغاريتية، بما يشمل دورة بعل (KTU 1.1–1.6) والأبجدية (KTU 5.6 · RS 12.063).",
+      "en": "Standard scholarly corpus numbering Ugaritic alphabetic tablets, including the Baal Cycle (KTU 1.1–1.6) and abecedary KTU 5.6 (RS 12.063)."
+    },
+    "sourceType": {
+      "ar": "مدونة علمية مطبوعة",
+      "en": "Printed epigraphic corpus"
+    },
+    "verificationNote": {
+      "ar": "مرجع مطبوع معتمد لتصنيف النصوص؛ لم تُضف أرقام صفحات أو رابط غير مفحوص التزاماً بالدقة الببليوغرافية.",
+      "en": "Verified print standard for text numbering; page numbers and unverified URLs omitted."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-dictionary",
+    "category": "academic",
+    "title": {
+      "ar": "معجم اللغة الأوغاريتية في التقليد الأبجدي (A Dictionary of the Ugaritic Language in the Alphabetic Tradition)",
+      "en": "A Dictionary of the Ugaritic Language in the Alphabetic Tradition"
+    },
+    "authorOrInstitution": {
+      "ar": "غريغوريو ديل أولمو ليتي وخواكين سانمارتين (del Olmo Lete & Sanmartín)",
+      "en": "Gregorio del Olmo Lete & Joaquín Sanmartín"
+    },
+    "authorNote": {
+      "ar": "المرجع المعجمي المتخصص المعتمد في الأمثلة اللغوية المعروضة داخل مستكشف الأبجدية (mlk، bʿl، bt، ʾil).",
+      "en": "Standard specialist lexicon supporting the four word examples in the interactive alphabet explorer (mlk, bʿl, bt, ʾil)."
+    },
+    "sourceType": {
+      "ar": "معجم لغوي أكاديمي مطبوع",
+      "en": "Printed specialist dictionary"
+    },
+    "verificationNote": {
+      "ar": "يُستند إليه في النقل الصوتي والمعاني الدلالية دون اختلاق نطق صوتي تخميني للغة منقرضة.",
+      "en": "Supports scholarly transliterations and lexical glosses without inventing phonetic pronunciations."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-ugarit-damascus-hymn",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات المتحف الوطني بدمشق — لوح الأبجدية (RS 12.063) والترنيمة الحورية لنيكال (h.6 · جرد دمشق 3916)",
+      "en": "National Museum of Damascus Records — Abecedary RS 12.063 & Hurrian Hymn h.6 (Damascus 3916)"
+    },
+    "authorOrInstitution": {
+      "ar": "المديرية العامة للآثار والمتاحف — المتحف الوطني بدمشق",
+      "en": "Directorate-General for Antiquities and Museums — National Museum of Damascus"
+    },
+    "authorNote": {
+      "ar": "يوثق محفوظات أوغاريت في دمشق، ولا سيما لوح الأبجدية RS 12.063 والترنيمة الحورية RS 15.30+15.49+17.387.",
+      "en": "Documents major Ugarit holdings in Damascus, notably abecedary RS 12.063 and Hurrian Hymn RS 15.30+15.49+17.387."
+    },
+    "sourceType": {
+      "ar": "توثيق متحفي مؤسسي",
+      "en": "Institutional museum documentation"
+    },
+    "verificationNote": {
+      "ar": "لم يُدرج رابط فرعي مباشر لعدم توفر رابط دائم متحقق خلال الفحص؛ تتطلب الأبعاد التفصيلية لـ RS 12.063 مطابقة البطاقة المتحفية الأصلية نظراً لتفاوت بسيط بين المصادر.",
+      "en": "No direct deep link added pending a verified permanent URL; slight secondary-source variation exists for RS 12.063 dimensions."
+    },
+    "hallId": "ugarit"
+  },
+  {
+    "id": "ref-03",
+    "category": "archaeology",
+    "title": {
+      "ar": "ملف العمارة الكلاسيكية والتخطيط الحضري — تدمر والعهدين الروماني والبيزنطي",
+      "en": "Classical Architecture & Urbanism — Palmyra, Roman & Byzantine Syria"
+    },
+    "authorOrInstitution": {
+      "ar": "قيد التوثيق الأكاديمي (المرحلة القادمة)",
+      "en": "Pending academic documentation"
+    },
+    "authorNote": {
+      "ar": "قسم الإدخال المرجعي — قيد التوثيق",
+      "en": "Bibliographic slot — awaiting verified entries"
+    },
+    "sourceType": {
+      "ar": "أطالس معمارية ومراجع تاريخية",
+      "en": "Architectural atlases & historical monographs"
+    },
+    "verificationNote": {
+      "ar": "قالب جاهز لاستقبال أسماء المؤلفين ودور النشر وأرقام الطبعات الموثقة.",
+      "en": "Template ready for verified authors, publishers, and editions."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-unesco",
+    "category": "heritage",
+    "title": {
+      "ar": "قائمة التراث العالمي لليونسكو: موقع تدمر الأثري — المرجع 23",
+      "en": "UNESCO World Heritage List: Site of Palmyra — Ref. 23"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (UNESCO World Heritage Centre)",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "الجمهورية العربية السورية — أُدرجت تدمر على قائمة التراث العالمي عام 1980 م وفق المعايير الثقافية (i)، (ii)، (iv)، وهي مدرجة على قائمة التراث المعرض للخطر منذ عام 2013 م.",
+      "en": "Syrian Arab Republic — inscribed in 1980 under cultural criteria (i), (ii), and (iv), and placed on the List of World Heritage in Danger in 2013."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "يوثق القيمة العالمية الاستثنائية لواحة تدمر وعمارتها التي تمزج بين التقاليد اليونانية–الرومانية والمحلية والتأثيرات الفارسية، كما يوثق الأضرار الحديثة التي طالت معالمها.",
+      "en": "Confirms Palmyra’s outstanding universal value fusing Graeco-Roman techniques with local traditions and Persian influences, and records modern conflict damage."
+    },
+    "url": "https://whc.unesco.org/en/list/23/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد الزيارات الآلية)، ولا يُعد ذلك دليلاً على عطل الرابط — يُفتح بصورة طبيعية عبر المتصفح.",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection), which does not mean the link is invalid — open in a regular browser."
+    },
+    "yearNote": {
+      "ar": "1980 م",
+      "en": "1980"
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-culture-fr",
+    "category": "archaeology",
+    "title": {
+      "ar": "تدمر: سلسلة المواقع الأثرية الكبرى",
+      "en": "Palmyra: Great Archaeological Sites"
+    },
+    "authorOrInstitution": {
+      "ar": "وزارة الثقافة الفرنسية — بوابة علم الآثار",
+      "en": "French Ministry of Culture — Archaeology Portal"
+    },
+    "authorNote": {
+      "ar": "مرجع مؤسسي شامل يغطي طبوغرافية الواحة، تخطيط الشارع المعمد، معبد بل، المدافن البرجية، الفن الجنائزي، والنقوش التدمرية.",
+      "en": "Comprehensive institutional synthesis covering oasis topography, urban planning, the Temple of Bel, tower tombs, funerary sculpture, and epigraphy."
+    },
+    "sourceType": {
+      "ar": "بوابة تراثية وحكومية رسمية",
+      "en": "Official cultural heritage portal"
+    },
+    "verificationNote": {
+      "ar": "جرى التحقق المباشر من الرابط (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "url": "https://archeologie.culture.gouv.fr/palmyre/en",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-louvre",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات متحف اللوفر — آثار الشرق الأدنى (قطع تدمر: AO 2196، AO 19801)",
+      "en": "Musée du Louvre Catalog — Near Eastern Antiquities (Palmyra: AO 2196, AO 19801)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف اللوفر (Musée du Louvre)، باريس",
+      "en": "Musée du Louvre, Paris"
+    },
+    "authorNote": {
+      "ar": "يوثق التمثال النصفي الجنائزي لأُمَيّات (AO 2196، أبعاد 53 × 43 × 21 سم) ونقش الثالوث الإلهي بعل شمين وعجليبول وملكبل (AO 19801، أبعاد 60 × 72 × 7 سم).",
+      "en": "Official museum records for the funerary bust of Ummayat (AO 2196, 53 × 43 × 21 cm) and the Divine Triad relief (AO 19801, 60 × 72 × 7 cm)."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "بوابة اللوفر الرئيسية تعمل مباشرةً (HTTP 200 OK)؛ تقييد الطلبات الآلية على صفحات collections.louvre.fr (HTTP 429) إجراء حماية تقني فقط.",
+      "en": "Main Louvre portal live (HTTP 200 OK); automated rate-limiting (HTTP 429) on collections.louvre.fr reflects traffic protection only."
+    },
+    "url": "https://www.louvre.fr/en",
+    "urlStatusNote": {
+      "ar": "رابط البوابة الرئيسية يعمل (HTTP 200 OK).",
+      "en": "Main portal live (HTTP 200 OK)."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-met",
+    "category": "academic",
+    "title": {
+      "ar": "تدمر — خط تاريخ الفن (Heilbrunn Timeline of Art History) والنصب الجنائزي 02.29.1",
+      "en": "Palmyra — Heilbrunn Timeline of Art History & Funerary Relief 02.29.1"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف المتروبوليتان للفنون — نيويورك",
+      "en": "The Metropolitan Museum of Art — New York"
+    },
+    "authorNote": {
+      "ar": "يوثق السياق الفني والتجاري لتدمر والنصب الجنائزي لزبدي بول وعائلته (رقم الجرد: 02.29.1، أبعاد 51.4 × 64.6 × 17.5 سم).",
+      "en": "Documents Palmyra’s artistic and caravan context alongside the funerary relief of Zabdibol and his family (02.29.1, 51.4 × 64.6 × 17.5 cm)."
+    },
+    "sourceType": {
+      "ar": "مقالة وسجل متحفي محكّم",
+      "en": "Museum curatorial essay & catalog"
+    },
+    "verificationNote": {
+      "ar": "رابط مؤسسي رسمي معروف؛ أعاد الفحص الآلي HTTP 429 (تقييد معدل الطلبات)، وليس دليلاً على عطل الرابط.",
+      "en": "Confirmed canonical institutional URL; automated check returned HTTP 429 (rate limiting), not a broken link."
+    },
+    "url": "https://www.metmuseum.org/toah/hd/palm/hd_palm.htm",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 429 (حماية ضد الزيارات الآلية) ويُفتح عبر المتصفح.",
+      "en": "Canonical URL; automated check returned HTTP 429 (rate limit) — open in a regular browser."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-bm",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات المتحف البريطاني — عملة أنتونيانيانوس للملكة زنوبيا (BM 1974,1001.3)",
+      "en": "British Museum Collection — Antoninianus Coin of Queen Zenobia (BM 1974,1001.3)"
+    },
+    "authorOrInstitution": {
+      "ar": "المتحف البريطاني (The British Museum)، لندن",
+      "en": "The British Museum, London"
+    },
+    "authorNote": {
+      "ar": "عملة نادرة سُكّت في أنطاكية نحو 272 م (الوزن 3.37 غ، القطر 20 مم) تحمل صورة نمطية لزنوبيا على الوجه وشكل جونو ريجينا على الظهر.",
+      "en": "Rare Antioch-mint billon/silver antoninianus (c. 272 CE, 3.37 g, 20 mm) bearing a stylized bust of Zenobia and Juno Regina reverse."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "بوابة المجموعات الرسمية للمتحف البريطاني؛ أعاد الفحص الآلي HTTP 403 بسبب جدار الحماية، ويُفتح الرابط طبيعياً عبر المتصفح.",
+      "en": "Official British Museum collections portal; automated check returned HTTP 403 (bot protection) — opens normally in a browser."
+    },
+    "url": "https://www.britishmuseum.org/collection",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-tariff",
+    "category": "archaeology",
+    "title": {
+      "ar": "مسلة التعريفة الضريبية لتدمر (PAT 0259 · CIS II 3913) — متحف الإرميتاج الحكومي",
+      "en": "Tax Tariff of Palmyra (PAT 0259 · CIS II 3913) — State Hermitage Museum"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف الإرميتاج الحكومي، سانت بطرسبرغ",
+      "en": "State Hermitage Museum, Saint Petersburg"
+    },
+    "authorNote": {
+      "ar": "أطول نقش آرامي حجري معروف، صدر ثنائي اللغة (آرامية تدمرية ويونانية) عام 137 م، اكتُشف عام 1881 م ونُقل بعد نشره إلى أربعة أقسام عام 1901 م.",
+      "en": "Longest known West Semitic stone inscription, enacted in 137 CE in Palmyrene Aramaic and Greek, discovered in 1881 and transported in four sawn sections in 1901."
+    },
+    "sourceType": {
+      "ar": "وثيقة أثرية ومتحف دولي",
+      "en": "Epigraphic monument & museum collection"
+    },
+    "verificationNote": {
+      "ar": "تعذر وصول الفحص الآلي من بيئة العمل إلى موقع الإرميتاج (انقطاع/حجب استجابة 000ERR)، لذا يُعرض الرابط بوصفه البوابة الرسمية دون ادعاء استجابة 200 OK.",
+      "en": "Automated probe from this environment could not reach the Hermitage server (000ERR timeout/block); listed honestly as the official portal without claiming HTTP 200 OK."
+    },
+    "url": "https://www.hermitagemuseum.org/",
+    "urlStatusNote": {
+      "ar": "بوابة مؤسسية رسمية؛ أعاد الفحص الآلي خطأ اتصال (000ERR) بسبب حجب أو مهلة في البيئة المعزولة.",
+      "en": "Official portal; automated check returned connection error (000ERR) due to timeout/blocking in the isolated environment."
+    },
+    "yearNote": {
+      "ar": "137 م / اكتشاف 1881 م",
+      "en": "137 CE / found 1881"
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-britannica",
+    "category": "academic",
+    "title": {
+      "ar": "مدخل: تدمر (مدينة قديمة، سورية)",
+      "en": "Palmyra (Ancient City, Syria)"
+    },
+    "authorOrInstitution": {
+      "ar": "الموسوعة البريطانية (Encyclopædia Britannica)",
+      "en": "Encyclopædia Britannica"
+    },
+    "authorNote": {
+      "ar": "مرجع موسوعي دولي يغطي نشأة تدمر، علاقتها بروما، أذينة، زنوبيا، حملة أوريليان عامي 272–273 م، وما بعد القرن الثالث.",
+      "en": "International encyclopedia entry covering Palmyra’s rise, Roman ties, Odaenathus, Zenobia, Aurelian’s 272–273 CE campaigns, and post-273 continuity."
+    },
+    "sourceType": {
+      "ar": "موسوعة تاريخية",
+      "en": "Historical encyclopedia"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 بسبب جدار الحماية للمتصفحات.",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "url": "https://www.britannica.com/place/Palmyra-Syria",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (جدار حماية ضد الزيارات الآلية).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-unicode",
+    "category": "digital",
+    "title": {
+      "ar": "مخطط معيار Unicode الرسمي لكتلة الخط التدمري (U+10860–U+1087F)",
+      "en": "Official Unicode Code Chart: Palmyrene Block (U+10860–U+1087F)"
+    },
+    "authorOrInstitution": {
+      "ar": "اتحاد يونيكود العالمي (The Unicode Consortium)",
+      "en": "The Unicode Consortium"
+    },
+    "authorNote": {
+      "ar": "المرجع المعياري العالمي لترتيب وأسماء الحروف التدمرية الآرامية الـ22 وشكل النون الختامية (U+1086D).",
+      "en": "International encoding standard defining the 22 Palmyrene Aramaic letters and the final form of Nun (U+1086D)."
+    },
+    "sourceType": {
+      "ar": "معيار تقني عالمي (PDF رسمي)",
+      "en": "International standard chart (PDF)"
+    },
+    "verificationNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK)، ويُستند إليه في مستكشف الأبجدية التدمرية.",
+      "en": "Live verified direct link (HTTP 200 OK), used by the compact Palmyrene alphabet reference."
+    },
+    "url": "https://www.unicode.org/charts/PDF/U10860.pdf",
+    "urlStatusNote": {
+      "ar": "رابط مباشر متحقق ويعمل (HTTP 200 OK).",
+      "en": "Live verified direct link (HTTP 200 OK)."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-epigraphy",
+    "category": "academic",
+    "title": {
+      "ar": "مدوّنة النصوص الآرامية التدمرية (PAT) ومدوّنة النقوش السامية (CIS II)",
+      "en": "Palmyrene Aramaic Texts (PAT) & Corpus Inscriptionum Semiticarum (CIS II)"
+    },
+    "authorOrInstitution": {
+      "ar": "D. R. Hillers & E. Cussini (PAT, 1996) · Académie des Inscriptions et Belles-Lettres (CIS II)",
+      "en": "D. R. Hillers & E. Cussini (PAT, 1996) · Académie des Inscriptions et Belles-Lettres (CIS II)"
+    },
+    "authorNote": {
+      "ar": "المرجعان الأكاديميان القياسيان لترقيم نقوش القوافل والمراسيم التدمرية، بما فيها PAT 0259 (التعريفة، 137 م) وPAT 0294 / CIS II 3948 (تيمرسو، 193 م) وPAT 0197 (شوعدو، 132 م).",
+      "en": "Standard epigraphic corpora indexing Palmyrene inscriptions, including PAT 0259 (Tariff, 137 CE), PAT 0294 / CIS II 3948 (Taimarsu, 193 CE), and PAT 0197 (Soados, 132 CE)."
+    },
+    "sourceType": {
+      "ar": "مدونات علمية مطبوعة",
+      "en": "Printed epigraphic corpora"
+    },
+    "verificationNote": {
+      "ar": "أرقام النقوش وتواريخها الأساسية متحققة؛ تُغفل أرقام الصفحات والروابط غير المفحوصة التزاماً بالدقة الببليوغرافية.",
+      "en": "Core inscription numbers and dates verified; unverified page ranges and deep URLs omitted."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-palmyra-museum-dgam",
+    "category": "archaeology",
+    "title": {
+      "ar": "متحف تدمر والمديرية العامة للآثار والمتاحف — نقش معبد بل (B 472 / PLM.0228)",
+      "en": "Palmyra Museum & Syrian DGAM — Temple of Bel Offering Relief (B 472 / PLM.0228)"
+    },
+    "authorOrInstitution": {
+      "ar": "المديرية العامة للآثار والمتاحف (سورية) والبعثة الأثرية الفرنسية",
+      "en": "Directorate-General for Antiquities and Museums (Syria) & French Archaeological Mission"
+    },
+    "authorNote": {
+      "ar": "يوثق اكتشاف نقش موكب البخور (B 472، أبعاد 43 × 51 سم) في حفريات عامي 1938–1939 م ضمن أرضية فناء معبد بل المعاد استخدامها، مع الإشارة إلى أن تأريخه الدقيق قيد المراجعة العلمية.",
+      "en": "Records the 1938–1939 discovery of offering relief B 472 (43 × 51 cm) reused in the Temple of Bel courtyard pavement, noting its exact date remains under scholarly review."
+    },
+    "sourceType": {
+      "ar": "توثيق متحفي وأثري مؤسسي",
+      "en": "Institutional museum & excavation record"
+    },
+    "verificationNote": {
+      "ar": "سجل مرجعي مؤسسي؛ لم يُدرج رابط فرعي مباشر لعدم توفر رابط دائم متحقق خلال الفحص.",
+      "en": "Verified institutional citation; no deep URL attached pending confirmed permanent links."
+    },
+    "hallId": "palmyra"
+  },
+  {
+    "id": "ref-04",
+    "category": "heritage",
+    "title": {
+      "ar": "ملف العمارة الإسلامية والتراث السوري الحي",
+      "en": "Islamic Architecture & Living Syrian Heritage"
+    },
+    "authorOrInstitution": {
+      "ar": "قيد التوثيق الأكاديمي (المرحلة القادمة)",
+      "en": "Pending academic documentation"
+    },
+    "authorNote": {
+      "ar": "قسم الإدخال المرجعي — قيد الإعداد",
+      "en": "Bibliographic slot — in preparation"
+    },
+    "sourceType": {
+      "ar": "موسوعات تراثية ومصادر ثقافية",
+      "en": "Heritage encyclopedias & cultural records"
+    },
+    "verificationNote": {
+      "ar": "سيتم ربط المصادر المعتمدة فور التحقق من كل مرجع.",
+      "en": "Verified references will be attached once validated."
+    },
+    "hallId": "islamic"
+  },
+  {
+    "id": "ref-05",
+    "category": "digital",
+    "title": {
+      "ar": "إرشادات التوثيق المتحفي الرقمي والعرض ثلاثي الأبعاد",
+      "en": "Digital Museum Documentation & 3D Exhibition Guidelines"
+    },
+    "authorOrInstitution": {
+      "ar": "مدارس البيان النموذجية — الفريق البرمجي للمشروع",
+      "en": "Al-Bayan Model Schools — Project Engineering Team"
+    },
+    "authorNote": {
+      "ar": "دليل المشروع الداخلي — المرحلة الأولى والثانية",
+      "en": "Internal project guidelines — Phases 1 & 2"
+    },
+    "sourceType": {
+      "ar": "معايير تقنية لبناء المتاحف الرقمية",
+      "en": "Technical exhibition standards"
+    },
+    "verificationNote": {
+      "ar": "يهيئ بنية JSON وملفات GLB المستقبلية لسهولة التوسع واستضافة GitHub Pages.",
+      "en": "Prepares JSON schemas and future GLB paths for seamless GitHub Pages deployment."
+    }
+  },
+  {
+    "id": "ref-rb-unesco-villages",
+    "category": "heritage",
+    "title": {
+      "ar": "قائمة التراث العالمي: القرى القديمة في شمال سورية (المدن المنسية) — المرجع 1348",
+      "en": "UNESCO World Heritage List: Ancient Villages of Northern Syria — Ref. 1348"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (UNESCO World Heritage Centre)",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "أُدرجت عام 2011 م؛ تضم مجموعات من القرى الأثرية في شمال غرب سورية (القرنين 1–7 م) تشهد على التحول من العالم الروماني إلى البيزنطي.",
+      "en": "Inscribed in 2011; preserves rural limestone villages in northwestern Syria (1st–7th c. CE) illustrating the transition from Roman to Byzantine life."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 بسبب جدار الحماية ضد الزيارات الآلية، ولا يُعد ذلك دليلاً على عطل الرابط.",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection), not an invalid link."
+    },
+    "url": "https://whc.unesco.org/en/list/1348/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "yearNote": {
+      "ar": "2011 م",
+      "en": "2011"
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-unesco-bosra",
+    "category": "heritage",
+    "title": {
+      "ar": "قائمة التراث العالمي: مدينة بصرى القديمة — المرجع 22",
+      "en": "UNESCO World Heritage List: Ancient City of Bosra — Ref. 22"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (UNESCO World Heritage Centre)",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "أُدرجت عام 1980 م؛ عاصمة ولاية العربية الرومانية بعد 106 م، وتشتهر بمسرحها الروماني البازلتي ومعالمها المسيحية المبكرة والإسلامية.",
+      "en": "Inscribed in 1980; capital of Roman Arabia after 106 CE, famed for its black basalt Roman theater and early Christian and Islamic monuments."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد الزيارات الآلية).",
+      "en": "Confirmed canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "url": "https://whc.unesco.org/en/list/22/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "yearNote": {
+      "ar": "1980 م",
+      "en": "1980"
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-unesco-apamea",
+    "category": "heritage",
+    "title": {
+      "ar": "القائمة التمهيدية لليونسكو: أفاميا — المرجع 1297",
+      "en": "UNESCO Tentative List: Apamea (Afamia) — Ref. 1297"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (المديرية العامة للآثار والمتاحف)",
+      "en": "UNESCO World Heritage Centre (Syrian DGAM submission)"
+    },
+    "authorNote": {
+      "ar": "أُدرجت على القائمة التمهيدية عام 1999 م؛ توثق الشارع المعمد الكبير وأهمية المدينة في العصور الهلنستية والرومانية والبيزنطية.",
+      "en": "Submitted in 1999; highlights Apamea’s grand colonnaded avenue and Hellenistic–Roman–Byzantine heritage."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد الزيارات الآلية).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "url": "https://whc.unesco.org/en/tentativelists/1297/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "yearNote": {
+      "ar": "1999 م",
+      "en": "1999"
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-unesco-dura",
+    "category": "heritage",
+    "title": {
+      "ar": "القائمة التمهيدية لليونسكو: دورا أوروبوس — المرجع 1295",
+      "en": "UNESCO Tentative List: Dura-Europos — Ref. 1295"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو (المديرية العامة للآثار والمتاحف)",
+      "en": "UNESCO World Heritage Centre (Syrian DGAM submission)"
+    },
+    "authorNote": {
+      "ar": "أُدرجت عام 1999 م؛ مدينة حدودية على الفرات حفظت معابد متعددة وكنيساً يهودياً وكنيسة منزلية مسيحية.",
+      "en": "Submitted in 1999; Euphrates frontier city preserving diverse temples, a painted synagogue, and a Christian house-church."
+    },
+    "sourceType": {
+      "ar": "وثيقة تراث دولي رسمية",
+      "en": "Official heritage filing"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد الزيارات الآلية).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "url": "https://whc.unesco.org/en/tentativelists/1295/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "yearNote": {
+      "ar": "1999 م",
+      "en": "1999"
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-louvre",
+    "category": "archaeology",
+    "title": {
+      "ar": "سجلات متحف اللوفر — فسيفساء أنطاكية وآثار دورا أوروبوس (Ma 3443، Ma 3442، AO 20126، AO 18200)",
+      "en": "Musée du Louvre Catalog — Antioch Mosaics & Dura-Europos (Ma 3443, Ma 3442, AO 20126, AO 18200)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف اللوفر (Musée du Louvre)، باريس",
+      "en": "Musée du Louvre, Paris"
+    },
+    "authorNote": {
+      "ar": "يوثق فسيفساء حكم باريس (Ma 3443 / MND 1945) وفسيفساء العنقاء والورود (Ma 3442 / MND 1948) وتمثال أفروديت (AO 20126) والنقش اليوناني من معبد أدونيس (AO 18200).",
+      "en": "Documents Judgment of Paris (Ma 3443 / MND 1945), Phoenix mosaic (Ma 3442 / MND 1948), Aphrodite with turtle (AO 20126), and Adonis temple Greek inscription (AO 18200)."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "بوابة اللوفر الرئيسية تعمل مباشرةً (HTTP 200 OK).",
+      "en": "Main Louvre portal verified live (HTTP 200 OK)."
+    },
+    "url": "https://www.louvre.fr/en",
+    "urlStatusNote": {
+      "ar": "رابط البوابة الرئيسية يعمل (HTTP 200 OK).",
+      "en": "Main portal live (HTTP 200 OK)."
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-met",
+    "category": "archaeology",
+    "title": {
+      "ar": "متحف المتروبوليتان للفنون — الزجاج الروماني السوري (17.194.252) وسياق الفنون الشرقية",
+      "en": "The Metropolitan Museum of Art — Roman Syrian Glass (17.194.252)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف المتروبوليتان للفنون — نيويورك",
+      "en": "The Metropolitan Museum of Art — New York"
+    },
+    "authorNote": {
+      "ar": "يوثق القارورة الزجاجية المنفوخة في قالب على شكل عنقود عنب من العصر الروماني في سورية (هبة ج. ب. مورغان 1917 م، ارتفاع 13 سم).",
+      "en": "Documents the 3rd-century CE Roman Syrian mold-blown grape-cluster bottle (Gift of J. Pierpont Morgan, 1917, H. 13 cm)."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "رابط مؤسسي رسمي معروف؛ أعاد الفحص الآلي HTTP 429 (تقييد معدل الطلبات).",
+      "en": "Canonical URL; automated check returned HTTP 429 (rate-limit protection)."
+    },
+    "url": "https://www.metmuseum.org/art/collection",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 429 (حماية ضد الزيارات الآلية).",
+      "en": "Canonical URL; automated check returned HTTP 429 (rate limiting)."
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-doaks",
+    "category": "archaeology",
+    "title": {
+      "ar": "مجموعة دمبارتون أوكس البيزنطية — طبق ريحا الليتورجي (BZ.1924.5)",
+      "en": "Dumbarton Oaks Byzantine Collection — The Riha Paten (BZ.1924.5)"
+    },
+    "authorOrInstitution": {
+      "ar": "دمبارتون أوكس (جامعة هارفارد)، واشنطن",
+      "en": "Dumbarton Oaks (Harvard University), Washington, D.C."
+    },
+    "authorNote": {
+      "ar": "طبق فضي مذهّب ومنقوش بالنييلو (قطر 35 سم)، يحمل أختام الإمبراطور جستين الثاني (565–578 م) وعُثر عليه قرب ريحا جنوب غرب حلب.",
+      "en": "Silver-gilt and niello liturgical paten (diam. 35 cm), stamped under Emperor Justin II (565–578 CE), found near Riha southwest of Aleppo."
+    },
+    "sourceType": {
+      "ar": "مجموعة متحفية وبحثية متخصصة",
+      "en": "Specialized museum & research collection"
+    },
+    "verificationNote": {
+      "ar": "أعاد الفحص الآلي استجابة HTTP 202 (تحقق/جدار حماية متصفح) ويُفتح الرابط طبيعياً في المتصفح.",
+      "en": "Automated check returned HTTP 202 (browser challenge/WAF); opens normally in a regular browser."
+    },
+    "url": "https://www.doaks.org/resources/online-exhibits/byzantine-silver",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 202 (تحدي متصفح/حماية).",
+      "en": "Canonical URL; automated check returned HTTP 202 (browser challenge)."
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-walters",
+    "category": "archaeology",
+    "title": {
+      "ar": "متحف والترز للفنون — تذكار الحج الفخاري للقديس سمعان (48.1938)",
+      "en": "The Walters Art Museum — Pilgrim Token of St. Symeon (48.1938)"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف والترز للفنون (The Walters Art Museum)، بالتيمور",
+      "en": "The Walters Art Museum, Baltimore"
+    },
+    "authorNote": {
+      "ar": "قرص طيني غير مشوي (قطر 3.5 سم) من القرنين 6–7 م يعود إلى مزار القديس سمعان العمودي.",
+      "en": "Unfired red clay eulogia token (diam. 3.5 cm), 6th–7th century CE, from the shrine context of St. Symeon Stylites."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official museum catalog"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "url": "https://art.thewalters.org/object/48.1938/",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-ric",
+    "category": "academic",
+    "title": {
+      "ar": "فهرس المسكوكات الإمبراطورية الرومانية (RIC IV.3) — فيليب العربي (فيليبوبوليس/شهبا)",
+      "en": "Roman Imperial Coinage (RIC IV.3) — Philip I the Arab (Shahba / Philippopolis)"
+    },
+    "authorOrInstitution": {
+      "ar": "Mattingly, Sydenham & Sutherland (RIC IV, Part 3) · الجمعية الأمريكية للمسكوكات (OCRE / ANS)",
+      "en": "Mattingly, Sydenham & Sutherland (RIC IV, Part 3) · American Numismatic Society"
+    },
+    "authorNote": {
+      "ar": "مرجع نمطي قياسي للتمييز بين الطراز النقدي العام (RIC IV.3, 2b) وأرقام الجرد المتحفية الخاصة بكل قطعة مفردة.",
+      "en": "Standard typological reference distinguishing the coin type (RIC IV.3, 2b) from individual museum specimen accession numbers."
+    },
+    "sourceType": {
+      "ar": "مدوّنة مسكوكات قياسية (مطبوعة ورقمية)",
+      "en": "Standard numismatic typology"
+    },
+    "verificationNote": {
+      "ar": "مرجع علمي معتمد لتوثيق المسكوكات الإمبراطورية الرومانية دون اختلاق رقم جرد خاص بقطعة مفردة.",
+      "en": "Verified print/standard typology; avoids inventing an unverified single-specimen inventory code."
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-rb-britannica",
+    "category": "academic",
+    "title": {
+      "ar": "مدخل: أنطاكية القديمة وسورية الرومانية والبيزنطية",
+      "en": "Antioch (Ancient City) & Roman-Byzantine Syria"
+    },
+    "authorOrInstitution": {
+      "ar": "الموسوعة البريطانية (Encyclopædia Britannica)",
+      "en": "Encyclopædia Britannica"
+    },
+    "authorNote": {
+      "ar": "مرجع موسوعي عام يغطي الضم الروماني (64 ق.م)، إصلاحات دقلديانوس، العصر البيزنطي، والصراع البيزنطي–الساساني والفتح الإسلامي في القرن السابع.",
+      "en": "General historical reference covering Pompey’s annexation (64 BCE), Diocletian’s reforms, Byzantine rule, and 7th-century transitions."
+    },
+    "sourceType": {
+      "ar": "موسوعة تاريخية",
+      "en": "Historical encyclopedia"
+    },
+    "verificationNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (جدار حماية ضد الزيارات الآلية).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "url": "https://www.britannica.com/place/Antioch-ancient-city-Turkey",
+    "urlStatusNote": {
+      "ar": "رابط رسمي مؤكد؛ أعاد الفحص الآلي HTTP 403 (حماية ضد البوتات).",
+      "en": "Canonical URL; automated check returned HTTP 403 (bot protection)."
+    },
+    "hallId": "roman-byzantine"
+  },
+  {
+    "id": "ref-heritage-unesco-qudoud",
+    "category": "heritage",
+    "title": {
+      "ar": "القدود الحلبية — القائمة التمثيلية للتراث الثقافي غير المادي (2021، ملف 01578)",
+      "en": "Al-Qudoud al-Halabiya — UNESCO Representative List of ICH (2021, File 01578)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "سجل رسمي لإدراج القدود الحلبية عام 2021.",
+      "en": "Official inscription record for Al-Qudoud al-Halabiya (2021)."
+    },
+    "sourceType": {
+      "ar": "سجل يونسكو رسمي (قائمة تمثيلية)",
+      "en": "Official UNESCO Record (RL)"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من الاسم الرسمي وسنة الإدراج (2021) ورقم الملف (01578) واستجابة الرابط HTTP 200 OK.",
+      "en": "Verified official title, 2021 inscription year, file 01578, and live HTTP 200 OK response."
+    },
+    "url": "https://ich.unesco.org/en/RL/al-qudoud-al-halabiya-01578",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً: HTTP 200 OK.",
+      "en": "Live check: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2021",
+      "en": "2021"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-shadow",
+    "category": "heritage",
+    "title": {
+      "ar": "مسرح خيال الظل — قائمة الصون العاجل للتراث غير المادي (2018، ملف 01368)",
+      "en": "Shadow play — UNESCO Urgent Safeguarding List (2018, File 01368)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "سجل رسمي لمسرح خيال الظل السوري (كراكوز وعواظ).",
+      "en": "Official inscription record for Syrian shadow theater (Karakoz & Eiwaz)."
+    },
+    "sourceType": {
+      "ar": "سجل يونسكو رسمي (صون عاجل)",
+      "en": "Official UNESCO Record (USL)"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من نوع القائمة (الصون العاجل) وسنة الإدراج (2018) ورقم الملف (01368) واستجابة HTTP 200 OK.",
+      "en": "Verified Urgent Safeguarding List status, 2018 inscription, file 01368, and HTTP 200 OK."
+    },
+    "url": "https://ich.unesco.org/en/USL/shadow-play-01368",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً: HTTP 200 OK.",
+      "en": "Live check: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2018",
+      "en": "2018"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-rose",
+    "category": "heritage",
+    "title": {
+      "ar": "الممارسات والحرف المرتبطة بالوردة الشامية في المراح — القائمة التمثيلية (2019، ملف 01369)",
+      "en": "Practices and craftsmanship associated with the Damascene rose in Al-Mrah (2019, File 01369)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "سجل رسمي للممارسات الزراعية والحرفية للوردة الشامية في ريف دمشق.",
+      "en": "Official record for Damascene rose traditions in Al-Mrah, rural Damascus."
+    },
+    "sourceType": {
+      "ar": "سجل يونسكو رسمي (قائمة تمثيلية)",
+      "en": "Official UNESCO Record (RL)"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من نوع القائمة وسنة الإدراج (2019) ورقم الملف (01369) واستجابة HTTP 200 OK.",
+      "en": "Verified Representative List status, 2019 inscription, file 01369, and HTTP 200 OK."
+    },
+    "url": "https://ich.unesco.org/en/RL/practices-and-craftsmanship-associated-with-the-damascene-rose-in-al-mrah-01369",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً: HTTP 200 OK.",
+      "en": "Live check: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2019",
+      "en": "2019"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-oud",
+    "category": "heritage",
+    "title": {
+      "ar": "صناعة العود والعزف عليه — القائمة التمثيلية (2022، ملف مشترك 01867)",
+      "en": "Crafting and playing the Oud — UNESCO Representative List (2022, Joint File 01867)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "ملف ترشيح مشترك بين الجمهورية العربية السورية وإيران.",
+      "en": "Joint nomination by the Syrian Arab Republic and Iran."
+    },
+    "sourceType": {
+      "ar": "سجل يونسكو رسمي (ملف مشترك)",
+      "en": "Official UNESCO Record (Joint RL)"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من كون الملف مشتركاً وسنة الإدراج (2022) ورقم الملف (01867) واستجابة HTTP 200 OK.",
+      "en": "Verified joint file status, 2022 inscription, file 01867, and HTTP 200 OK."
+    },
+    "url": "https://ich.unesco.org/en/RL/crafting-and-playing-the-oud-01867",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً: HTTP 200 OK.",
+      "en": "Live check: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2022",
+      "en": "2022"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-glass",
+    "category": "heritage",
+    "title": {
+      "ar": "نفخ الزجاج السوري التقليدي — قائمة الصون العاجل (2023، ملف 01956)",
+      "en": "Traditional Syrian glassblowing — UNESCO Urgent Safeguarding List (2023, File 01956)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "سجل رسمي لحرفة نفخ الزجاج التقليدي في دمشق وأرماناز.",
+      "en": "Official record for traditional Syrian glassblowing craftsmanship."
+    },
+    "sourceType": {
+      "ar": "سجل يونسكو رسمي (صون عاجل)",
+      "en": "Official UNESCO Record (USL)"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من نوع القائمة (الصون العاجل) وسنة الإدراج (2023) ورقم الملف (01956) واستجابة HTTP 200 OK.",
+      "en": "Verified Urgent Safeguarding List status, 2023 inscription, file 01956, and HTTP 200 OK."
+    },
+    "url": "https://ich.unesco.org/en/USL/traditional-syrian-glassblowing-01956",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً: HTTP 200 OK.",
+      "en": "Live check: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2023",
+      "en": "2023"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-soap",
+    "category": "heritage",
+    "title": {
+      "ar": "حرفة صناعة صابون الغار الحلبي — القائمة التمثيلية (2024، ملف 02132)",
+      "en": "Craftsmanship of Aleppo Ghar soap — UNESCO Representative List (2024, File 02132)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "سجل رسمي لحرفة صابون الغار وزيت الزيتون في المصابن الحلبية.",
+      "en": "Official record for Aleppo olive-and-laurel soap craftsmanship."
+    },
+    "sourceType": {
+      "ar": "سجل يونسكو رسمي (قائمة تمثيلية)",
+      "en": "Official UNESCO Record (RL)"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من نوع القائمة وسنة الإدراج (2024) ورقم الملف (02132) واستجابة HTTP 200 OK.",
+      "en": "Verified Representative List status, 2024 inscription, file 02132, and HTTP 200 OK."
+    },
+    "url": "https://ich.unesco.org/en/RL/craftsmanship-of-aleppo-ghar-soap-02132",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً: HTTP 200 OK.",
+      "en": "Live check: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2024",
+      "en": "2024"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-whl",
+    "category": "heritage",
+    "title": {
+      "ar": "المواقع السورية على قائمة التراث العالمي (6 مواقع ثقافية)",
+      "en": "Syrian Arab Republic — UNESCO World Heritage List (6 Cultural Sites)"
+    },
+    "authorOrInstitution": {
+      "ar": "مركز التراث العالمي — اليونسكو",
+      "en": "UNESCO World Heritage Centre"
+    },
+    "authorNote": {
+      "ar": "دمشق القديمة (1979)، بصرى (1980)، تدمر (1980)، حلب القديمة (1986)، قلعة الحصن وقلعة صلاح الدين (2006)، والقرى القديمة في شمال سورية (2011) — مدرجة في قائمة الخطر منذ 2013.",
+      "en": "Damascus (1979), Bosra (1980), Palmyra (1980), Aleppo (1986), Crac des Chevaliers & Qal‘at Salah El-Din (2006), Ancient Villages (2011) — on Danger List since 2013."
+    },
+    "sourceType": {
+      "ar": "بوابة تراث عالمي رسمية",
+      "en": "Official World Heritage Portal"
+    },
+    "verificationNote": {
+      "ar": "مفصولة عمداً عن قائمة التراث الثقافي غير المادي.",
+      "en": "Explicitly kept distinct from the Intangible Cultural Heritage lists."
+    },
+    "url": "https://whc.unesco.org/en/statesparties/sy",
+    "urlStatusNote": {
+      "ar": "الفحص الآلي أعاد HTTP 403 (حماية تقنية ضد الزيارات الآلية لا تعني تعطل الرابط).",
+      "en": "Automated check returned HTTP 403 (bot protection, not a broken link)."
+    },
+    "yearNote": {
+      "ar": "1979–2013",
+      "en": "1979–2013"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-met",
+    "category": "archaeology",
+    "title": {
+      "ar": "مجموعة الفنون الإسلامية والآلات الموسيقية والأزياء السورية في المتروبوليتان",
+      "en": "Syrian Textiles, Costumes, Oud & Damascus Room — The Metropolitan Museum of Art"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف المتروبوليتان للفنون (نيويورك)",
+      "en": "The Metropolitan Museum of Art"
+    },
+    "authorNote": {
+      "ar": "تشمل السجلات الموثقة: 09.50.2764، C.I.53.21.4، 89.4.374، 1970.170، ومجموعة C.I.39.91.6a–e.",
+      "en": "Includes documented records 09.50.2764, C.I.53.21.4, 89.4.374, 1970.170, and ensemble C.I.39.91.6a–e."
+    },
+    "sourceType": {
+      "ar": "كتالوج متحفي رسمي",
+      "en": "Official Museum Catalog"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من أرقام الجرد والأوصاف عبر فهرس المتروبوليتان؛ لم تُضف أبعاد غير موثقة.",
+      "en": "Accession codes and descriptions verified via Met collection records."
+    },
+    "url": "https://www.metmuseum.org/art/collection",
+    "urlStatusNote": {
+      "ar": "الفحص الآلي أعاد HTTP 429 (تحديد معدل الطلبات، لا يعني تعطل الرابط).",
+      "en": "Automated check returned HTTP 429 (rate limiting, not a broken link)."
+    },
+    "yearNote": {
+      "ar": "مقتنيات القرن 18–20",
+      "en": "18th–20th c. holdings"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-vam",
+    "category": "academic",
+    "title": {
+      "ar": "الغرف الدمشقية ومقتنيات الحرف الدمشقية في متحف فيكتوريا وألبرت",
+      "en": "Damascus Rooms & Historic Fittings — Victoria and Albert Museum"
+    },
+    "authorOrInstitution": {
+      "ar": "متحف فيكتوريا وألبرت (لندن)",
+      "en": "Victoria and Albert Museum"
+    },
+    "authorNote": {
+      "ar": "سجلا الاقتناء التاريخيان 411-1880 و504-1883 للغرف الخشبية الدمشقية من القرن الثامن عشر.",
+      "en": "Historic 18th-century Damascus interior acquisitions 411-1880 and 504-1883."
+    },
+    "sourceType": {
+      "ar": "مجموعة متحفية ومقال بحثي",
+      "en": "Museum Collection & Research Note"
+    },
+    "verificationNote": {
+      "ar": "مرجع لدعم محور العمارة الداخلية الخشبية الدمشقية.",
+      "en": "Supports Damascene interior architectural woodwork context."
+    },
+    "url": "https://collections.vam.ac.uk/",
+    "urlStatusNote": {
+      "ar": "تم توثيق السجلات من موقع V&A الرسمي؛ لم يُختبر رابط المقالة بنجاح آلياً (000ERR).",
+      "en": "Records referenced from V&A portal; direct article request returned 000ERR in sandbox."
+    },
+    "yearNote": {
+      "ar": "القرن 18 م",
+      "en": "18th century CE"
+    },
+    "hallId": "heritage"
+  },
+  {
+    "id": "ref-heritage-unesco-joint-2025",
+    "category": "heritage",
+    "title": {
+      "ar": "عناصر عربية مشتركة مسجّلة بمشاركة سورية (الصقارة 2021، الكحل العربي 2025، البشت 2025، الصافيات والألياف النباتية 2026)",
+      "en": "Multinational Arab ICH Elements Involving Syria (Falconry 2021, Arabic Kohl 2025, Bisht 2025, Al Saafiyat 2026)"
+    },
+    "authorOrInstitution": {
+      "ar": "اليونسكو — التراث الثقافي غير المادي",
+      "en": "UNESCO Intangible Cultural Heritage"
+    },
+    "authorNote": {
+      "ar": "تشمل هذه الملفات الدولية المشتركة غير الحصرية لسورية: الصقارة (2021)، الكحل العربي (2025، ملف 02261)، البشت (2025)، والصافيات والألياف النباتية: الحرف والتقاليد الاجتماعية (2026، الدورة 21.COM، بمشاركة 16 دولة عربية).",
+      "en": "Multinational shared heritage files (not Syria-exclusive): Falconry (2021), Arabic Kohl (2025, file 02261), Bisht (2025), and Al Saafiyat and plant fibers: craft and social traditions (2026, 21.COM, 16 Arab countries)."
+    },
+    "sourceType": {
+      "ar": "بوابة ملفات يونسكو مشتركة",
+      "en": "UNESCO Multinational ICH Portal"
+    },
+    "verificationNote": {
+      "ar": "تم التحقق من إدراج الصافيات والألياف النباتية عام 2026 وملف الكحل العربي 02261 عام 2025 ضمن بوابة اليونسكو؛ وتُراجَع الروابط الفردية الدائمة لملفي البشت والصافيات عند نشرها الثابت.",
+      "en": "Verified 2026 Al Saafiyat inscription and 2025 Arabic Kohl file 02261 via UNESCO sources; individual deep-links for Bisht and Al Saafiyat may be linked once permanent URLs are audited."
+    },
+    "url": "https://ich.unesco.org/en/state/syrian-arab-republic-SY",
+    "urlStatusNote": {
+      "ar": "تم التحقق آلياً من بوابة سورية الرسمية في اليونسكو ICH: HTTP 200 OK.",
+      "en": "Live check on UNESCO ICH Syria state portal: HTTP 200 OK."
+    },
+    "yearNote": {
+      "ar": "2021–2026",
+      "en": "2021–2026"
+    },
+    "hallId": "heritage"
+  }
+]

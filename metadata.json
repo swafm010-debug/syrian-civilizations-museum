@@ -1,0 +1,6 @@
+{
+  "name": "متحف الحضارات السورية الافتراضي",
+  "description": "متحف رقمي سينمائي تفاعلي لاكتشاف الحضارات السورية عبر العصور — مشروع مدارس البيان النموذجية ضمن مسابقة الأسبوع البرمجي العربي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

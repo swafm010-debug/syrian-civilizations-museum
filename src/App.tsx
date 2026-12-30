@@ -1,0 +1,85 @@
+import { Suspense, lazy } from 'react';
+import { MuseumProvider, useMuseum } from './context/MuseumContext';
+import { Layout } from './components/Layout';
+import { HomePage } from './pages/HomePage';
+
+const LobbyPage = lazy(() =>
+  import('./pages/LobbyPage').then((mod) => ({ default: mod.LobbyPage }))
+);
+const HallPage = lazy(() =>
+  import('./pages/HallPage').then((mod) => ({ default: mod.HallPage }))
+);
+const MapPage = lazy(() =>
+  import('./pages/MapPage').then((mod) => ({ default: mod.MapPage }))
+);
+const GalleryPage = lazy(() =>
+  import('./pages/GalleryPage').then((mod) => ({ default: mod.GalleryPage }))
+);
+const TimelinePage = lazy(() =>
+  import('./pages/TimelinePage').then((mod) => ({ default: mod.TimelinePage }))
+);
+const CharactersPage = lazy(() =>
+  import('./pages/CharactersPage').then((mod) => ({ default: mod.CharactersPage }))
+);
+const ChallengePage = lazy(() =>
+  import('./pages/ChallengePage').then((mod) => ({ default: mod.ChallengePage }))
+);
+const LibraryPage = lazy(() =>
+  import('./pages/LibraryPage').then((mod) => ({ default: mod.LibraryPage }))
+);
+const AboutPage = lazy(() =>
+  import('./pages/AboutPage').then((mod) => ({ default: mod.AboutPage }))
+);
+
+function RouteLoadingFallback() {
+  const { language } = useMuseum();
+  return (
+    <div className="min-h-[60vh] flex items-center justify-center bg-[#151515] px-5">
+      <div className="flex flex-col items-center gap-3 text-center">
+        <div className="w-6 h-6 border-2 border-[#C5A46D]/30 border-t-[#C5A46D] rounded-full animate-spin" />
+        <p className="text-xs text-[#D8C8A8]/80">
+          {language === 'ar' ? 'جاري فتح القاعة...' : 'Opening gallery wing...'}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function MuseumRouter() {
+  const { route } = useMuseum();
+
+  switch (route.page) {
+    case 'home':
+      return <HomePage />;
+    case 'lobby':
+      return <LobbyPage />;
+    case 'hall':
+      return <HallPage slug={route.slug} />;
+    case 'map':
+      return <MapPage />;
+    case 'gallery':
+      return <GalleryPage />;
+    case 'timeline':
+      return <TimelinePage />;
+    case 'characters':
+      return <CharactersPage />;
+    case 'challenge':
+      return <ChallengePage />;
+    case 'library':
+      return <LibraryPage />;
+    case 'about':
+      return <AboutPage />;
+  }
+}
+
+export default function App() {
+  return (
+    <MuseumProvider>
+      <Layout>
+        <Suspense fallback={<RouteLoadingFallback />}>
+          <MuseumRouter />
+        </Suspense>
+      </Layout>
+    </MuseumProvider>
+  );
+}

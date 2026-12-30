@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "sourceStandard": "Unicode Standard — Palmyrene Block (U+10860–U+1087F)",
+    "sourceUrl": "https://www.unicode.org/charts/PDF/U10860.pdf",
+    "direction": "RTL",
+    "finalNun": {
+      "glyph": "𐡭",
+      "codePoint": "U+1086D",
+      "unicodeName": "PALMYRENE LETTER FINAL NUN"
+    },
+    "referenceIds": ["ref-palmyra-unicode", "ref-palmyra-tariff"]
+  },
+  "letters": [
+    { "order": 1, "glyph": "𐡠", "codePoint": "U+10860", "unicodeName": "PALMYRENE LETTER ALEPH", "transliteration": "ʾ", "arabicEquiv": "أ" },
+    { "order": 2, "glyph": "𐡡", "codePoint": "U+10861", "unicodeName": "PALMYRENE LETTER BETH", "transliteration": "b", "arabicEquiv": "ب" },
+    { "order": 3, "glyph": "𐡢", "codePoint": "U+10862", "unicodeName": "PALMYRENE LETTER GIMEL", "transliteration": "g", "arabicEquiv": "ج" },
+    { "order": 4, "glyph": "𐡣", "codePoint": "U+10863", "unicodeName": "PALMYRENE LETTER DALETH", "transliteration": "d", "arabicEquiv": "د" },
+    { "order": 5, "glyph": "𐡤", "codePoint": "U+10864", "unicodeName": "PALMYRENE LETTER HE", "transliteration": "h", "arabicEquiv": "هـ" },
+    { "order": 6, "glyph": "𐡥", "codePoint": "U+10865", "unicodeName": "PALMYRENE LETTER WAW", "transliteration": "w", "arabicEquiv": "و" },
+    { "order": 7, "glyph": "𐡦", "codePoint": "U+10866", "unicodeName": "PALMYRENE LETTER ZAYIN", "transliteration": "z", "arabicEquiv": "ز" },
+    { "order": 8, "glyph": "𐡧", "codePoint": "U+10867", "unicodeName": "PALMYRENE LETTER HETH", "transliteration": "ḥ", "arabicEquiv": "ح" },
+    { "order": 9, "glyph": "𐡨", "codePoint": "U+10868", "unicodeName": "PALMYRENE LETTER TETH", "transliteration": "ṭ", "arabicEquiv": "ط" },
+    { "order": 10, "glyph": "𐡩", "codePoint": "U+10869", "unicodeName": "PALMYRENE LETTER YODH", "transliteration": "y", "arabicEquiv": "ي" },
+    { "order": 11, "glyph": "𐡪", "codePoint": "U+1086A", "unicodeName": "PALMYRENE LETTER KAPH", "transliteration": "k", "arabicEquiv": "ك" },
+    { "order": 12, "glyph": "𐡫", "codePoint": "U+1086B", "unicodeName": "PALMYRENE LETTER LAMEDH", "transliteration": "l", "arabicEquiv": "ل" },
+    { "order": 13, "glyph": "𐡬", "codePoint": "U+1086C", "unicodeName": "PALMYRENE LETTER MEM", "transliteration": "m", "arabicEquiv": "م" },
+    { "order": 14, "glyph": "𐡮", "codePoint": "U+1086E", "unicodeName": "PALMYRENE LETTER NUN", "transliteration": "n", "arabicEquiv": "ن" },
+    { "order": 15, "glyph": "𐡯", "codePoint": "U+1086F", "unicodeName": "PALMYRENE LETTER SAMEKH", "transliteration": "s", "arabicEquiv": "س" },
+    { "order": 16, "glyph": "𐡰", "codePoint": "U+10870", "unicodeName": "PALMYRENE LETTER AYIN", "transliteration": "ʿ", "arabicEquiv": "ع" },
+    { "order": 17, "glyph": "𐡱", "codePoint": "U+10871", "unicodeName": "PALMYRENE LETTER PE", "transliteration": "p", "arabicEquiv": "ف / پ" },
+    { "order": 18, "glyph": "𐡲", "codePoint": "U+10872", "unicodeName": "PALMYRENE LETTER SADHE", "transliteration": "ṣ", "arabicEquiv": "ص" },
+    { "order": 19, "glyph": "𐡳", "codePoint": "U+10873", "unicodeName": "PALMYRENE LETTER QOPH", "transliteration": "q", "arabicEquiv": "ق" },
+    { "order": 20, "glyph": "𐡴", "codePoint": "U+10874", "unicodeName": "PALMYRENE LETTER RESH", "transliteration": "r", "arabicEquiv": "ر" },
+    { "order": 21, "glyph": "𐡵", "codePoint": "U+10875", "unicodeName": "PALMYRENE LETTER SHIN", "transliteration": "š", "arabicEquiv": "ش" },
+    { "order": 22, "glyph": "𐡶", "codePoint": "U+10876", "unicodeName": "PALMYRENE LETTER TAW", "transliteration": "t", "arabicEquiv": "ت" }
+  ]
+}
